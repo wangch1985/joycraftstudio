@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "counts": {
-    "clothes": 54,
+    "clothes": 79,
     "jewelry": 22,
-    "total": 76
+    "total": 101
   },
   "items": [
     {
@@ -2935,6 +2935,1376 @@
           "r2_key": "jewelry/J-22_full.jpg"
         }
       ]
+    },
+    {
+      "id": "SET-1",
+      "kind": "clothes",
+      "sort": 101,
+      "index": "SET-1",
+      "name_en": "Black and Beige Two-Piece Set (Bow Top + Drawstring Mini Skirt)",
+      "name_zh": "黑米拼色两件套（蝴蝶结上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 59,
+      "tag_price_rmb": null,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "Black and beige, pearl-trim sailor collar, big bow with fringe, textured fabric, drawstring mini skirt, sweet vintage",
+      "features_zh": "黑米拼色、珍珠镶边海军领、大蝴蝶结流苏、肌理面料、抽绳短裙、复古甜美",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust stretch 92-100cm (36-39in), waist stretch 68-90cm (27-35in)",
+      "measurements_zh": "胸围弹力92-100cm，腰围弹力68-90cm",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Beige Two-Piece Set (Bow Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET1_model.webp",
+          "r2_key": "clothes/SET1_model.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET1_top_front.jpg",
+          "r2_key": "clothes/SET1_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET1_skirt_front.jpg",
+          "r2_key": "clothes/SET1_skirt_front.jpg"
+        },
+        {
+          "role": "top_back",
+          "url": "/clothes/img/SET1_top_back.jpg",
+          "r2_key": "clothes/SET1_top_back.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/SET1_detail.jpg",
+          "r2_key": "clothes/SET1_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-2",
+      "kind": "clothes",
+      "sort": 102,
+      "index": "SET-2",
+      "name_en": "Burgundy-Brown Fleece-Lined Sweatshirt Two-Piece Set (Tweed-Collar Top + Drawstring Mini Skirt)",
+      "name_zh": "酒红棕加绒卫衣两件套（粗花呢翻领上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 49,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag)",
+      "size": "S",
+      "features_en": "Burgundy-brown, tweed-look collar and sleeve stripes, gold bee brooch, rhinestone sleeve trim, drawstring mini skirt with tweed hem, fleece-lined",
+      "features_zh": "酒红棕、粗花呢感翻领和袖条、金色蜜蜂胸针、袖子水钻镶边、抽绳短裙粗花呢下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust stretch 96-110cm (38-43in), waist stretch 64-80cm (25-31in)",
+      "measurements_zh": "胸围弹力96-110cm，腰围弹力64-80cm",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Burgundy-Brown Fleece-Lined Sweatshirt Two-Piece Set (Tweed-Collar Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET2_model.webp",
+          "r2_key": "clothes/SET2_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET2_top_white.webp",
+          "r2_key": "clothes/SET2_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET2_skirt_white.webp",
+          "r2_key": "clothes/SET2_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET2_top_front.jpg",
+          "r2_key": "clothes/SET2_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET2_skirt_front.jpg",
+          "r2_key": "clothes/SET2_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-3",
+      "kind": "clothes",
+      "sort": 103,
+      "index": "SET-3",
+      "name_en": "Black Fleece Sweatshirt Two-Piece Set (Tweed Cape-Yoke Fringe Top + Drawstring Mini Skirt)",
+      "name_zh": "黑色加绒卫衣两件套（粗花呢斗篷拼接流苏上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 55,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Black, tweed-look cape yoke, rhinestone fringe, flower brooch, drawstring mini skirt, rhinestone pockets, tweed hem, fleece-lined",
+      "features_zh": "黑色、粗花呢感斗篷拼接、水钻流苏、花朵胸针、抽绳短裙、口袋水钻镶边、粗花呢下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 90-98cm (35-39in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力90-98cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Fleece Sweatshirt Two-Piece Set (Tweed Cape-Yoke Fringe Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET3_model.webp",
+          "r2_key": "clothes/SET3_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET3_top_white.webp",
+          "r2_key": "clothes/SET3_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET3_skirt_white.webp",
+          "r2_key": "clothes/SET3_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET3_top_front.jpg",
+          "r2_key": "clothes/SET3_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET3_skirt_front.jpg",
+          "r2_key": "clothes/SET3_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-4",
+      "kind": "clothes",
+      "sort": 104,
+      "index": "SET-4",
+      "name_en": "Black and Beige Chinese-Style Fleece Two-Piece Set (Embroidered Frog-Button Top + Drawstring Mini Skirt)",
+      "name_zh": "黑米新中式加绒两件套（刺绣盘扣上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 65,
+      "tag_price_rmb": 1999,
+      "condition": "NWT (has hang tag)",
+      "size": "S",
+      "features_en": "Black and beige, Chinese-style embroidered floral yoke, frog buttons, pearl trim, tassel pendant, drawstring mini skirt, beige ribbed hem and cuffs, fleece-lined",
+      "features_zh": "黑米拼色、新中式刺绣花卉拼接、盘扣、珍珠镶边、流苏吊坠、抽绳短裙、米色罗纹下摆和袖口、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 94-102cm (37-40in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力94-102cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Beige Chinese-Style Fleece Two-Piece Set (Embroidered Frog-Button Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET4_model.webp",
+          "r2_key": "clothes/SET4_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET4_top_white.webp",
+          "r2_key": "clothes/SET4_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET4_skirt_white.webp",
+          "r2_key": "clothes/SET4_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET4_top_front.jpg",
+          "r2_key": "clothes/SET4_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET4_skirt_front.jpg",
+          "r2_key": "clothes/SET4_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-5",
+      "kind": "clothes",
+      "sort": 105,
+      "index": "SET-5",
+      "name_en": "Grey Fleece Faux Two-Piece Set (V-Neck Bow-Appliqué Top + Striped Drawstring Mini Skirt)",
+      "name_zh": "灰色加绒假两件套装（V领蝴蝶结贴花上衣+条纹抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 52,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Grey, faux two-piece V-neck top, striped ribbed inner panel and stand collar, bow and flower appliqué at hem, asymmetric hem, striped drawstring mini skirt, fleece-lined",
+      "features_zh": "灰色、假两件V领、条纹罗纹内搭拼接立领、下摆蝴蝶结小花贴花、不规则下摆、条纹抽绳短裙、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 90-98cm (35-39in), waist approx stretch 62-82cm (24-32in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力90-98cm，腰围约弹力62-82cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Grey Fleece Faux Two-Piece Set (V-Neck Bow-Appliqué Top + Striped Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET5_model.webp",
+          "r2_key": "clothes/SET5_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET5_top_white.webp",
+          "r2_key": "clothes/SET5_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET5_skirt_white.webp",
+          "r2_key": "clothes/SET5_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET5_top_front.jpg",
+          "r2_key": "clothes/SET5_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET5_skirt_front.jpg",
+          "r2_key": "clothes/SET5_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-6",
+      "kind": "clothes",
+      "sort": 106,
+      "index": "SET-6",
+      "name_en": "Black and Beige Asymmetric Butterfly Fleece Two-Piece Set (Rhinestone Butterfly Top + Drawstring Mini Skirt)",
+      "name_zh": "黑米不对称蝴蝶加绒两件套（水钻蝴蝶上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 55,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Black and beige, asymmetric diagonal panel and collar, rhinestone butterfly on chest, large black butterfly wing appliqué with pearl trim, drawstring mini skirt with pockets and beige ribbed hem, fleece-lined",
+      "features_zh": "黑米拼色、不对称斜拼和斜领、胸前水钻蝴蝶、大片黑色蝴蝶翅膀珍珠镶边贴花、抽绳短裙带口袋米色罗纹下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 94-102cm (37-40in), waist approx stretch 68-90cm (27-35in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力94-102cm，腰围约弹力68-90cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Beige Asymmetric Butterfly Fleece Two-Piece Set (Rhinestone Butterfly Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET6_model.webp",
+          "r2_key": "clothes/SET6_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET6_top_white.webp",
+          "r2_key": "clothes/SET6_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET6_skirt_white.webp",
+          "r2_key": "clothes/SET6_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET6_top_front.jpg",
+          "r2_key": "clothes/SET6_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET6_skirt_front.jpg",
+          "r2_key": "clothes/SET6_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-7",
+      "kind": "clothes",
+      "sort": 107,
+      "index": "SET-7",
+      "name_en": "Navy and Beige Bow Scarf-Collar Fleece Two-Piece Set (Pearl-Fringe Top + Drawstring Mini Skirt)",
+      "name_zh": "藏青米色蝴蝶结围巾领加绒两件套（珍珠流苏上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 55,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Navy and beige, beige ribbed shawl/scarf collar forming a large bow, pearl fringe tassels, beige ribbed cuffs, asymmetric cross-over hem with beige trim, drawstring mini skirt with pockets and beige ribbed hem, fleece-lined",
+      "features_zh": "藏青米色拼色、米色罗纹围巾领大蝴蝶结、珍珠流苏、米色罗纹袖口、不规则交叉下摆米色镶边、抽绳短裙带口袋米色罗纹下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 94-102cm (37-40in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力94-102cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Navy and Beige Bow Scarf-Collar Fleece Two-Piece Set (Pearl-Fringe Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET7_model.webp",
+          "r2_key": "clothes/SET7_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET7_top_white.webp",
+          "r2_key": "clothes/SET7_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET7_skirt_white.webp",
+          "r2_key": "clothes/SET7_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET7_top_front.jpg",
+          "r2_key": "clothes/SET7_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET7_skirt_front.jpg",
+          "r2_key": "clothes/SET7_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-8",
+      "kind": "clothes",
+      "sort": 108,
+      "index": "SET-8",
+      "name_en": "Black and Gold Brocade Chinese-Style Fleece Two-Piece Set (Horse-Appliqué Mandarin-Collar Top + Drawstring Mini Skirt)",
+      "name_zh": "黑金织锦新中式加绒两件套（小马贴花立领上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 59,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Black and gold, gold brocade mandarin collar, cuffs and hem bands, three colorful beaded horse appliqués with small gold buttons, drawstring mini skirt with gold chain-trim pockets and brocade hem, fleece-lined",
+      "features_zh": "黑金拼色、金色织锦立领袖口下摆、三只彩色串珠小马贴花配小金扣、抽绳短裙金色链条口袋织锦下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 92-100cm (36-39in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力92-100cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Gold Brocade Chinese-Style Fleece Two-Piece Set (Horse-Appliqué Mandarin-Collar Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET8_model.webp",
+          "r2_key": "clothes/SET8_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET8_top_white.webp",
+          "r2_key": "clothes/SET8_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET8_skirt_white.webp",
+          "r2_key": "clothes/SET8_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET8_top_front.jpg",
+          "r2_key": "clothes/SET8_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET8_skirt_front.jpg",
+          "r2_key": "clothes/SET8_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-9",
+      "kind": "clothes",
+      "sort": 109,
+      "index": "SET-9",
+      "name_en": "Black and Brown Plaid Sailor-Collar Fleece Two-Piece Set (Belted Button Top + Drawstring Mini Skirt)",
+      "name_zh": "黑棕格纹海军领加绒两件套（腰带纽扣上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 55,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Black and brown, brown plaid sailor collar with braided trim, black inner collar, flower-shaped buttons, brown plaid belt with rhinestone double-ring buckle, drawstring mini skirt with pockets and plaid hem, fleece-lined",
+      "features_zh": "黑棕拼色、棕色格纹海军领编织镶边、黑色内领、花朵纽扣、棕色格纹腰带水钻双环扣、抽绳短裙带口袋格纹下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 94-102cm (37-40in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力94-102cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Brown Plaid Sailor-Collar Fleece Two-Piece Set (Belted Button Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET9_model.webp",
+          "r2_key": "clothes/SET9_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET9_top_white.webp",
+          "r2_key": "clothes/SET9_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET9_skirt_white.webp",
+          "r2_key": "clothes/SET9_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET9_top_front.jpg",
+          "r2_key": "clothes/SET9_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET9_skirt_front.jpg",
+          "r2_key": "clothes/SET9_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-10",
+      "kind": "clothes",
+      "sort": 110,
+      "index": "SET-10",
+      "name_en": "Black and Beige Houndstooth Asymmetric Wrap Fleece Two-Piece Set (Ruffle Pearl-Button Top + Pearl-Pocket Drawstring Mini Skirt)",
+      "name_zh": "黑米千鸟格不对称裹身加绒两件套（荷叶边珍珠纽扣上衣+珍珠口袋抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 55,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "S",
+      "features_en": "Black and beige, beige houndstooth mock-neck yoke with three pearl buttons, diagonal ruffle and black-gold chain trim, asymmetric wrap panels and curved cross-over hem, black sleeves with beige cuffs, drawstring mini skirt with pearl-trim pockets and beige hem, fleece-lined",
+      "features_zh": "黑米拼色、米色千鸟格小圆领育克三颗珍珠纽扣、斜向荷叶边黑金链条镶边、不对称裹身拼接弧形交叉下摆、黑色长袖米色袖口、抽绳短裙珍珠口袋边米色下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 88-96cm (35-38in), waist approx stretch 68-90cm (27-35in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力88-96cm，腰围约弹力68-90cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Beige Houndstooth Asymmetric Wrap Fleece Two-Piece Set (Ruffle Pearl-Button Top + Pearl-Pocket Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET10_model.webp",
+          "r2_key": "clothes/SET10_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET10_top_white.webp",
+          "r2_key": "clothes/SET10_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET10_skirt_white.webp",
+          "r2_key": "clothes/SET10_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET10_top_front.jpg",
+          "r2_key": "clothes/SET10_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET10_skirt_front.jpg",
+          "r2_key": "clothes/SET10_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-11",
+      "kind": "clothes",
+      "sort": 111,
+      "index": "SET-11",
+      "name_en": "Black Layered-Collar Fleece Two-Piece Set (Striped Shirt Collar Tweed Sailor Scarf Tulle-Sleeve Top + Drawstring Mini Skirt)",
+      "name_zh": "黑色叠领加绒两件套（条纹衬衫领粗花呢海军领巾网纱袖上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 65,
+      "tag_price_rmb": null,
+      "condition": "NWT (has hang tag)",
+      "size": "M",
+      "features_en": "Black, layered beige striped shirt collar, black inner neckline, brown tweed sailor scarf collar tied in front, beige chain trim on forearms, black sheer tulle puff lower sleeves, drawstring mini skirt with pockets, tweed hem and rhinestone letters, fleece-lined",
+      "features_zh": "黑色、米色条纹衬衫领叠黑色内领、棕色粗花呢海军领巾前系、袖子米色链条镶边、黑色网纱泡泡下袖、抽绳短裙带口袋粗花呢下摆水钻字母、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 104-113cm (41-44in), waist approx stretch 66-87cm (26-34in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力104-113cm，腰围约弹力66-87cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Layered-Collar Fleece Two-Piece Set (Striped Shirt Collar Tweed Sailor Scarf Tulle-Sleeve Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET11_model.webp",
+          "r2_key": "clothes/SET11_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET11_top_white.webp",
+          "r2_key": "clothes/SET11_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET11_skirt_white.webp",
+          "r2_key": "clothes/SET11_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET11_top_front.jpg",
+          "r2_key": "clothes/SET11_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET11_skirt_front.jpg",
+          "r2_key": "clothes/SET11_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-12",
+      "kind": "clothes",
+      "sort": 112,
+      "index": "SET-12",
+      "name_en": "Black Quilted Chinese-Style Two-Piece Set",
+      "name_zh": "黑色绗缝新中式两件套",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 65,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag",
+      "size": "S",
+      "features_en": "quilted padded Chinese top, no stretch bust; fleece skirt same series; autumn/winter",
+      "features_zh": null,
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust 94cm no stretch, waist stretches approx. 62-82 estcm",
+      "measurements_zh": null,
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Quilted Chinese-Style Two-Piece Set"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET12_model.webp",
+          "r2_key": "clothes/SET12_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET12_top_white.webp",
+          "r2_key": "clothes/SET12_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET12_skirt_white.webp",
+          "r2_key": "clothes/SET12_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET12_top_front.jpg",
+          "r2_key": "clothes/SET12_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET12_skirt_front.jpg",
+          "r2_key": "clothes/SET12_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-13",
+      "kind": "clothes",
+      "sort": 113,
+      "index": "SET-13",
+      "name_en": "Black Faux-Layered Striped Shirt Fleece Two-Piece Set (Tweed Asymmetric Panel Butterfly Bow Heart-Button Ruffle-Sleeve Top + Drawstring Mini Skirt)",
+      "name_zh": "黑色假两件条纹衬衫加绒两件套（粗花呢斜拼蝴蝶结爱心扣荷叶边袖上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 65,
+      "tag_price_rmb": null,
+      "condition": "NWT (has hang tag)",
+      "size": "M",
+      "features_en": "Black, beige striped shirt collar layered over crew neck, striped shirt hem, brown tweed asymmetric side panel, half-tweed half-black butterfly bow, heart buttons on diagonal placket, two striped ruffle bands on each sleeve, drawstring mini skirt with pockets and striped hem, fleece-lined",
+      "features_zh": "黑色、米色条纹衬衫领叠圆领、条纹衬衫下摆、棕色粗花呢斜拼侧片、半粗花呢半黑蝴蝶结、斜门襟爱心纽扣、袖子两道条纹荷叶边、抽绳短裙带口袋条纹下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 104-113cm (41-44in), waist approx stretch 68-90cm (27-35in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力104-113cm，腰围约弹力68-90cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Faux-Layered Striped Shirt Fleece Two-Piece Set (Tweed Asymmetric Panel Butterfly Bow Heart-Button Ruffle-Sleeve Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET13_model.webp",
+          "r2_key": "clothes/SET13_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET13_top_white.webp",
+          "r2_key": "clothes/SET13_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET13_skirt_white.webp",
+          "r2_key": "clothes/SET13_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET13_top_front.jpg",
+          "r2_key": "clothes/SET13_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET13_skirt_front.jpg",
+          "r2_key": "clothes/SET13_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "SET-14",
+      "kind": "clothes",
+      "sort": 114,
+      "index": "SET-14",
+      "name_en": "Navy V-Neck Scarf-Collar Fleece Two-Piece Set (Cream Ribbed Scarf Tie Top + Drawstring Mini Skirt)",
+      "name_zh": "藏青V领围巾领加绒两件套（米色罗纹长飘带上衣+抽绳短裙）",
+      "brand": "JCTTALY",
+      "type": "two-piece set",
+      "price_usd": 59,
+      "tag_price_rmb": null,
+      "condition": "NWOT (no hang tag visible)",
+      "size": "M",
+      "features_en": "Navy V-neck sweatshirt, cream ribbed scarf collar buttoned at V point with long pointed tie, small white 'alo' letter embroidery on chest and skirt (embroidery only, brand is JCTTALY per label), drawstring mini skirt with pockets and cream ribbed hem, fleece-lined",
+      "features_zh": "藏青V领卫衣、米色罗纹围巾领V尖纽扣固定长飘带、上衣和裙子小号白色alo字母刺绣（仅刺绣图案，品牌以领标JCTTALY为准）、抽绳短裙带口袋米色罗纹下摆、加绒",
+      "composition_en": null,
+      "composition_zh": null,
+      "measurements": "bust approx stretch 104-113cm (41-44in), waist approx stretch 64-85cm (25-33in); stretch estimated from SET-1 ratios (bust 92->100, waist 68->90)",
+      "measurements_zh": "胸围约弹力104-113cm，腰围约弹力64-85cm（按SET-1弹力比例估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Navy V-Neck Scarf-Collar Fleece Two-Piece Set (Cream Ribbed Scarf Tie Top + Drawstring Mini Skirt)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/SET14_model.webp",
+          "r2_key": "clothes/SET14_model.webp"
+        },
+        {
+          "role": "top_white",
+          "url": "/clothes/img/SET14_top_white.webp",
+          "r2_key": "clothes/SET14_top_white.webp"
+        },
+        {
+          "role": "skirt_white",
+          "url": "/clothes/img/SET14_skirt_white.webp",
+          "r2_key": "clothes/SET14_skirt_white.webp"
+        },
+        {
+          "role": "top_front",
+          "url": "/clothes/img/SET14_top_front.jpg",
+          "r2_key": "clothes/SET14_top_front.jpg"
+        },
+        {
+          "role": "skirt_front",
+          "url": "/clothes/img/SET14_skirt_front.jpg",
+          "r2_key": "clothes/SET14_skirt_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-57",
+      "kind": "clothes",
+      "sort": 57,
+      "index": 57,
+      "name_en": "Grey Thin-Knit Two-Piece Sweater Set (Pearl Flower Beaded V Cardigan + Halter Inner)",
+      "name_zh": "灰色薄针织两件套（珍珠小花串珠V领开衫+挂脖内搭）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 32,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": "TO CONFIRM",
+      "features_en": "Heather grey fine thin knit, open long-sleeve cardigan deep V edge with pearl flower beading and dark beaded chain trim, round knit ball button at chest, matching halter-neck inner with beaded chain neckline and pearl flowers; wear together or separately",
+      "features_zh": "花灰色细薄针织、长袖开衫深V边珍珠小花加深色串珠链、胸前毛线球扣、同款挂脖内搭串珠链领口珍珠小花；可成套可拆穿",
+      "composition_en": "no composition label; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "TO CONFIRM (bust/length not yet given)",
+      "measurements_zh": "待确认（胸围/衣长还没给）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Grey Thin-Knit Two-Piece Sweater Set (Pearl Flower Beaded V Cardigan + Halter Inner)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C57_model.webp",
+          "r2_key": "clothes/C57_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C57_front_white.jpg",
+          "r2_key": "clothes/C57_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C57_front.jpg",
+          "r2_key": "clothes/C57_front.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/C57_detail.jpg",
+          "r2_key": "clothes/C57_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-58",
+      "kind": "clothes",
+      "sort": 58,
+      "index": 58,
+      "name_en": "Black Zip Knit Cardigan (Star Zipper Pulls, Metal Logo)",
+      "name_zh": "黑色拉链针织开衫（星星拉链头、金属标）",
+      "brand": "FAIRWHALE 马克华菲",
+      "type": "sweater/cardigan",
+      "price_usd": 45,
+      "tag_price_rmb": 599,
+      "condition": "new with tags",
+      "size": "M (160/84A)",
+      "features_en": "Black fine knit, mock neck, silver two-way zipper with four-point star pulls top and bottom, oval metal logo at chest, curved under-bust seam, princess lines, fitted cropped hem",
+      "features_zh": "黑色细针织、半高领、银色双头拉链上下四角星拉链头、胸前椭圆金属标、胸下弧形分割线、竖向省道、修身短款",
+      "composition_en": "polyester 28.9%, acrylic 25.4%, viscose 24.3%, nylon 21.4%",
+      "composition_zh": "面料：聚酯纤维28.9%、腈纶25.4%、粘纤24.3%、锦纶21.4%",
+      "measurements": "bust stretches 90-110cm (35-43in), length approx. 52cm (20in) estimated from photo",
+      "measurements_zh": "胸围弹力90-110cm，衣长约52cm（估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Zip Knit Cardigan (Star Zipper Pulls, Metal Logo)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C58_model.webp",
+          "r2_key": "clothes/C58_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C58_front_white.jpg",
+          "r2_key": "clothes/C58_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C58_front.jpg",
+          "r2_key": "clothes/C58_front.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/C58_detail.jpg",
+          "r2_key": "clothes/C58_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-59",
+      "kind": "clothes",
+      "sort": 59,
+      "index": 59,
+      "name_en": "Black Ribbed Zip Cardigan (Cream Trim, Letter C Varsity Style)",
+      "name_zh": "黑色竖罗纹拉链开衫（米色镶边、字母C学院风）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": "see measurements",
+      "features_en": "Black vertical ribbed knit, V-neck, cream trim along V and zip placket, cream letter C at chest, silver two-way zipper, ribbed hem and cuffs, cropped fitted varsity style",
+      "features_zh": "黑色竖罗纹针织、V领、米色镶边沿V领和拉链门襟、胸前米色字母C、银色双头拉链、罗纹下摆袖口、修身短款学院风",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 100-120cm (39-47in), length approx. 50cm (20in) estimated from photo",
+      "measurements_zh": "胸围弹力100-120cm，衣长约50cm（估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black Ribbed Zip Cardigan (Cream Trim, Letter C Varsity Style)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C59_model.webp",
+          "r2_key": "clothes/C59_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C59_front_white.jpg",
+          "r2_key": "clothes/C59_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C59_front.jpg",
+          "r2_key": "clothes/C59_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-60",
+      "kind": "clothes",
+      "sort": 60,
+      "index": 60,
+      "name_en": "Marled Navy Wool-Cashmere Cardigan (Gold Heart Buttons)",
+      "name_zh": "蓝紫灰混色羊毛山羊绒开衫（金色爱心扣）",
+      "brand": "ZHI SHU",
+      "type": "sweater/cardigan",
+      "price_usd": 65,
+      "tag_price_rmb": 1699,
+      "condition": "new with tags",
+      "size": "F (free size)",
+      "features_en": "Blue-violet-grey marled knit, navy ribbed crew neck, button placket, hem and cuffs, five gold heart buttons, raglan sleeves, relaxed fit",
+      "features_zh": "蓝紫灰混色花纱针织、深藏青罗纹圆领门襟下摆袖口、5颗金色爱心扣、插肩袖、宽松版型",
+      "composition_en": "76% wool, 24% cashmere",
+      "composition_zh": "面料：76%绵羊毛、24%山羊绒",
+      "measurements": "bust stretches 104-124cm (41-49in), length approx. 55cm (22in) estimated from photo",
+      "measurements_zh": "胸围弹力104-124cm，衣长约55cm（估算）",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Marled Navy Wool-Cashmere Cardigan (Gold Heart Buttons)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C60_model.webp",
+          "r2_key": "clothes/C60_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C60_front_white.jpg",
+          "r2_key": "clothes/C60_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C60_front.jpg",
+          "r2_key": "clothes/C60_front.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/C60_detail.jpg",
+          "r2_key": "clothes/C60_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-61",
+      "kind": "clothes",
+      "sort": 61,
+      "index": 61,
+      "name_en": "Chevron Colorblock Sweater (Dark Brown, Cream Fuzzy Stripe, Navy)",
+      "name_zh": "V形拼色毛衣（深棕、米白毛绒条、深蓝）",
+      "brand": "7MODIFIER",
+      "type": "sweater/cardigan",
+      "price_usd": 39,
+      "tag_price_rmb": 499,
+      "condition": "new with tags",
+      "size": "M (160/84A)",
+      "features_en": "Dark brown mock-neck upper body, wide cream fuzzy chevron stripe across chest and sleeves, deep navy lower body and wide sleeves, chunky textured knit, long relaxed oversized fit (75cm)",
+      "features_zh": "深棕半高领上半身、米白毛绒V形宽条贯穿胸前和袖子、深蓝下半身和宽袖、粗针织纹理、长款宽松版型（衣长75cm）",
+      "composition_en": "by yarn color: dark yarn 59.7% acrylic, 21.6% nylon, 15.6% wool, 3.1% spandex; cream yarn 79.4% nylon, 20.6% acrylic; blue yarn 96.3% acrylic, 3.7% nylon",
+      "composition_zh": "面料（按纱线颜色）：深色纱59.7%腈纶、21.6%锦纶、15.6%绵羊毛、3.1%氨纶；白色纱79.4%锦纶、20.6%腈纶；蓝色纱96.3%腈纶、3.7%锦纶",
+      "measurements": "bust stretches 114-150cm (45-59in), length 75cm (30in), long oversized fit reaching hip to mid-thigh",
+      "measurements_zh": "胸围弹力114-150cm，衣长75cm，长款宽松版型，到臀部至大腿中部",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Chevron Colorblock Sweater (Dark Brown, Cream Fuzzy Stripe, Navy)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C61_model.webp",
+          "r2_key": "clothes/C61_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C61_front_white.jpg",
+          "r2_key": "clothes/C61_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C61_front.jpg",
+          "r2_key": "clothes/C61_front.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/C61_detail.jpg",
+          "r2_key": "clothes/C61_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-62",
+      "kind": "clothes",
+      "sort": 62,
+      "index": 62,
+      "name_en": "Beige Brown Vertical Stripe Knit Polo Cardigan",
+      "name_zh": "米咖竖条纹针织翻领开衫",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": null,
+      "features_en": "Beige/brown vertical stripes, pointed polo collar with stripe trim, solid beige placket, tortoiseshell buttons, long sleeves with striped cuffs, fine knit",
+      "features_zh": "米咖竖条纹、翻领条纹边、纯色米色门襟、玳瑁扣、长袖条纹袖口、细针织薄款",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 106-130cm (42-51in), length 60cm (24in), regular fit to hip",
+      "measurements_zh": "胸围弹力106-130cm，衣长60cm，常规版型到臀部",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Beige Brown Vertical Stripe Knit Polo Cardigan"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C62_model.webp",
+          "r2_key": "clothes/C62_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C62_front_white.jpg",
+          "r2_key": "clothes/C62_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C62_front.jpg",
+          "r2_key": "clothes/C62_front.jpg"
+        },
+        {
+          "role": "detail",
+          "url": "/clothes/img/C62_detail.jpg",
+          "r2_key": "clothes/C62_detail.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-63",
+      "kind": "clothes",
+      "sort": 63,
+      "index": 63,
+      "name_en": "Coral Pink Cable Knit Cardigan (Small Black Polo-Player Embroidery)",
+      "name_zh": "珊瑚粉绞花针织开衫（胸前黑色小马球刺绣）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": null,
+      "features_en": "Coral pink all-over cable knit, round neckline, matching coral buttons, long sleeves ribbed cuffs, ribbed hem, small black polo-player embroidery at left chest; brand not stated, no tag to verify",
+      "features_zh": "珊瑚粉满身绞花、圆领、同色纽扣、长袖罗纹袖口、罗纹下摆、左胸黑色小马球刺绣；无吊牌不写品牌",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 100-130cm (39-51in), length 65cm (26in)",
+      "measurements_zh": "胸围弹力100-130cm，衣长65cm",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Coral Pink Cable Knit Cardigan (Small Black Polo-Player Embroidery)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C63_model.webp",
+          "r2_key": "clothes/C63_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C63_front_white.jpg",
+          "r2_key": "clothes/C63_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C63_front.jpg",
+          "r2_key": "clothes/C63_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-64",
+      "kind": "clothes",
+      "sort": 64,
+      "index": 64,
+      "name_en": "Abstract Colorblock Mock Neck Sweater (Blue, Mustard, Brown, Taupe)",
+      "name_zh": "抽象拼色半高领毛衣（蓝、姜黄、咖、灰褐）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 39,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": null,
+      "features_en": "Brown ribbed mock neck, light blue sleeves and side panels, taupe and dark brown sweeping curved panels, bold mustard curved shapes, two mustard stripes on each forearm, brown ribbed cuffs and hem",
+      "features_zh": "咖色罗纹半高领、浅蓝袖子和侧片、灰褐与深咖弧形大色块、姜黄弧形图案、双袖各两道姜黄条、咖色罗纹袖口下摆",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 100-120cm (39-47in), length 58cm (23in), regular fit to hip/waistband",
+      "measurements_zh": "胸围弹力100-120cm，衣长58cm，常规版型到臀部/裤腰",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Abstract Colorblock Mock Neck Sweater (Blue, Mustard, Brown, Taupe)"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C64_model.webp",
+          "r2_key": "clothes/C64_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C64_front_white.jpg",
+          "r2_key": "clothes/C64_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C64_front.jpg",
+          "r2_key": "clothes/C64_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-65",
+      "kind": "clothes",
+      "sort": 65,
+      "index": 65,
+      "name_en": "Light Blue Fine-Knit Cropped Zip Hoodie with Cream Drawstrings",
+      "name_zh": "浅蓝细针织短款拉链连帽衫（米色抽绳）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": null,
+      "features_en": "Pale light blue fine knit, attached hood, cream drawstrings with metal tips, silver front zipper, ribbed upper chest, horizontal mid-chest seam, wide ribbed hem, long sleeves with ribbed outer-arm stripe and ribbed cuffs, cropped",
+      "features_zh": "浅蓝细针织、连帽、米色抽绳金属头、银色前拉链、上胸罗纹、胸前横拼缝、宽罗纹下摆、长袖外侧罗纹条罗纹袖口、短款",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 108-130cm (43-51in), length 50cm (20in), cropped to waist",
+      "measurements_zh": "胸围弹力108-130cm，衣长50cm，短款到腰",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Light Blue Fine-Knit Cropped Zip Hoodie with Cream Drawstrings"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C65_model.webp",
+          "r2_key": "clothes/C65_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C65_front_white.jpg",
+          "r2_key": "clothes/C65_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C65_front.jpg",
+          "r2_key": "clothes/C65_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-66",
+      "kind": "clothes",
+      "sort": 66,
+      "index": 66,
+      "name_en": "Black and Cream Pearl Pocket Cropped Knit Cardigan",
+      "name_zh": "黑白珍珠口袋短款针织开衫",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 39,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": null,
+      "features_en": "Black textured cable knit, cream scalloped collar/placket/cuffs/hem, pearl-rhinestone flower top button, pearl buttons, two chest pockets with cream scalloped outline and crochet flaps clustered with pearls, cropped",
+      "features_zh": "黑色纹理绞花针织、米白花边领/门襟/袖口/下摆、领口珍珠水钻花扣、珍珠扣、双胸袋米白花边勾边加钩织珍珠袋盖、短款",
+      "composition_en": "no composition label visible; fiber not stated, do not guess",
+      "composition_zh": "无成分标签，不写成分，不猜纤维",
+      "measurements": "bust stretches 90-120cm (35-47in), length 46cm (18in), cropped above waist",
+      "measurements_zh": "胸围弹力90-120cm，衣长46cm，短款到腰上",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Black and Cream Pearl Pocket Cropped Knit Cardigan"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C66_model.webp",
+          "r2_key": "clothes/C66_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C66_front_white.jpg",
+          "r2_key": "clothes/C66_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C66_front.jpg",
+          "r2_key": "clothes/C66_front.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+    },
+    {
+      "id": "C-67",
+      "kind": "clothes",
+      "sort": 67,
+      "index": 67,
+      "name_en": "Cream Black Stripe Sage Green Knit Cardigan with Ruffle Cuffs",
+      "name_zh": "米白黑条纹鼠尾草绿针织开衫（荷叶袖口）",
+      "brand": null,
+      "type": "sweater/cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": null,
+      "condition": "new, no hang tag visible",
+      "size": "M",
+      "features_en": "Cream upper chest/shoulders, sage green ribbed round neckline, wide thin black-and-cream horizontal stripe band across torso and sleeves, sage green lower torso and lower sleeves, dark buttons, dropped shoulders, cream ruffled cuffs",
+      "features_zh": "米白上胸肩部、鼠尾草绿罗纹圆领、黑白细横条纹大色块贯穿衣身和袖子、下半身和下袖鼠尾草绿、深色扣、落肩、米白荷叶袖口",
+      "composition_en": "75% viscose, 25% polyester (label)",
+      "composition_zh": "面料：75%粘纤、25%聚酯纤维（标签）",
+      "measurements": "bust stretches 108-130cm (43-51in), length 59cm (23in), relaxed fit to waistband/upper hip",
+      "measurements_zh": "胸围弹力108-130cm，衣长59cm，宽松版型到裤腰/臀上",
+      "keywords": [
+        "Redmond",
+        "Seattle",
+        "Bellevue",
+        "local pickup",
+        "petite",
+        "Asian size",
+        "Cream Black Stripe Sage Green Knit Cardigan with Ruffle Cuffs"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "model",
+          "url": "/clothes/img/C67_model.webp",
+          "r2_key": "clothes/C67_model.webp"
+        },
+        {
+          "role": "front_white",
+          "url": "/clothes/img/C67_front_white.jpg",
+          "r2_key": "clothes/C67_front_white.jpg"
+        },
+        {
+          "role": "front",
+          "url": "/clothes/img/C67_front.jpg",
+          "r2_key": "clothes/C67_front.jpg"
+        },
+        {
+          "role": "detail_label",
+          "url": "/clothes/img/C67_detail_label.jpg",
+          "r2_key": "clothes/C67_detail_label.jpg"
+        }
+      ],
+      "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
     }
   ]
 }
