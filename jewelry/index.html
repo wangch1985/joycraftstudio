@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handmade Jewelry Sets — JoyCraft Studio, Redmond Pickup</title>
+<meta name="description" content="Handmade beaded jewelry sets by JoyCraft Studio in Redmond. One of a kind, local pickup.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:680px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;padding:24px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.meta{color:#666;font-size:14px;line-height:1.6;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.8;font-size:14px}a{color:#b3541e}</style></head><body>
+<header><h1>Handmade Jewelry Sets 手工首饰套装</h1>
+<p class="sub">Every piece is designed and made by hand at Joycraft Studio, so no two are ever exactly the same — yours will be truly one of a kind.</p>
+<p class="sub">每套都是手工设计制作，独一无二。套装含长链、短链和手链（手链在套装中免费，J-1 除外），也可以单买。任选 3 件 8 折，颜色可以定制。</p>
+<p class="sub">Redmond local pickup only · Cash / Zelle / PayPal / cards · Any 3 pieces, 20% off · Custom colors on request<br>
+<a href="../clothes/">Asian Size Clothes 衣服</a> · <a href="../">JoyCraft Studio Home</a> · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></p></header>
+<div class="grid" id="grid"><p>Loading…</p></div>
+<footer>Click photo for full set view · 点击图片看全图</footer>
+<script src="../assets/app.js"></script><script>
+const{esc}=Joycraft;
+Joycraft.loadItems('jewelry').then(items=>{
+ document.getElementById('grid').innerHTML=items.sort((a,b)=>a.sort-b.sort).map(i=>{
+  const c=i.photos[0]?.url||'',f=i.photos[1]?.url||c;
+  return `<div class="card"><img src="${esc(c)}" loading="lazy" alt="${esc(i.id)}" onclick="this.src=this.src.includes('combo')?'${esc(f)}':'${esc(c)}'">
+  <div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
+  <div class="meta"><b>${esc(i.id)} ${esc(i.name_en||i.name||'')}</b><br>${esc(i.pieces||'')}<br>
+  ${esc(i.material_en||'')} · ${esc(i.material_zh||'')}<br>Click photo for full set view · 点击图片看全图</div></div></div>`}).join('');
+});
+</script></body></html>

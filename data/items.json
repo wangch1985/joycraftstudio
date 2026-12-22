@@ -1,0 +1,2940 @@
+{
+  "generated": "2026-12-21",
+  "counts": {
+    "clothes": 54,
+    "jewelry": 22,
+    "total": 76
+  },
+  "items": [
+    {
+      "id": "C-1",
+      "kind": "clothes",
+      "sort": 1,
+      "index": 1,
+      "name_en": "PRICH Wool Long Coat",
+      "name_zh": "羊毛长款大衣",
+      "brand": "PRICH",
+      "type": "coat",
+      "price_usd": 59,
+      "tag_price_rmb": 2380,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Light blue, tailored, office elegant",
+      "features_zh": "浅蓝色、修身剪裁、通勤优雅",
+      "composition_en": "Shell: 81% wool, 19% nylon (trace other fibers). Lining: 96% polyester, 4% spandex",
+      "composition_zh": "面料：81%羊毛、19%锦纶。里料：96%聚酯纤维、4%氨纶",
+      "measurements": "bust 90cm (35in), length 98cm (39in)",
+      "measurements_zh": "胸围90cm，衣长98cm",
+      "keywords": [
+        "PRICH",
+        "wool coat",
+        "long coat",
+        "light blue",
+        "tailored",
+        "office",
+        "elegant",
+        "fall",
+        "winter",
+        "size S",
+        "petite",
+        "PRICH",
+        "羊毛大衣",
+        "长款大衣",
+        "浅蓝色",
+        "修身",
+        "通勤",
+        "优雅",
+        "秋冬",
+        "小码"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item1_front_en.jpg",
+          "r2_key": "clothes/item1_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item1_back_zh.jpg",
+          "r2_key": "clothes/item1_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-2",
+      "kind": "clothes",
+      "sort": 2,
+      "index": 2,
+      "name_en": "ROEM Check Dress",
+      "name_zh": "格纹长袖连衣裙",
+      "brand": "ROEM",
+      "type": "dress",
+      "price_usd": 36,
+      "tag_price_rmb": 1180,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Navy/gray check, A-line, office/holiday",
+      "features_zh": "藏青灰格纹、A字裙摆、通勤/节日",
+      "composition_en": "Main: 71% polyester, 29% wool. Contrast: 85% polyester, 13% viscose, 2% spandex. Lining: 100% polyester",
+      "composition_zh": "主面料：71%聚酯纤维、29%羊毛。拼接：85%聚酯纤维、13%粘胶、2%氨纶。里料：100%聚酯纤维",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "ROEM",
+        "check dress",
+        "plaid",
+        "navy",
+        "gray",
+        "A-line",
+        "office",
+        "holiday",
+        "winter",
+        "size S",
+        "petite",
+        "ROEM",
+        "格纹连衣裙",
+        "藏青色",
+        "灰色",
+        "A字裙",
+        "通勤",
+        "节日",
+        "秋冬",
+        "小码"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item2_front_en.jpg",
+          "r2_key": "clothes/item2_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item2_back_zh.jpg",
+          "r2_key": "clothes/item2_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-3",
+      "kind": "clothes",
+      "sort": 3,
+      "index": 3,
+      "name_en": "La Babité Plush Short Coat",
+      "name_zh": "毛绒短外套",
+      "brand": "La Babité",
+      "type": "coat",
+      "price_usd": 45,
+      "tag_price_rmb": 1099,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": "Gray-blue, plush, cozy winter",
+      "features_zh": "灰蓝色、毛绒柔软、冬季保暖",
+      "composition_en": "Outer: 51.1% polyester, 48.9% nylon. Lining: 100% polyester",
+      "composition_zh": "面料：51.1%聚酯纤维、48.9%锦纶。里料：100%聚酯纤维",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "La Babite",
+        "plush coat",
+        "plush coat",
+        "short coat",
+        "gray blue",
+        "winter",
+        "cozy",
+        "size S",
+        "petite",
+        "new with tags",
+        "La Babité",
+        "仿皮草外套",
+        "毛绒外套",
+        "短外套",
+        "灰蓝色",
+        "冬季",
+        "保暖",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item3_front_en.jpg",
+          "r2_key": "clothes/item3_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item3_back_zh.jpg",
+          "r2_key": "clothes/item3_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-4",
+      "kind": "clothes",
+      "sort": 4,
+      "index": 4,
+      "name_en": "E.LAND Pink Blazer Coat",
+      "name_zh": "粉色西装外套",
+      "brand": "E.LAND",
+      "type": "coat",
+      "price_usd": 39,
+      "tag_price_rmb": 1498,
+      "condition": "NWT",
+      "size": "M (165/88A)",
+      "features_en": "Light pink, double-breasted, office sweet",
+      "features_zh": "浅粉色、双排扣、通勤甜美",
+      "composition_en": "Shell: 64.2% polyester, 32.6% viscose, 3.2% spandex. Lining: 100% polyester",
+      "composition_zh": "面料：64.2%聚酯纤维、32.6%粘胶纤维、3.2%氨纶。里料：100%聚酯纤维",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "E.LAND",
+        "pink blazer",
+        "double breasted coat",
+        "light pink",
+        "office",
+        "spring",
+        "fall",
+        "size M",
+        "new with tags",
+        "E.LAND",
+        "粉色西装",
+        "双排扣外套",
+        "浅粉色",
+        "通勤",
+        "春秋",
+        "M码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item4_front_en.jpg",
+          "r2_key": "clothes/item4_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item4_back_zh.jpg",
+          "r2_key": "clothes/item4_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-5",
+      "kind": "clothes",
+      "sort": 5,
+      "index": 5,
+      "name_en": "E.LAND Pink Wool Coat",
+      "name_zh": "粉色羊毛大衣",
+      "brand": "E.LAND",
+      "type": "coat",
+      "price_usd": 49,
+      "tag_price_rmb": 1998,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Light pink, rose badge, sweet elegant",
+      "features_zh": "浅粉色、玫瑰徽章、甜美优雅",
+      "composition_en": "Shell: 50% wool, 50% polyester. Lining: 100% polyester",
+      "composition_zh": "主面料：50%羊毛、50%聚酯纤维。里料：100%聚酯纤维",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "E.LAND",
+        "pink wool coat",
+        "rose badge",
+        "light pink",
+        "sweet",
+        "elegant",
+        "winter",
+        "size S",
+        "petite",
+        "new with tags",
+        "E.LAND",
+        "粉色羊毛大衣",
+        "玫瑰徽章",
+        "浅粉色",
+        "甜美",
+        "优雅",
+        "冬季",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item5_front_en.jpg",
+          "r2_key": "clothes/item5_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item5_back_zh.jpg",
+          "r2_key": "clothes/item5_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-6",
+      "kind": "clothes",
+      "sort": 6,
+      "index": 6,
+      "name_en": "FXQ Plaid Down Long Coat",
+      "name_zh": "格纹羽绒长大衣",
+      "brand": "FXQ",
+      "type": "coat",
+      "price_usd": 79,
+      "tag_price_rmb": 1998,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "Black/white plaid, belt, detachable plush cuffs",
+      "features_zh": "黑白格纹、腰带、袖口毛毛可拆卸",
+      "composition_en": "Shell: 73% polyester, 10% acrylic, 7% cotton, 5% spandex, 5% cashmere blend. Fill: 90% white duck down. Detachable plush cuffs, belt included",
+      "composition_zh": "面料：73%聚酯纤维、10%腈纶、7%棉、5%氨纶、5%羊绒混纺。填充：90%白鸭绒。袖口毛毛可拆卸，含腰带",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "FXQ",
+        "plaid coat",
+        "down coat",
+        "long coat",
+        "black white",
+        "belted",
+        "plush cuffs",
+        "winter",
+        "warm",
+        "size S",
+        "petite",
+        "new with tags",
+        "FXQ",
+        "格纹大衣",
+        "羽绒大衣",
+        "长款大衣",
+        "黑白格纹",
+        "腰带",
+        "毛毛袖口",
+        "冬季",
+        "保暖",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item6_front_en.jpg",
+          "r2_key": "clothes/item6_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item6_back_zh.jpg",
+          "r2_key": "clothes/item6_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-7",
+      "kind": "clothes",
+      "sort": 7,
+      "index": 7,
+      "name_en": "Maria Luisa Black Wool Coat",
+      "name_zh": "黑色羊毛大衣",
+      "brand": "Maria Luisa",
+      "type": "coat",
+      "price_usd": 99,
+      "tag_price_rmb": 5999,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Black, double-breasted gold buttons, structured",
+      "features_zh": "纯黑色、双排金扣、版型挺括",
+      "composition_en": "Shell: 78.5% wool, 21.5% polyamide. Lining: 52.5% polyester, 47.5% viscose",
+      "composition_zh": "面料：78.5%羊毛、21.5%锦纶。里料：52.5%聚酯纤维、47.5%粘胶纤维",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "Maria Luisa",
+        "black wool coat",
+        "double breasted",
+        "gold buttons",
+        "structured",
+        "office",
+        "winter",
+        "size S",
+        "petite",
+        "new with tags",
+        "Maria Luisa",
+        "黑色羊毛大衣",
+        "双排扣",
+        "金扣",
+        "挺括",
+        "通勤",
+        "冬季",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item7_front_en.jpg",
+          "r2_key": "clothes/item7_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item7_back_zh.jpg",
+          "r2_key": "clothes/item7_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-8",
+      "kind": "clothes",
+      "sort": 8,
+      "index": 8,
+      "name_en": "La Chapelle Black Down Long Coat",
+      "name_zh": "黑色羽绒长大衣",
+      "brand": "La Chapelle",
+      "type": "coat",
+      "price_usd": 89,
+      "tag_price_rmb": 2299,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": "Black, big plush hood, slim warm",
+      "features_zh": "纯黑色、大毛领、修身保暖",
+      "composition_en": "Shell and lining: 100% polyester. Fill: 80% gray duck down, 132g. Plush collar",
+      "composition_zh": "面料、里料：100%聚酯纤维。填充：80%灰鸭绒，充绒132克。毛领",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "La Chapelle",
+        "black down coat",
+        "long puffer",
+        "plush hood",
+        "slim",
+        "warm",
+        "winter",
+        "size S",
+        "petite",
+        "new with tags",
+        "拉夏贝尔",
+        "黑色羽绒服",
+        "长款羽绒",
+        "狐狸毛领",
+        "修身",
+        "保暖",
+        "冬季",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item8_front_en.jpg",
+          "r2_key": "clothes/item8_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item8_back_zh.jpg",
+          "r2_key": "clothes/item8_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-9",
+      "kind": "clothes",
+      "sort": 9,
+      "index": 9,
+      "name_en": "La Chapelle White Long Padded Coat",
+      "name_zh": "白色长款棉服",
+      "brand": "La Chapelle",
+      "type": "coat",
+      "price_usd": 49,
+      "tag_price_rmb": 999,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "Cream white, green fur hood, fine details",
+      "features_zh": "米白色、绿色毛领、细节精致",
+      "composition_en": "Shell, lining and fill: 100% polyester. Green lining and fur hood trim, green snap details",
+      "composition_zh": "面料、里料、填充：100%聚酯纤维。绿色内衬与毛领，绿色按扣细节",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "La Chapelle",
+        "white padded coat",
+        "long puffer",
+        "green fur hood",
+        "cream",
+        "winter",
+        "warm",
+        "size S",
+        "petite",
+        "new with tags",
+        "拉夏贝尔",
+        "白色棉服",
+        "长款棉服",
+        "绿色毛领",
+        "米白色",
+        "冬季",
+        "保暖",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item9_front_en.jpg",
+          "r2_key": "clothes/item9_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item9_back_zh.jpg",
+          "r2_key": "clothes/item9_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-10",
+      "kind": "clothes",
+      "sort": 10,
+      "index": 10,
+      "name_en": "LOVES VTIMEN Burgundy Tweed Padded Coat",
+      "name_zh": "酒红粗花呢棉服",
+      "brand": "LOVES VTIMEN",
+      "type": "coat",
+      "price_usd": 89,
+      "tag_price_rmb": 3999,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "Burgundy tweed padded, gold buttons, belt, holiday",
+      "features_zh": "酒红粗花呢棉服、金扣、含腰带、节日款",
+      "composition_en": "Padded tweed coat with burgundy collar, cuffs and belt, gold buttons. Tags incomplete (no composition/size label), priced down accordingly",
+      "composition_zh": "粗花呢棉服，酒红领口、袖口与腰带，金扣。标签不全（无成分/尺码标），因此降价",
+      "measurements": null,
+      "measurements_zh": null,
+      "keywords": [
+        "LOVES VTIMEN",
+        "burgundy tweed coat",
+        "gold buttons",
+        "belt",
+        "holiday",
+        "Christmas",
+        "elegant",
+        "winter",
+        "size S",
+        "petite",
+        "new with tags",
+        "padded coat",
+        "LOVES VTIMEN",
+        "酒红大衣",
+        "粗花呢",
+        "金扣",
+        "腰带",
+        "节日",
+        "圣诞",
+        "优雅",
+        "冬季",
+        "小码",
+        "全新带吊牌",
+        "棉服"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item10_front_en.jpg",
+          "r2_key": "clothes/item10_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item10_back_zh.jpg",
+          "r2_key": "clothes/item10_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-11",
+      "kind": "clothes",
+      "sort": 11,
+      "index": 11,
+      "name_en": "ZHI SHU Striped Knit Sweater",
+      "name_zh": "条纹针织毛衣",
+      "brand": "ZHI SHU",
+      "type": "sweater",
+      "price_usd": 39,
+      "tag_price_rmb": 1699,
+      "condition": "NWT",
+      "size": "F (free size)",
+      "features_en": "Cream/gray stripe, ruffle trim, cozy",
+      "features_zh": "奶白灰条纹、荷叶边、柔软保暖",
+      "composition_en": "55% wool, 18% mulberry silk, 15% mink, 12% anti-pilling fiber",
+      "composition_zh": "55%绵羊毛、18%桑蚕丝、15%水貂毛、12%抗起球纤维",
+      "measurements": "flat bust 84cm, stretches to 100cm",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "striped",
+        "wool silk",
+        "size S",
+        "petite",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "条纹",
+        "羊毛桑蚕丝",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item11_front_en.jpg",
+          "r2_key": "clothes/item11_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item11_back_zh.jpg",
+          "r2_key": "clothes/item11_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-12",
+      "kind": "clothes",
+      "sort": 12,
+      "index": 12,
+      "name_en": "ONE MORE Sequin Striped Pullover",
+      "name_zh": "亮片条纹套头衫",
+      "brand": "ONE MORE",
+      "type": "sweater",
+      "price_usd": 32,
+      "tag_price_rmb": 899,
+      "condition": "NWT",
+      "size": "165/88A",
+      "features_en": "Burgundy/cream stripe, sequins, ruffle neck",
+      "features_zh": "酒红奶白条纹、亮片、荷叶边领口",
+      "composition_en": "49% viscose, 32% polyester, 19% nylon",
+      "composition_zh": "49%粘纤、32%聚酯纤维、19%锦纶",
+      "measurements": "flat bust 112cm (44in), stretches to 130cm (51in)",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "sequin",
+        "striped",
+        "burgundy",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "亮片",
+        "条纹",
+        "酒红",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item12_front_en.jpg",
+          "r2_key": "clothes/item12_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item12_back_zh.jpg",
+          "r2_key": "clothes/item12_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-13",
+      "kind": "clothes",
+      "sort": 13,
+      "index": 13,
+      "name_en": "ONEMORE Off-Shoulder Jacquard Knit",
+      "name_zh": "一字领提花毛织衫",
+      "brand": "ONEMORE",
+      "type": "sweater",
+      "price_usd": 28,
+      "tag_price_rmb": 699,
+      "condition": "NWT",
+      "size": "XS (155/80A)",
+      "features_en": "Dusty pink, jacquard, off-shoulder",
+      "features_zh": "橡皮粉、提花、一字领",
+      "composition_en": "33.7% polylactic acid fiber, 27.2% acrylic, 21.9% nylon, 17.2% wool",
+      "composition_zh": "33.7%聚乳酸纤维、27.2%腈纶、21.9%锦纶、17.2%绵羊毛",
+      "measurements": "flat bust 100cm (39in), stretches to 130cm (51in)",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "off shoulder",
+        "jacquard",
+        "pink",
+        "XS",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "一字领",
+        "提花",
+        "橡皮粉",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item13_front_en.jpg",
+          "r2_key": "clothes/item13_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item13_back_zh.jpg",
+          "r2_key": "clothes/item13_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-14",
+      "kind": "clothes",
+      "sort": 14,
+      "index": 14,
+      "name_en": "ONE MORE Sequin Knit Pullover",
+      "name_zh": "珠片套头衫",
+      "brand": "ONE MORE",
+      "type": "sweater",
+      "price_usd": 35,
+      "tag_price_rmb": 1099,
+      "condition": "NWT",
+      "size": "XS (155/80A)",
+      "features_en": "Blue-green, sequins, open knit",
+      "features_zh": "蓝绿色、珠片、镂空针织",
+      "composition_en": "45% nylon, 43% acrylic, 9% wool, 2% mohair, 1% other",
+      "composition_zh": "45%锦纶、43%腈纶、9%绵羊毛、2%马海毛、1%其他纤维",
+      "measurements": "flat bust 110cm (43in), stretches to 130cm (51in)",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "sequin",
+        "blue",
+        "XS",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "珠片",
+        "蓝色",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item14_front_en.jpg",
+          "r2_key": "clothes/item14_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item14_back_zh.jpg",
+          "r2_key": "clothes/item14_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-15",
+      "kind": "clothes",
+      "sort": 15,
+      "index": 15,
+      "name_en": "E.LAND Tweed Vest Blouse",
+      "name_zh": "格纹马甲衬衫",
+      "brand": "E.LAND",
+      "type": "blouse",
+      "price_usd": 22,
+      "tag_price_rmb": 698,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Green plaid tweed, bow collar, layered look",
+      "features_zh": "绿色格纹粗花呢、蝴蝶结领、假两件",
+      "composition_en": "Tweed vest + blouse sleeves",
+      "composition_zh": "粗花呢马甲拼接衬衫袖",
+      "measurements": "bust 94cm (37in), no stretch, side zip",
+      "measurements_zh": null,
+      "keywords": [
+        "blouse",
+        "tweed",
+        "plaid",
+        "bow collar",
+        "green",
+        "size S",
+        "NWT",
+        "衬衫",
+        "粗花呢",
+        "格纹",
+        "蝴蝶结领",
+        "绿色",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item15_front_en.jpg",
+          "r2_key": "clothes/item15_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item15_back_zh.jpg",
+          "r2_key": "clothes/item15_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-16",
+      "kind": "clothes",
+      "sort": 16,
+      "index": 16,
+      "name_en": "ROEM Argyle Knit Sweater",
+      "name_zh": "菱格针织毛衣",
+      "brand": "ROEM",
+      "type": "sweater",
+      "price_usd": 22,
+      "tag_price_rmb": 698,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Gray-blue, argyle sequin pattern, soft",
+      "features_zh": "灰蓝色、菱格珠片、柔软",
+      "composition_en": "52% acrylic, 40% nylon, 8% wool",
+      "composition_zh": "52%腈纶、40%锦纶、8%绵羊毛",
+      "measurements": "flat bust 100cm (39in), stretches to 120cm (47in)",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "argyle",
+        "gray blue",
+        "size S",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "菱格",
+        "灰蓝色",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item16_front_en.jpg",
+          "r2_key": "clothes/item16_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item16_back_zh.jpg",
+          "r2_key": "clothes/item16_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-17",
+      "kind": "clothes",
+      "sort": 17,
+      "index": 17,
+      "name_en": "ONE MORE Flower Knit Pullover",
+      "name_zh": "小花套头衫",
+      "brand": "ONE MORE",
+      "type": "sweater",
+      "price_usd": 32,
+      "tag_price_rmb": 899,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Cream white, 3D flowers, sheer knit",
+      "features_zh": "奶白色、立体小花、透视针织",
+      "composition_en": "30.9% nylon, 27.9% acrylic, 18.7% wool, 16.2% mohair, 6.3% polyester",
+      "composition_zh": "30.9%锦纶、27.9%腈纶、18.7%绵羊毛、16.2%马海毛、6.3%聚酯纤维",
+      "measurements": "flat bust 112cm (44in), stretches to 130cm (51in)",
+      "measurements_zh": null,
+      "keywords": [
+        "sweater",
+        "knit",
+        "flower",
+        "cream",
+        "size S",
+        "NWT",
+        "毛衣",
+        "针织衫",
+        "小花",
+        "白色",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item17_front_en.jpg",
+          "r2_key": "clothes/item17_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item17_back_zh.jpg",
+          "r2_key": "clothes/item17_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-18",
+      "kind": "clothes",
+      "sort": 18,
+      "index": 18,
+      "name_en": "NIUJINTANG Scarf Collar Cardigan",
+      "name_zh": "围巾领针织开衫",
+      "brand": "NIUJINTANG",
+      "type": "cardigan",
+      "price_usd": 35,
+      "tag_price_rmb": 999,
+      "condition": "NWT",
+      "size": "L",
+      "features_en": "Apricot cream, scarf collar, super soft",
+      "features_zh": "杏色、围巾领、超级柔软",
+      "composition_en": "Soft knit",
+      "composition_zh": "成分见耐久性标签",
+      "measurements": "flat bust 94cm (37in), stretches to 130cm (51in)",
+      "measurements_zh": null,
+      "keywords": [
+        "cardigan",
+        "knit",
+        "scarf collar",
+        "cream",
+        "soft",
+        "NWT",
+        "开衫",
+        "针织衫",
+        "围巾领",
+        "杏色",
+        "柔软",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item18_front_en.jpg",
+          "r2_key": "clothes/item18_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item18_back_zh.jpg",
+          "r2_key": "clothes/item18_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-19",
+      "kind": "clothes",
+      "sort": 19,
+      "index": 19,
+      "name_en": "ONEMORE Fuzzy Knit Cardigan",
+      "name_zh": "毛绒针织开衫",
+      "brand": "ONEMORE",
+      "type": "cardigan",
+      "price_usd": 32,
+      "tag_price_rmb": 899,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": "Blue-green, fuzzy, super soft, V-neck",
+      "features_zh": "蓝绿色、毛绒感、超软、V领",
+      "composition_en": "84% nylon, 16% acrylic",
+      "composition_zh": "84%锦纶、16%腈纶",
+      "measurements": "flat bust 110cm (43in), stretches to 140cm (55in)",
+      "measurements_zh": null,
+      "keywords": [
+        "cardigan",
+        "knit",
+        "fuzzy",
+        "green",
+        "soft",
+        "size S",
+        "NWT",
+        "开衫",
+        "针织衫",
+        "毛绒",
+        "蓝绿色",
+        "超软",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item19_front_en.jpg",
+          "r2_key": "clothes/item19_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item19_back_zh.jpg",
+          "r2_key": "clothes/item19_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-20",
+      "kind": "clothes",
+      "sort": 20,
+      "index": 20,
+      "name_en": "PUELLA Bear Knit Cardigan",
+      "name_zh": "小熊针织开衫",
+      "brand": "PUELLA",
+      "type": "cardigan",
+      "price_usd": 23,
+      "tag_price_rmb": 499,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": "Black ribbed, polar bear back, pockets",
+      "features_zh": "黑色竖纹、背面北极熊、有口袋",
+      "composition_en": "59% acrylic, 31.1% polyester, 9.9% nylon",
+      "composition_zh": "59%腈纶、31.1%聚酯纤维、9.9%锦纶",
+      "measurements": "flat bust 110cm (43in), stretches to 135cm (53in)",
+      "measurements_zh": null,
+      "keywords": [
+        "cardigan",
+        "knit",
+        "bear",
+        "black",
+        "size S",
+        "NWT",
+        "开衫",
+        "针织衫",
+        "小熊",
+        "黑色",
+        "小码",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item20_front_en.jpg",
+          "r2_key": "clothes/item20_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item20_back_zh.jpg",
+          "r2_key": "clothes/item20_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-21",
+      "kind": "clothes",
+      "sort": 21,
+      "index": 21,
+      "name_en": "All Beauty Store Wool Long Coat",
+      "name_zh": "羊毛长款大衣",
+      "brand": "All Beauty Store",
+      "type": "coat",
+      "price_usd": 75,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "M",
+      "features_en": "detachable plush collar",
+      "features_zh": "毛领可拆卸",
+      "composition_en": "Shell: 65% wool, 25% cashmere, 10% viscose. Lining: 100% viscose. Woolmark label.",
+      "composition_zh": "面料：65%羊毛、25%羊绒、10%粘胶。里料：100%粘胶。Woolmark标。",
+      "measurements": "bust 100cm (39in), length 105cm (41in), waist 86cm (34in), shoulder 44cm (17in)",
+      "measurements_zh": "胸围100cm（39in），衣长105cm（41in），腰围86cm（34in），肩宽44cm（17in）",
+      "keywords": [
+        "wool coat",
+        "long coat",
+        "cashmere blend",
+        "taupe",
+        "plush collar",
+        "winter coat",
+        "size M",
+        "Seattle",
+        "Redmond local pickup",
+        "羊毛大衣",
+        "长款大衣",
+        "羊绒混纺",
+        "灰褐色",
+        "毛绒领",
+        "冬季大衣",
+        "M码",
+        "本地自提"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item21_front_en.jpg",
+          "r2_key": "clothes/item21_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item21_back_zh.jpg",
+          "r2_key": "clothes/item21_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-22",
+      "kind": "clothes",
+      "sort": 22,
+      "index": 22,
+      "name_en": "ailiya (script label, reading uncertain) Ivory Wool Coat",
+      "name_zh": "米白色羊毛外套",
+      "brand": "ailiya (script label, reading uncertain)",
+      "type": "coat",
+      "price_usd": 65,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "L",
+      "features_en": "textured floral/snowflake boucle applique, 3/4 sleeve, pockets, round neck",
+      "features_zh": "立体花朵/雪花圈圈绒设计，七分袖，有口袋，圆领",
+      "composition_en": "Shell: 100% wool (label: 成份 100% 羊毛). Lining composition not shown.",
+      "composition_zh": "面料：100%羊毛。里料成分未显示。",
+      "measurements": "flat bust 114cm (45in), length 70cm (28in), waist 120cm (47in)",
+      "measurements_zh": "平铺胸围114cm（45in），衣长70cm（28in），腰围120cm（47in）",
+      "keywords": [
+        "100% wool coat",
+        "ivory coat",
+        "cream coat",
+        "textured floral",
+        "boucle",
+        "3/4 sleeve",
+        "designer style",
+        "winter coat",
+        "size L",
+        "Seattle",
+        "Redmond local pickup",
+        "100%羊毛外套",
+        "米白色外套",
+        "奶油色",
+        "立体花朵",
+        "七分袖",
+        "设计款",
+        "不撞衫",
+        "冬季外套",
+        "L码",
+        "本地自提"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item22_front_en.jpg",
+          "r2_key": "clothes/item22_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item22_back_zh.jpg",
+          "r2_key": "clothes/item22_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-23",
+      "kind": "clothes",
+      "sort": 23,
+      "index": 23,
+      "name_en": "Candie's Wool Coat",
+      "name_zh": "羊毛外套",
+      "brand": "Candie's",
+      "type": "coat",
+      "price_usd": 45,
+      "tag_price_rmb": 699,
+      "condition": "NWT",
+      "size": "XS/S (155/80A)",
+      "features_en": "light blue/gray, single button, pockets, chest welt pocket",
+      "features_zh": "浅蓝灰色、一粒扣、有口袋、胸前袋",
+      "composition_en": "Shell: 42.3% polyester, 41.0% wool, 16.7% acrylic. Lining: 100% polyester.",
+      "composition_zh": "面料：42.3%聚酯纤维、41.0%羊毛、16.7%腈纶。里料：100%聚酯纤维。",
+      "measurements": "bust 96cm (38in), waist 100cm (39in), length 70cm (28in)",
+      "measurements_zh": "胸围96cm（38in），腰围100cm（39in），衣长70cm（28in）",
+      "keywords": [
+        "wool coat",
+        "light blue coat",
+        "gray coat",
+        "petite",
+        "Asian size XS",
+        "winter coat",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "羊毛外套",
+        "浅蓝灰色",
+        "小码",
+        "冬季外套",
+        "本地自提",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item23_front_en.jpg",
+          "r2_key": "clothes/item23_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item23_back_zh.jpg",
+          "r2_key": "clothes/item23_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-24",
+      "kind": "clothes",
+      "sort": 24,
+      "index": 24,
+      "name_en": "ROEM Ivory Dress",
+      "name_zh": "米白色重工精致连衣裙",
+      "brand": "ROEM",
+      "type": "dress",
+      "price_usd": 42,
+      "tag_price_rmb": 1180,
+      "condition": "NWT",
+      "size": "S 160/84A",
+      "features_en": "pearl neckline, floral applique with pearl centers, scallop hem, long sleeve, back zip",
+      "features_zh": "珍珠领口、立体花朵珍珠装饰、波浪裙摆、长袖、后拉链",
+      "composition_en": "Shell: 70.9% cotton, 29.1% polyester. Lining: 100% polyester.",
+      "composition_zh": "面料：70.9%棉、29.1%聚酯纤维。里料：100%聚酯纤维。",
+      "measurements": "bust 88cm (35in), waist 70cm (28in), length 83cm (33in)",
+      "measurements_zh": "胸围88cm（35in），腰围70cm（28in），衣长83cm（33in）",
+      "keywords": [
+        "ivory dress",
+        "pearl dress",
+        "floral dress",
+        "scallop hem",
+        "petite women",
+        "Asian size S",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "米白色连衣裙",
+        "珍珠连衣裙",
+        "立体花",
+        "小码",
+        "本地自提",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item24_front_en.jpg",
+          "r2_key": "clothes/item24_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item24_back_zh.jpg",
+          "r2_key": "clothes/item24_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-25",
+      "kind": "clothes",
+      "sort": 25,
+      "index": 25,
+      "name_en": "ONE MORE Plaid Blazer Coat",
+      "name_zh": "格纹西装领外套",
+      "brand": "ONE MORE",
+      "type": "coat",
+      "price_usd": 49,
+      "tag_price_rmb": 1499,
+      "condition": "NWT",
+      "size": "S 160/84A",
+      "features_en": "double-breasted, pearl heart buttons, white trim lapel, pockets, spare pearl buttons",
+      "features_zh": "双排扣、珍珠爱心扣、白色包边翻领、有口袋、备用珍珠扣",
+      "composition_en": "Face: 64% polyester, 32% wool, 4% other fibers (excl. trim). Base: 100% polyester. Lining: 51% polyester, 49% viscose.",
+      "composition_zh": "面层：64%聚酯纤维、32%绵羊毛、4%其他纤维（装饰部分除外）。底层：100%聚酯纤维。里布：51%聚酯纤维、49%粘纤。",
+      "measurements": "bust 90cm (35in), waist 78cm (31in), length 84cm (33in)",
+      "measurements_zh": "胸围90cm（35in），腰围78cm（31in），衣长84cm（33in）",
+      "keywords": [
+        "plaid blazer",
+        "blazer coat",
+        "double breasted",
+        "pearl buttons",
+        "petite women",
+        "Asian size S",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "格纹外套",
+        "西装领外套",
+        "双排扣",
+        "珍珠扣",
+        "小码",
+        "本地自提",
+        "全新带吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item25_front_en.jpg",
+          "r2_key": "clothes/item25_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item25_back_zh.jpg",
+          "r2_key": "clothes/item25_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-26",
+      "kind": "clothes",
+      "sort": 26,
+      "index": 26,
+      "name_en": "Designer Faux Two-Piece Down Coat",
+      "name_zh": "设计师款假两件羽绒服",
+      "brand": "",
+      "type": "coat",
+      "price_usd": 85,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "see measurements",
+      "features_en": "navy, faux two-piece with plaid shirt collar and cuffs, cat/star/heart embroidery, belt, pockets, gold buttons",
+      "features_zh": "藏青色、假两件格纹衬衫领和袖口、小猫/星星/爱心刺绣、腰带、有口袋、金扣",
+      "composition_en": "No composition label (designer non-retail piece)",
+      "composition_zh": "无成分标（设计师款，非上市产品）",
+      "measurements": "bust 100cm (39in), waist 100cm (39in), length 78cm (31in)",
+      "measurements_zh": "胸围100cm（39in），腰围100cm（39in），衣长78cm（31in）",
+      "keywords": [
+        "designer down coat",
+        "navy coat",
+        "faux two piece",
+        "plaid collar",
+        "embroidered coat",
+        "cat embroidery",
+        "belted coat",
+        "winter coat",
+        "Seattle",
+        "Redmond local pickup",
+        "NWOT",
+        "设计师款羽绒服",
+        "假两件",
+        "格纹衬衫领",
+        "刺绣",
+        "腰带",
+        "藏青色",
+        "本地自提",
+        "全新无吊牌"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item26_front_en.jpg",
+          "r2_key": "clothes/item26_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item26_back_zh.jpg",
+          "r2_key": "clothes/item26_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-27",
+      "kind": "clothes",
+      "sort": 27,
+      "index": 27,
+      "name_en": "La Chapelle Cream Long Down Coat",
+      "name_zh": "米色长款特厚羽绒服",
+      "brand": "La Chapelle",
+      "type": "down coat",
+      "price_usd": 99,
+      "tag_price_rmb": 3099,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "extra thick, detachable plush hood collar, toggle buttons, pockets, hooded",
+      "features_zh": "特厚、毛领可拆卸、牛角扣、有口袋、连帽",
+      "composition_en": "Shell: 100% polyester. Lining: 100% polyester. Fill: white duck down (90% down content).",
+      "composition_zh": "面料：100%聚酯纤维。里料：100%聚酯纤维。填充物：白鸭绒（绒子含量90%）。",
+      "measurements": "bust 116cm (46in), waist 114cm (45in), length 106cm (42in)",
+      "measurements_zh": "胸围116cm（46in），腰围114cm（45in），衣长106cm（42in）",
+      "keywords": [
+        "long down coat",
+        "cream down coat",
+        "extra thick",
+        "detachable hood",
+        "toggle coat",
+        "petite women",
+        "Asian size S",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "winter coat",
+        "长款羽绒服",
+        "特厚羽绒服",
+        "米色羽绒服",
+        "毛领可拆卸",
+        "牛角扣",
+        "小码",
+        "本地自提",
+        "全新带吊牌",
+        "现货"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item27_front_en.jpg",
+          "r2_key": "clothes/item27_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item27_back_zh.jpg",
+          "r2_key": "clothes/item27_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-28",
+      "kind": "clothes",
+      "sort": 28,
+      "index": 28,
+      "name_en": "Tan Long Down Parka",
+      "name_zh": "卡其色长款羽绒服",
+      "brand": "",
+      "type": "down coat",
+      "price_usd": 79,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "see measurements",
+      "features_en": "big plush hood collar, bow-knot details on back and sleeves, pockets, hooded, relaxed fit",
+      "features_zh": "大毛领连帽、后背和袖子蝴蝶结设计、有口袋、宽松版型",
+      "composition_en": "Shell: 100% polyester. Lining: 100% polyester. Fill: 80% white duck down, 20% feathers.",
+      "composition_zh": "面料：100%聚酯纤维。里料：100%聚酯纤维。填充物：80%白鸭绒、20%羽毛。",
+      "measurements": "bust 120cm (47in), waist 124cm (49in), length 88cm (35in)",
+      "measurements_zh": "胸围120cm（47in），腰围124cm（49in），衣长88cm（35in）",
+      "keywords": [
+        "long down parka",
+        "tan down coat",
+        "khaki coat",
+        "plush hood",
+        "bow detail",
+        "Seattle",
+        "Redmond local pickup",
+        "NWOT",
+        "winter coat",
+        "长款羽绒服",
+        "卡其色羽绒服",
+        "大毛领",
+        "蝴蝶结",
+        "本地自提",
+        "全新无吊牌",
+        "现货"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item28_front_en.jpg",
+          "r2_key": "clothes/item28_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item28_back_zh.jpg",
+          "r2_key": "clothes/item28_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-29",
+      "kind": "clothes",
+      "sort": 29,
+      "index": 29,
+      "name_en": "CHIU-SHUI Orange Plaid Sailor Collar Padded Coat",
+      "name_zh": "海军领格子棉服",
+      "brand": "CHIU-SHUI",
+      "type": "padded coat",
+      "price_usd": 45,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "see measurements",
+      "features_en": "orange/brown/cream plaid, sailor collar, double-button front, big pockets",
+      "features_zh": "橙棕米格纹、海军领、双扣、大口袋",
+      "composition_en": "Shell: 97.2% polyester, 2.8% metallic fiber (label reading, to verify). Lining: 100% polyester.",
+      "composition_zh": "面料：97.2%聚酯纤维、2.8%金属丝（标签读数，待核对）。里料：100%聚酯纤维。",
+      "measurements": "bust 98cm (39in), length 88cm (35in)",
+      "measurements_zh": "胸围98cm（39in），衣长88cm（35in）",
+      "keywords": [
+        "plaid coat",
+        "sailor collar",
+        "padded coat",
+        "orange plaid",
+        "winter coat",
+        "Seattle",
+        "Redmond local pickup",
+        "NWOT",
+        "海军领",
+        "格子棉服",
+        "橙色格纹",
+        "本地自提",
+        "全新无吊牌",
+        "现货"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item29_front_en.jpg",
+          "r2_key": "clothes/item29_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item29_back_zh.jpg",
+          "r2_key": "clothes/item29_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-30",
+      "kind": "clothes",
+      "sort": 30,
+      "index": 30,
+      "name_en": "La Chapelle Taro Purple-Pink Hooded Toggle Wool Coat",
+      "name_zh": "牛角扣连帽羊毛大衣",
+      "brand": "La Chapelle",
+      "type": "wool coat",
+      "price_usd": 59,
+      "tag_price_rmb": 1299,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": "taro purple-pink, hood, rope toggle buttons, big flap pockets",
+      "features_zh": "香芋紫粉、连帽、牛角扣、大口袋",
+      "composition_en": "Shell: 38.0% wool, 31.4% polyester, 30.6% viscose. Lining: 100% polyester.",
+      "composition_zh": "面料：38.0%绵羊毛、31.4%聚酯纤维、30.6%粘纤。里料：100%聚酯纤维。",
+      "measurements": "bust 104cm (41in), length 92cm (36in)",
+      "measurements_zh": "胸围104cm（41in），衣长92cm（36in）",
+      "keywords": [
+        "wool coat",
+        "hooded coat",
+        "toggle coat",
+        "duffle coat",
+        "pink coat",
+        "winter coat",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "Asian size",
+        "牛角扣",
+        "连帽大衣",
+        "羊毛大衣",
+        "香芋紫",
+        "本地自提",
+        "全新带吊牌",
+        "现货",
+        "小码"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item30_front_en.jpg",
+          "r2_key": "clothes/item30_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item30_back_zh.jpg",
+          "r2_key": "clothes/item30_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-31",
+      "kind": "clothes",
+      "sort": 31,
+      "index": 31,
+      "name_en": "La Chapelle Mint Long Down Coat",
+      "name_zh": "薄荷绿长款特厚羽绒服",
+      "brand": "La Chapelle",
+      "type": "down coat",
+      "price_usd": 99,
+      "tag_price_rmb": 3099,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": "extra thick, detachable plush hood collar, toggle buttons, pockets, hooded",
+      "features_zh": "特厚、毛领可拆卸、牛角扣、有口袋、连帽",
+      "composition_en": "Shell: 100% polyester. Lining: 100% polyester. Fill: white duck down (90% down content).",
+      "composition_zh": "面料：100%聚酯纤维。里料：100%聚酯纤维。填充物：白鸭绒（绒子含量90%）。",
+      "measurements": "bust 116cm (46in), waist 114cm (45in), length 106cm (42in)",
+      "measurements_zh": "胸围116cm（46in），腰围114cm（45in），衣长106cm（42in）",
+      "keywords": [
+        "long down coat",
+        "mint green down coat",
+        "extra thick",
+        "detachable hood",
+        "toggle coat",
+        "petite women",
+        "Asian size S",
+        "Seattle",
+        "Redmond local pickup",
+        "NWT",
+        "winter coat",
+        "长款羽绒服",
+        "特厚羽绒服",
+        "薄荷绿羽绒服",
+        "毛领可拆卸",
+        "牛角扣",
+        "小码",
+        "本地自提",
+        "全新带吊牌",
+        "现货"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item31_front_en.jpg",
+          "r2_key": "clothes/item31_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item31_back_zh.jpg",
+          "r2_key": "clothes/item31_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-32",
+      "kind": "clothes",
+      "sort": 32,
+      "index": 32,
+      "name_en": "TISIRO Brown Long Down Coat",
+      "name_zh": "咖啡色长款羽绒服",
+      "brand": "TISIRO",
+      "type": "down coat",
+      "price_usd": 75,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "M",
+      "features_en": "drawstring waist, hooded, big pockets",
+      "features_zh": "可收腰、连帽、大口袋、质量版型好",
+      "composition_en": "Shell 100% nylon, fill duck down (90% down content)",
+      "composition_zh": "面料100%锦纶，填充鸭绒（含绒量90%）",
+      "measurements": "bust 100cm (39in), length 97cm (38in)",
+      "measurements_zh": "胸围100cm（39in），衣长97cm（38in）",
+      "keywords": [
+        "long down coat",
+        "brown down coat",
+        "drawstring waist",
+        "hooded coat",
+        "big pockets",
+        "Asian size M",
+        "Seattle",
+        "Redmond local pickup",
+        "winter coat",
+        "长款羽绒服",
+        "咖啡色羽绒服",
+        "可收腰",
+        "连帽",
+        "大口袋",
+        "本地自提",
+        "全新无吊牌",
+        "现货"
+      ],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item32_front_en.jpg",
+          "r2_key": "clothes/item32_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item32_back_zh.jpg",
+          "r2_key": "clothes/item32_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-33",
+      "kind": "clothes",
+      "sort": 33,
+      "index": 33,
+      "name_en": "Black Sequin Designer Down Coat",
+      "name_zh": "黑色亮片设计师款羽绒服",
+      "brand": null,
+      "type": null,
+      "price_usd": 119,
+      "tag_price_rmb": 2999,
+      "condition": "NWT",
+      "size": "M",
+      "features_en": "sequin, belted, detachable plush collar, slimming",
+      "features_zh": "亮片、腰带、毛领可拆卸、显高显瘦",
+      "composition_en": "Shell 100% polyester, lining 100% polyester, fill 90% white duck down",
+      "composition_zh": "面料聚酯纤维100%，里料聚酯纤维100%，填充90%白鸭绒",
+      "measurements": "bust 94cm (37in), length 102cm (40in)",
+      "measurements_zh": "胸围94cm，衣长102cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item33_front_en.jpg",
+          "r2_key": "clothes/item33_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item33_back_zh.jpg",
+          "r2_key": "clothes/item33_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-34",
+      "kind": "clothes",
+      "sort": 34,
+      "index": 34,
+      "name_en": "La Chapelle Black Long Padded Coat 2-in-1",
+      "name_zh": "黑色长款棉服两穿",
+      "brand": "La Chapelle",
+      "type": null,
+      "price_usd": 79,
+      "tag_price_rmb": 999,
+      "condition": "NWT",
+      "size": "M (38)",
+      "features_en": "detachable plush collar and liner, trench without liner",
+      "features_zh": "毛毛可拆、内胆可拆、去内胆作风衣、内里柔软毛毛",
+      "composition_en": "100% polyester (padded coat, detachable plush liner)",
+      "composition_zh": "100%聚酯纤维（棉服，内胆毛毛可拆）",
+      "measurements": "bust 104cm (41in), length 105cm (41in)",
+      "measurements_zh": "胸围104cm，衣长105cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item34_front_en.jpg",
+          "r2_key": "clothes/item34_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item34_back_zh.jpg",
+          "r2_key": "clothes/item34_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-35",
+      "kind": "clothes",
+      "sort": 35,
+      "index": 35,
+      "name_en": "La Chapelle Khaki Long Down Coat",
+      "name_zh": "卡其色长款羽绒服",
+      "brand": "La Chapelle",
+      "type": null,
+      "price_usd": 85,
+      "tag_price_rmb": 1599,
+      "condition": "NWT",
+      "size": "M",
+      "features_en": "belted, plush hood collar",
+      "features_zh": "腰带、大毛领",
+      "composition_en": "Shell 100% polyester, lining 100% polyester, fill white duck down (70% down content)",
+      "composition_zh": "面料100%聚酯纤维，里料100%聚酯纤维，填充白鸭绒（含绒量70%）",
+      "measurements": "bust 104cm (41in), length 100cm (39in)",
+      "measurements_zh": "胸围104cm，衣长100cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item35_front_en.jpg",
+          "r2_key": "clothes/item35_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item35_back_zh.jpg",
+          "r2_key": "clothes/item35_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-36",
+      "kind": "clothes",
+      "sort": 36,
+      "index": 36,
+      "name_en": "PRICH Light Grey Wool Long Coat",
+      "name_zh": "浅灰色羊毛长大衣",
+      "brand": "PRICH",
+      "type": null,
+      "price_usd": 75,
+      "tag_price_rmb": 2780,
+      "condition": "NWT",
+      "size": "M (165/88A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 82% wool 18% nylon, lining 100% polyester",
+      "composition_zh": "面料羊毛82%锦纶18%，里料聚酯纤维100%",
+      "measurements": "bust 92cm (36in), length 97cm (38in)",
+      "measurements_zh": "胸围92cm，衣长97cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item36_front_en.jpg",
+          "r2_key": "clothes/item36_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item36_back_zh.jpg",
+          "r2_key": "clothes/item36_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-37",
+      "kind": "clothes",
+      "sort": 37,
+      "index": 37,
+      "name_en": "Taupe 100% Wool Long Coat",
+      "name_zh": "气质简约纯羊毛大衣",
+      "brand": null,
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "S (155/80A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "100% wool",
+      "composition_zh": "100%羊毛",
+      "measurements": "bust 108cm (43in), length 106cm (42in)",
+      "measurements_zh": "胸围108cm，衣长106cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item37_front_en.jpg",
+          "r2_key": "clothes/item37_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item37_back_zh.jpg",
+          "r2_key": "clothes/item37_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-38",
+      "kind": "clothes",
+      "sort": 38,
+      "index": 38,
+      "name_en": "COCOMIRACLE Brown Plaid Belted Down Coat",
+      "name_zh": "焦糖格纹羽绒大衣",
+      "brand": "COCOMIRACLE",
+      "type": null,
+      "price_usd": 119,
+      "tag_price_rmb": 4299,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 100% polyester, lining 100% polyester, fill white duck down (90% down content)",
+      "composition_zh": "面料100%聚酯纤维，里料100%聚酯纤维，填充白鸭绒（含绒量90%）",
+      "measurements": "bust 108cm (43in), length 103cm (41in)",
+      "measurements_zh": "胸围108cm，衣长103cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item38_front_en.jpg",
+          "r2_key": "clothes/item38_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item38_back_zh.jpg",
+          "r2_key": "clothes/item38_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-39",
+      "kind": "clothes",
+      "sort": 39,
+      "index": 39,
+      "name_en": "JIEMI Plaid Wool-Blend Down Coat",
+      "name_zh": "奶绿咖格纹羽绒大衣",
+      "brand": "JIEMI",
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": 999,
+      "condition": "NWT",
+      "size": "S",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 57% polyester 37% wool 6% other, lining 100% polyester, fill 90% white duck down",
+      "composition_zh": "面料57%聚酯37%绵羊毛6%其他，里料100%聚酯，填充90%白鸭绒",
+      "measurements": "bust 108cm (43in), length 82cm (32in)",
+      "measurements_zh": "胸围108cm，衣长82cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item39_front_en.jpg",
+          "r2_key": "clothes/item39_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item39_back_zh.jpg",
+          "r2_key": "clothes/item39_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-40",
+      "kind": "clothes",
+      "sort": 40,
+      "index": 40,
+      "name_en": "PRICH Beige Pinstripe Wool Coat",
+      "name_zh": "米色条纹全羊毛大衣",
+      "brand": "PRICH",
+      "type": null,
+      "price_usd": 79,
+      "tag_price_rmb": 2580,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 100% wool, lining 100% polyester",
+      "composition_zh": "面料羊毛100%，里料聚酯纤维100%",
+      "measurements": "bust 90cm (35in), length 95cm (37in)",
+      "measurements_zh": "胸围90cm，衣长95cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item40_front_en.jpg",
+          "r2_key": "clothes/item40_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item40_back_zh.jpg",
+          "r2_key": "clothes/item40_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-41",
+      "kind": "clothes",
+      "sort": 41,
+      "index": 41,
+      "name_en": "PRICH Light Grey Wool Coat",
+      "name_zh": "浅灰羊毛大衣",
+      "brand": "PRICH",
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": null,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 82% wool 18% nylon, lining 100% polyester",
+      "composition_zh": "面料羊毛82%锦纶18%，里料聚酯100%",
+      "measurements": "bust 86cm (34in), length 98cm (39in)",
+      "measurements_zh": "胸围86cm，衣长98cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item41_front_en.jpg",
+          "r2_key": "clothes/item41_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item41_back_zh.jpg",
+          "r2_key": "clothes/item41_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-42",
+      "kind": "clothes",
+      "sort": 42,
+      "index": 42,
+      "name_en": "ROEM Grey Embroidered Hooded Coat",
+      "name_zh": "灰色刺绣连帽大衣",
+      "brand": "ROEM",
+      "type": null,
+      "price_usd": 65,
+      "tag_price_rmb": 1780,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 59% polyester 41% wool, trim 61% cotton 39% acrylic, lining 100% polyester",
+      "composition_zh": "面料59%聚酯纤维41%羊毛，配料61%棉39%腈纶，里料100%聚酯纤维",
+      "measurements": "bust 110cm (43in), length 98cm (39in)",
+      "measurements_zh": "胸围110cm，衣长98cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item42_front_en.jpg",
+          "r2_key": "clothes/item42_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item42_back_zh.jpg",
+          "r2_key": "clothes/item42_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-43",
+      "kind": "clothes",
+      "sort": 43,
+      "index": 43,
+      "name_en": "LOUIS YAO Gold Sequin Tweed Long Coat",
+      "name_zh": "金色亮片粗花呢大衣",
+      "brand": "LOUIS YAO",
+      "type": null,
+      "price_usd": 79,
+      "tag_price_rmb": 1679,
+      "condition": "NWT",
+      "size": "XL (175/96A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 96.6% polyester 3.4% film, lining 100% polyester",
+      "composition_zh": "面料聚酯96.6%聚酯薄膜3.4%，里料聚酯100%",
+      "measurements": "bust 96cm (38in), length 113cm (45in)",
+      "measurements_zh": "胸围96cm，衣长113cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item43_front_en.jpg",
+          "r2_key": "clothes/item43_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item43_back_zh.jpg",
+          "r2_key": "clothes/item43_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-44",
+      "kind": "clothes",
+      "sort": 44,
+      "index": 44,
+      "name_en": "E.LAND Camel Wool Long Coat",
+      "name_zh": "驼色羊毛大衣",
+      "brand": "E.LAND",
+      "type": null,
+      "price_usd": 79,
+      "tag_price_rmb": 2798,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 68% wool 32% nylon, lining 100% polyester",
+      "composition_zh": "面料68%羊毛32%锦纶，里料100%聚酯",
+      "measurements": "bust 90cm (35in), length 102cm (40in)",
+      "measurements_zh": "胸围90cm，衣长102cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item44_front_en.jpg",
+          "r2_key": "clothes/item44_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item44_back_zh.jpg",
+          "r2_key": "clothes/item44_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-45",
+      "kind": "clothes",
+      "sort": 45,
+      "index": 45,
+      "name_en": "Dra&Sum Khaki Designer Down Coat",
+      "name_zh": "卡其设计款羽绒服",
+      "brand": "Dra&Sum",
+      "type": null,
+      "price_usd": 119,
+      "tag_price_rmb": 3899,
+      "condition": "NWT",
+      "size": "L (165/88A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Lining 100% polyester, fill duck down (85% down content)",
+      "composition_zh": "里料100%聚酯，填充鸭绒绒子含量85%",
+      "measurements": "bust 98cm (39in), length 112cm (44in)",
+      "measurements_zh": "胸围98cm，衣长112cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item45_front_en.jpg",
+          "r2_key": "clothes/item45_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item45_back_zh.jpg",
+          "r2_key": "clothes/item45_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-46",
+      "kind": "clothes",
+      "sort": 46,
+      "index": 46,
+      "name_en": "Grey Plaid Wool Long Coat",
+      "name_zh": "灰格纹羊毛大衣",
+      "brand": null,
+      "type": null,
+      "price_usd": 65,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "M (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 90% wool 10% alpaca",
+      "composition_zh": "面料90%羊毛10%羊驼毛",
+      "measurements": "bust 96cm (38in), length 104cm (41in)",
+      "measurements_zh": "胸围96cm，衣长104cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item46_front_en.jpg",
+          "r2_key": "clothes/item46_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item46_back_zh.jpg",
+          "r2_key": "clothes/item46_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-47",
+      "kind": "clothes",
+      "sort": 47,
+      "index": 47,
+      "name_en": "Puella Camel Double-Breasted Coat",
+      "name_zh": "驼色双排扣大衣",
+      "brand": "Puella",
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "S (155/80A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 70.7% polyester 29.3% wool, lining 100% polyester",
+      "composition_zh": "面料70.7%聚酯29.3%羊毛，里料100%聚酯",
+      "measurements": "bust 97cm (38in), length 109cm (43in)",
+      "measurements_zh": "胸围97cm，衣长109cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item47_front_en.jpg",
+          "r2_key": "clothes/item47_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item47_back_zh.jpg",
+          "r2_key": "clothes/item47_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-49",
+      "kind": "clothes",
+      "sort": 49,
+      "index": 49,
+      "name_en": "ROEM Camel Wool Coat",
+      "name_zh": "驼色羊毛大衣",
+      "brand": "ROEM",
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": 2580,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 56% wool 26% nylon 18% viscose, lining 100% polyester",
+      "composition_zh": "面料羊毛56%锦纶26%粘纤18%，里料聚酯100%",
+      "measurements": "bust 90cm (35in), length 94cm (37in)",
+      "measurements_zh": "胸围90cm，衣长94cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item49_front_en.jpg",
+          "r2_key": "clothes/item49_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item49_back_zh.jpg",
+          "r2_key": "clothes/item49_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-50",
+      "kind": "clothes",
+      "sort": 50,
+      "index": 50,
+      "name_en": "ROEM Camel Belted Wool Coat",
+      "name_zh": "驼色系带羊毛大衣",
+      "brand": "ROEM",
+      "type": null,
+      "price_usd": 65,
+      "tag_price_rmb": 2180,
+      "condition": "NWT",
+      "size": "M (165/88A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 55% wool 27% nylon 18% viscose, lining 100% polyester",
+      "composition_zh": "面料羊毛55%锦纶27%粘纤18%，里料聚酯100%",
+      "measurements": "bust 110cm (43in), length 88cm (35in)",
+      "measurements_zh": "胸围110cm，衣长88cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item50_front_en.jpg",
+          "r2_key": "clothes/item50_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item50_back_zh.jpg",
+          "r2_key": "clothes/item50_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-51",
+      "kind": "clothes",
+      "sort": 51,
+      "index": 51,
+      "name_en": "100% Wool Coat",
+      "name_zh": "纯羊毛外套",
+      "brand": null,
+      "type": null,
+      "price_usd": 79,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "M (165/88A)",
+      "features_en": "Pure wool coat, brand new without tags",
+      "features_zh": "纯羊毛外套，全新无吊牌",
+      "composition_en": "Shell 100% wool, lining 100% polyester",
+      "composition_zh": "面料100%羊毛，里料100%聚酯",
+      "measurements": "bust 120cm (47in), length 74cm (29in)",
+      "measurements_zh": "胸围120cm，衣长74cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item51_front_en.jpg",
+          "r2_key": "clothes/item51_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item51_back_zh.jpg",
+          "r2_key": "clothes/item51_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-52",
+      "kind": "clothes",
+      "sort": 52,
+      "index": 52,
+      "name_en": "ROEM Navy Belted Coat",
+      "name_zh": "藏青系带大衣",
+      "brand": "ROEM",
+      "type": null,
+      "price_usd": 65,
+      "tag_price_rmb": 1780,
+      "condition": "NWT",
+      "size": "S (160/84A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 53% polyester 47% wool, lining 100% polyester",
+      "composition_zh": "面料聚酯53%羊毛47%，里料聚酯100%",
+      "measurements": "bust 108cm (43in), length 96cm (38in)",
+      "measurements_zh": "胸围108cm，衣长96cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item52_front_en.jpg",
+          "r2_key": "clothes/item52_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item52_back_zh.jpg",
+          "r2_key": "clothes/item52_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-53",
+      "kind": "clothes",
+      "sort": 53,
+      "index": 53,
+      "name_en": "7MODIFIER Deep Blue Coat",
+      "name_zh": "深蓝大衣",
+      "brand": "7MODIFIER",
+      "type": null,
+      "price_usd": 39,
+      "tag_price_rmb": 699,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 40.1% acrylic 39.7% polyester 20.2% wool, lining 100% polyester",
+      "composition_zh": "面料腈纶40.1%聚酯39.7%羊毛20.2%，里料聚酯100%",
+      "measurements": "bust 90cm (35in), length 82cm (32in)",
+      "measurements_zh": "胸围90cm，衣长82cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item53_front_en.jpg",
+          "r2_key": "clothes/item53_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item53_back_zh.jpg",
+          "r2_key": "clothes/item53_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-55",
+      "kind": "clothes",
+      "sort": 55,
+      "index": 55,
+      "name_en": "Camel Double-Breasted Wool Coat",
+      "name_zh": "驼色双排扣羊毛大衣",
+      "brand": null,
+      "type": null,
+      "price_usd": 69,
+      "tag_price_rmb": null,
+      "condition": "NWOT",
+      "size": "M",
+      "features_en": " Note: one cuff button missing.",
+      "features_zh": " 注意：袖口少一个扣子。",
+      "composition_en": "Shell 90% wool 10% cashmere",
+      "composition_zh": "面料90%羊毛10%羊绒",
+      "measurements": "bust 102cm (40in), length 74cm (29in)",
+      "measurements_zh": "胸围102cm，衣长74cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item55_front_en.jpg",
+          "r2_key": "clothes/item55_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item55_back_zh.jpg",
+          "r2_key": "clothes/item55_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "C-56",
+      "kind": "clothes",
+      "sort": 56,
+      "index": 56,
+      "name_en": "La Babite Light Camel Coat",
+      "name_zh": "浅驼大衣",
+      "brand": "La Babite",
+      "type": null,
+      "price_usd": 49,
+      "tag_price_rmb": 999,
+      "condition": "NWT",
+      "size": "S (155/80A)",
+      "features_en": null,
+      "features_zh": null,
+      "composition_en": "Shell 50.8% wool 49.2% polyester, lining 100% polyester",
+      "composition_zh": "面料羊毛50.8%聚酯49.2%，里料聚酯100%",
+      "measurements": "bust 96cm (38in), length 78cm (31in)",
+      "measurements_zh": "胸围96cm，衣长78cm",
+      "keywords": [],
+      "status": "available",
+      "photos": [
+        {
+          "role": "front",
+          "url": "/clothes/img/item56_front_en.jpg",
+          "r2_key": "clothes/item56_front_en.jpg"
+        },
+        {
+          "role": "back",
+          "url": "/clothes/img/item56_back_zh.jpg",
+          "r2_key": "clothes/item56_back_zh.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-1",
+      "kind": "jewelry",
+      "sort": 1,
+      "name": "J-1 紫藤花语 Wisteria Whisper",
+      "price_usd": null,
+      "price_label": "Pieces priced individually",
+      "pieces": "Long $30 · Short $20",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-1_combo.jpg",
+          "r2_key": "jewelry/J-1_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-1_full.jpg",
+          "r2_key": "jewelry/J-1_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-2",
+      "kind": "jewelry",
+      "sort": 2,
+      "name": "J-2 绯红叶语 Crimson Leaf Whisper",
+      "price_usd": 50.0,
+      "price_label": "Set $50",
+      "pieces": "Long $30 · Short $20 · Bracelet $10",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-2_combo.jpg",
+          "r2_key": "jewelry/J-2_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-2_full.jpg",
+          "r2_key": "jewelry/J-2_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-3",
+      "kind": "jewelry",
+      "sort": 3,
+      "name": "J-3 碧海琥珀 Azure Amber",
+      "price_usd": 50.0,
+      "price_label": "Set $50",
+      "pieces": "Long $30 · Double-layer $24 · Short $20 · Bracelet $10",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-3_combo.jpg",
+          "r2_key": "jewelry/J-3_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-3_full.jpg",
+          "r2_key": "jewelry/J-3_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-4",
+      "kind": "jewelry",
+      "sort": 4,
+      "name": "J-4 琥珀鎏金 Amber Gilt",
+      "price_usd": 50.0,
+      "price_label": "Set $50",
+      "pieces": "Long $30 · Short $20 · Bracelet $10",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-4_combo.jpg",
+          "r2_key": "jewelry/J-4_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-4_full.jpg",
+          "r2_key": "jewelry/J-4_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-5",
+      "kind": "jewelry",
+      "sort": 5,
+      "name": "J-5 绿野仙踪 Emerald Wonderland",
+      "price_usd": 54.0,
+      "price_label": "Set $54",
+      "pieces": "Long $32 · Short $22 · Bracelet $10",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-5_combo.jpg",
+          "r2_key": "jewelry/J-5_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-5_full.jpg",
+          "r2_key": "jewelry/J-5_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-6",
+      "kind": "jewelry",
+      "sort": 6,
+      "name": "J-6 苔痕梦境 Moss Dream",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Bow long $31.9 · Short $19.9 · Bracelet $9.9",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-6_combo.jpg",
+          "r2_key": "jewelry/J-6_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-6_full.jpg",
+          "r2_key": "jewelry/J-6_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-7",
+      "kind": "jewelry",
+      "sort": 7,
+      "name": "J-7 海蓝星语 Azure Star Song",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-7_combo.jpg",
+          "r2_key": "jewelry/J-7_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-7_full.jpg",
+          "r2_key": "jewelry/J-7_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-8",
+      "kind": "jewelry",
+      "sort": 8,
+      "name": "J-8 夜幕森林 Midnight Forest",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-8_combo.jpg",
+          "r2_key": "jewelry/J-8_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-8_full.jpg",
+          "r2_key": "jewelry/J-8_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-9",
+      "kind": "jewelry",
+      "sort": 9,
+      "name": "J-9 溪边拾光 Creekside Glow",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-9_combo.jpg",
+          "r2_key": "jewelry/J-9_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-9_full.jpg",
+          "r2_key": "jewelry/J-9_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-10",
+      "kind": "jewelry",
+      "sort": 10,
+      "name": "J-10 深海花园 Deep Sea Garden",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-10_combo.jpg",
+          "r2_key": "jewelry/J-10_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-10_full.jpg",
+          "r2_key": "jewelry/J-10_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-11",
+      "kind": "jewelry",
+      "sort": 11,
+      "name": "J-11 藤编落叶 Woven Leaf",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-11_combo.jpg",
+          "r2_key": "jewelry/J-11_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-11_full.jpg",
+          "r2_key": "jewelry/J-11_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-12",
+      "kind": "jewelry",
+      "sort": 12,
+      "name": "J-12 红蓝星愿 Crimson Turquoise Wish",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-12_combo.jpg",
+          "r2_key": "jewelry/J-12_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-12_full.jpg",
+          "r2_key": "jewelry/J-12_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-13",
+      "kind": "jewelry",
+      "sort": 13,
+      "name": "J-13 粉蝶夜曲 Pink Butterfly Nocturne",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-13_combo.jpg",
+          "r2_key": "jewelry/J-13_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-13_full.jpg",
+          "r2_key": "jewelry/J-13_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-14",
+      "kind": "jewelry",
+      "sort": 14,
+      "name": "J-14 小王子星球 Little Prince Stars",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-14_combo.jpg",
+          "r2_key": "jewelry/J-14_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-14_full.jpg",
+          "r2_key": "jewelry/J-14_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-15",
+      "kind": "jewelry",
+      "sort": 15,
+      "name": "J-15 玫瑰金花园 Rose Gold Garden",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-15_combo.jpg",
+          "r2_key": "jewelry/J-15_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-15_full.jpg",
+          "r2_key": "jewelry/J-15_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-16",
+      "kind": "jewelry",
+      "sort": 16,
+      "name": "J-16 双子座 · 蓝金叶语 Gemini — Blue Gold Leaves",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-16_combo.jpg",
+          "r2_key": "jewelry/J-16_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-16_full.jpg",
+          "r2_key": "jewelry/J-16_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-17",
+      "kind": "jewelry",
+      "sort": 17,
+      "name": "J-17 巨蟹座 · 粉绿月光 Cancer — Pink Mint Moonlight",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-17_combo.jpg",
+          "r2_key": "jewelry/J-17_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-17_full.jpg",
+          "r2_key": "jewelry/J-17_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-18",
+      "kind": "jewelry",
+      "sort": 18,
+      "name": "J-18 双鱼座 · 蓝紫海梦 Pisces — Blue Lavender Sea Dream",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-18_combo.jpg",
+          "r2_key": "jewelry/J-18_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-18_full.jpg",
+          "r2_key": "jewelry/J-18_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-19",
+      "kind": "jewelry",
+      "sort": 19,
+      "name": "J-19 孔雀蓝绿 Peacock Teal Vintage",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-19_combo.jpg",
+          "r2_key": "jewelry/J-19_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-19_full.jpg",
+          "r2_key": "jewelry/J-19_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-20",
+      "kind": "jewelry",
+      "sort": 20,
+      "name": "J-20 摩羯座 · 灰蓝琥珀 Capricorn — Slate Amber Vintage",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-20_combo.jpg",
+          "r2_key": "jewelry/J-20_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-20_full.jpg",
+          "r2_key": "jewelry/J-20_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-21",
+      "kind": "jewelry",
+      "sort": 21,
+      "name": "J-21 深海之心 Deep Sea Heart Vintage",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-21_combo.jpg",
+          "r2_key": "jewelry/J-21_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-21_full.jpg",
+          "r2_key": "jewelry/J-21_full.jpg"
+        }
+      ]
+    },
+    {
+      "id": "J-22",
+      "kind": "jewelry",
+      "sort": 22,
+      "name": "J-22 金色玫瑰 Golden Rose Vintage",
+      "price_usd": 49.9,
+      "price_label": "Set $49.9",
+      "pieces": "Long $29.9 · Short $19.9 · Bracelet $9.9 (free in set)",
+      "material_en": "Crystal glass, glass seed beads and natural stone",
+      "material_zh": "人造水晶、米珠、天然石",
+      "status": "available",
+      "photos": [
+        {
+          "role": "combo",
+          "url": "/jewelry/img/J-22_combo.jpg",
+          "r2_key": "jewelry/J-22_combo.jpg"
+        },
+        {
+          "role": "full",
+          "url": "/jewelry/img/J-22_full.jpg",
+          "r2_key": "jewelry/J-22_full.jpg"
+        }
+      ]
+    }
+  ]
+}

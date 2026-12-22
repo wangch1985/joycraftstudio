@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asian Size Clothes — Brand New, Redmond Pickup</title>
+<meta name="description" content="Brand-new Asian size clothes, most with tags, local pickup in Redmond, WA.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:640px;line-height:1.5}.bar{position:sticky;top:0;background:#faf7f4;padding:14px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;z-index:5}.bar input,.bar select,.lang{padding:10px 14px;border:1px solid #ddd;border-radius:999px;font-size:15px;background:#fff}.bar input{width:min(420px,90vw)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;padding:10px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.tag{color:#999;text-decoration:line-through;font-size:14px;margin-left:8px}.meta{color:#666;font-size:14px;line-height:1.55;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.7;font-size:14px}.none{text-align:center;color:#999;padding:40px}a{color:#b3541e}</style></head><body>
+<header><h1>Asian Size Clothes — Brand New, Redmond Pickup</h1>
+<p class="sub">Pieces I bought for myself and didn't get to wear, shared locally in Redmond. Asian sizes, brand new — most with tags, a few without (marked on each card). Redmond pickup only, no shipping. Cash, Zelle, PayPal and cards accepted. Bundle: $100+ → 10% off.</p>
+<p class="sub"><a href="../jewelry/">Handmade Jewelry Sets 首饰</a> · <a href="../">JoyCraft Studio Home</a></p></header>
+<div class="bar"><input id="q" type="search" placeholder="Search: wool, coat, PRICH, 大衣, 连衣裙…">
+<select id="sort"><option value="sort">Item #</option><option value="low">Price ↑</option><option value="high">Price ↓</option></select>
+<button class="lang" id="lang">中文</button></div>
+<div class="grid" id="grid"><p class="none">Loading…</p></div><div class="none" id="none" hidden>No items match. / 没有找到。</div>
+<footer>Please check measurements before pickup; once paid and taken home, no returns.<br>请自提前确认尺码，付款拿走后不退换。 · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></footer>
+<script src="../assets/app.js"></script><script>
+let items=[],zh=false;const{esc}=Joycraft;
+function render(){const q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sort').value;
+ let list=items.filter(i=>!q||JSON.stringify(i).toLowerCase().includes(q));
+ if(s==='low')list.sort((a,b)=>a.price_usd-b.price_usd);else if(s==='high')list.sort((a,b)=>b.price_usd-a.price_usd);else list.sort((a,b)=>a.sort-b.sort);
+ document.getElementById('none').hidden=list.length>0;
+ document.getElementById('grid').innerHTML=list.map(i=>{const f=i.photos[0]?.url||'',b=i.photos[1]?.url||f;
+  const cond=i.condition==='NWT'?(zh?'全新带吊牌':'Brand new with tags'):(zh?'全新无吊牌':'Brand new without tags');
+  const tag=(i.condition==='NWT'&&i.tag_price_rmb)?`<span class="tag">¥${i.tag_price_rmb}</span>`:'';
+  return `<div class="card"><img src="${esc(f)}" loading="lazy" alt="#${i.sort}" onclick="this.src=this.src.includes('front')?'${esc(b)}':'${esc(f)}'">
+  <div class="body"><div class="price">$${i.price_usd}${tag}</div><div class="meta"><b>#${i.sort} ${esc(zh?(i.name_zh||i.name_en):i.name_en)}</b><br>
+  ${esc(i.size||'')} · ${cond}<br>${esc(zh?(i.features_zh||''): (i.features_en||''))}<br>
+  ${esc(zh?(i.composition_zh||''): (i.composition_en||''))}<br>${esc(zh?(i.measurements_zh||''): (i.measurements||''))}</div></div></div>`}).join('');}
+Joycraft.loadItems('clothes').then(d=>{items=d;render();});
+document.getElementById('q').oninput=render;document.getElementById('sort').onchange=render;
+document.getElementById('lang').onclick=e=>{zh=!zh;e.target.textContent=zh?'English':'中文';render();};
+</script></body></html>

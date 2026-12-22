@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JoyCraft Studio — Custom Jewelry &amp; Floral Creations</title>
+<meta name="description" content="JoyCraft Studio in Redmond, WA — custom jewelry and floral designs, thoughtfully handcrafted to celebrate life's special moments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#b08d3e; --gold-soft:#c9a959; --ink:#2e2a26; --cream:#faf6ef;
+    --blush:#f3e7dc; --sage:#7d8471; --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-weight:300}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2}
+  a{color:var(--gold);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;background:rgba(250,246,239,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dcc8;z-index:10}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;max-width:1080px;margin:0 auto}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--ink)}
+  .logo span{color:var(--gold)}
+  .nav nav a{margin-left:26px;color:var(--ink);font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+  .nav nav a:hover{color:var(--gold)}
+  .btn{display:inline-block;background:var(--gold);color:#fff;padding:12px 30px;border-radius:999px;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;border:none;cursor:pointer}
+  .btn:hover{background:var(--gold-soft)}
+
+  .hero{position:relative;text-align:center;color:#fff}
+  .hero img{width:100%;height:520px;object-fit:cover;display:block;filter:brightness(.82)}
+  .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 20px}
+  .hero-text .script{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(2.6rem,7vw,4.6rem);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .hero-text .tag{letter-spacing:.35em;text-transform:uppercase;font-size:clamp(.75rem,2vw,1rem);margin-top:6px}
+  .hero-text .btn{margin-top:28px}
+
+  section{padding:76px 0}
+  .kicker{text-align:center;color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+  h2.title{text-align:center;font-size:2.3rem;margin-bottom:34px}
+  .about p{max-width:760px;margin:0 auto 18px;text-align:center;font-size:1.08rem}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+  .card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(46,42,38,.08)}
+  .card img{width:100%;height:260px;object-fit:cover;display:block}
+  .card .pad{padding:26px}
+  .card h3{font-size:1.5rem;margin-bottom:8px}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+  .gallery-grid img{width:100%;height:240px;object-fit:cover;border-radius:10px;display:block}
+
+  .reviews{background:var(--blush);text-align:center}
+  .reviews p{font-size:1.1rem}
+
+  .contact{background:var(--white)}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;max-width:860px;margin:0 auto}
+  .hours td{padding:3px 14px 3px 0}
+  .newsletter{background:var(--sage);color:#fff;text-align:center}
+  .newsletter input{padding:12px 16px;border-radius:999px;border:none;width:min(340px,80%);margin-right:8px;font-family:inherit}
+  footer{background:var(--ink);color:#d9d2c4;text-align:center;padding:30px 20px;font-size:.92rem}
+  @media(max-width:640px){.nav nav{display:none}.hero img{height:400px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">JoyCraft <span>Studio</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#creations">Creations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="jewelry/">Jewelry Sets</a>
+      <a href="clothes/">Clothes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="img/hero-real.webp" alt="Colorful handcrafted flower arrangements in vases">
+  <div class="hero-text">
+    <div class="script">JoyCraft Studio</div>
+    <div class="tag">Custom Jewelry &amp; Floral Creations</div>
+    <a class="btn" href="#contact">Shop Now</a>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="kicker">Welcome</div>
+    <h2 class="title">About JoyCraft Studio</h2>
+    <p>At JoyCraft Studio, we believe that the most meaningful creations are made with heart, intention, and a touch of joy. Our studio specializes in custom jewelry and floral designs, thoughtfully handcrafted to celebrate life&rsquo;s special moments&mdash;big and small.</p>
+    <p>Each piece we create is inspired by beauty, emotion, and individuality. From delicate jewelry made to tell your story to floral arrangements that capture nature&rsquo;s charm, every design is carefully crafted with attention to detail and love for the art. We take pride in transforming ideas into timeless keepsakes that feel personal, elegant, and joyful.</p>
+    <p>JoyCraft Studio is more than a brand&mdash;it&rsquo;s a creative space where craftsmanship meets happiness. Whether you&rsquo;re looking for a meaningful gift or something uniquely yours, we&rsquo;re here to help you create something truly special.</p>
+  </div>
+</section>
+
+<section id="creations" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">What We Make</div>
+    <h2 class="title">Our Creations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/card-jewelry.webp" alt="Handcrafted beaded necklaces with pearl-drop pendants">
+        <div class="pad">
+          <h3>Custom Jewelry</h3>
+          <p>Delicate, personal pieces made to tell your story &mdash; necklaces, earrings, bracelets and keepsakes crafted by hand for gifts and special occasions.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/card-floral.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase">
+        <div class="pad">
+          <h3>Floral Designs</h3>
+          <p>Arrangements and decorations that capture nature&rsquo;s charm &mdash; for celebrations, weddings, home d&eacute;cor, and moments worth remembering.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Gallery</div>
+    <h2 class="title">JoyCraft Studio&rsquo;s Exquisite Creations</h2>
+    <p style="text-align:center;max-width:640px;margin:-14px auto 30px">A showcase of bespoke and handcrafted jewelry and floral pieces from our Redmond studio.</p>
+    <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:6px 0 16px">Jewelry</h3>
+    <div class="gallery-grid" id="galleryGrid">
+      <img src="img/gallery-01.webp" alt="Pink and amber beaded necklace set on display busts">
+      <img src="img/gallery-04.webp" alt="Pastel butterfly beaded necklaces with pearl-drop pendants">
+      <img src="img/gallery-06.webp" alt="Green and blue beaded floral necklaces">
+      <img src="img/gallery-09.webp" alt="Purple and lavender beaded necklaces with crystal charms">
+      <img src="img/gallery-10.webp" alt="Blue and black beaded necklaces with gold fringe pendant">
+      <img src="img/gallery-11.webp" alt="Black beaded necklace and bracelet collection, flat lay">
+      <img src="img/gallery-12.webp" alt="Pink and white beaded necklaces with shell pendant, flat lay">
+      <img src="img/j-turquoise.webp" alt="Turquoise, red and blue beaded necklace and bracelet set">
+      <img src="img/j-green.webp" alt="Green beaded necklace and bracelet set">
+      <img src="img/j-yellow.webp" alt="Yellow and amber beaded necklace set with flower charms">
+      <img src="img/j-redgold.webp" alt="Red, amber and gold beaded necklace set with teardrop pendants">
+      <img src="img/j-silver.webp" alt="Silver and grey crystal beaded necklace and bracelet set">
+    </div>
+    <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:34px 0 16px">Floral Designs</h3>
+    <div class="gallery-grid">
+      <img src="img/f-01.webp" alt="A colorful collection of handcrafted vase arrangements — dahlias, gladiolus and orchids">
+      <img src="img/f-02.webp" alt="Tall magenta gladiolus arrangement in a clear vase">
+      <img src="img/f-03.webp" alt="White lilies, red and pink gladiolus and purple dahlias in vases">
+      <img src="img/f-05.webp" alt="Yellow dahlia close-up in a grey-blue vase">
+      <img src="img/f-07.webp" alt="Orange lilies and magenta carnations in a red glass vase">
+      <img src="img/f-08.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase">
+      <img src="img/f-09.webp" alt="Purple and white orchids with orange lilies in vases">
+      <img src="img/f-10.webp" alt="Red and white flowers in a blue jar">
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="kicker">Reviews</div>
+    <h2 class="title">Hear from our satisfied customers!</h2>
+    <p>Reviews coming soon!</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="kicker">Contact Us</div>
+    <h2 class="title">Better yet, see us in person!</h2>
+    <div class="contact-grid">
+      <div>
+        <h3 style="font-size:1.4rem;margin-bottom:8px">JoyCraft Studio</h3>
+        <p>We love our customers, so feel free to visit during normal business hours.</p>
+        <p style="margin-top:14px">Email us anytime:<br>
+        <a href="mailto:joycraftstudiollc@gmail.com"><strong>joycraftstudiollc@gmail.com</strong></a></p>
+        <p style="margin-top:14px"><a class="btn" href="mailto:joycraftstudiollc@gmail.com?subject=JoyCraft%20Studio%20inquiry">Drop Us a Line!</a></p>
+      </div>
+      <div>
+        <h3 style="font-size:1.4rem;margin-bottom:8px">Hours</h3>
+        <table class="hours">
+          <tr><td>Mon</td><td>09:00 am &ndash; 05:00 pm</td></tr>
+          <tr><td>Tue</td><td>09:00 am &ndash; 05:00 pm</td></tr>
+          <tr><td>Wed</td><td>09:00 am &ndash; 05:00 pm</td></tr>
+          <tr><td>Thu</td><td>09:00 am &ndash; 05:00 pm</td></tr>
+          <tr><td>Fri</td><td>09:00 am &ndash; 05:00 pm</td></tr>
+          <tr><td>Sat</td><td>Closed</td></tr>
+          <tr><td>Sun</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="wrap">
+    <h2 class="title" style="color:#fff">Keep in Touch</h2>
+    <p style="margin-bottom:20px">Get 10% off your first purchase when you sign up for our newsletter!</p>
+    <form onsubmit="window.location.href='mailto:joycraftstudiollc@gmail.com?subject=Newsletter%20signup&body=Please%20add%20me%20to%20the%20JoyCraft%20Studio%20newsletter:%20'+encodeURIComponent(this.email.value);return false;">
+      <input type="email" name="email" required placeholder="Email Address" aria-label="Email Address">
+      <button class="btn" type="submit">Sign Up</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  Copyright &copy; 2026 JoyCraft Studio &mdash; All Rights Reserved.<br>
+  JoyCraft Studio LLC &middot; Redmond, Washington
+</footer>
+
+</body>
+</html>
