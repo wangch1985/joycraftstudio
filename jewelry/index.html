@@ -1,23 +1,34 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Handmade Jewelry Sets — JoyCraft Studio, Redmond Pickup</title>
 <meta name="description" content="Handmade beaded jewelry sets by JoyCraft Studio in Redmond. One of a kind, local pickup.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:680px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;padding:24px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.meta{color:#666;font-size:14px;line-height:1.6;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.8;font-size:14px}a{color:#b3541e}</style></head><body>
+<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:680px;line-height:1.6}.bar{position:sticky;top:0;background:#faf7f4;padding:14px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;z-index:5}.lang{padding:10px 14px;border:1px solid #ddd;border-radius:999px;font-size:15px;background:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;padding:24px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.meta{color:#666;font-size:14px;line-height:1.6;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.8;font-size:14px}a{color:#b3541e}.buy{display:block;margin-top:12px;background:#b3541e;color:#fff;text-align:center;padding:11px 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}</style></head><body>
 <header><h1>Handmade Jewelry Sets 手工首饰套装</h1>
 <p class="sub">Every piece is designed and made by hand at Joycraft Studio, so no two are ever exactly the same — yours will be truly one of a kind.</p>
 <p class="sub">每套都是手工设计制作，独一无二。套装含长链、短链和手链（手链在套装中免费，J-1 除外），也可以单买。任选 3 件 8 折，颜色可以定制。</p>
 <p class="sub">Redmond local pickup only · Cash / Zelle / PayPal / cards · Any 3 pieces, 20% off · Custom colors on request<br>
 <a href="../clothes/">Asian Size Clothes 衣服</a> · <a href="../">JoyCraft Studio Home</a> · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></p></header>
+<div class="bar"><button class="lang" id="lang">中文</button></div>
 <div class="grid" id="grid"><p>Loading…</p></div>
 <footer>Click photo for full set view · 点击图片看全图</footer>
 <script src="../assets/app.js"></script><script>
-const{esc}=Joycraft;
-Joycraft.loadItems('jewelry').then(items=>{
+let items=[],zh=localStorage.getItem('joycraft-lang')==='zh';const{esc}=Joycraft;
+function render(){const lb=document.getElementById('lang');if(lb)lb.textContent=zh?'English':'中文';
  document.getElementById('grid').innerHTML=items.sort((a,b)=>a.sort-b.sort).map(i=>{
   const c=i.photos[0]?.url||'',f=i.photos[1]?.url||c;
+  const idx=i.id,title=i.name_en||(i.name||'').replace(/^J-\d+\s*/,'').replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g,'').replace(/^[\s—-]+/,'').trim()||idx,pE=i.price_usd?', $'+i.price_usd:'',pZ=i.price_usd?'，$'+i.price_usd:'';
+  const raw=(i.name||'').replace(/^J-\d+\s*/,'');
+  const enName=raw.replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g,'').replace(/^[\s—-]+/,'').replace(/\s+/g,' ').trim();
+  const zhName=(raw.match(/[\u4e00-\u9fff]+/g)||[]).join('');
+  const dispName=zh?(zhName||enName||raw):(enName||raw);
+  const bodyE="Hi, I'd like to buy this piece and pick it up in Redmond.\n\nItem: "+idx+' — '+title+pE+"\n\nI'd like: the full set / long / short / bracelet (delete the ones you don't want).\n\nPickup times: weekday evenings 6–9 PM, or weekends.\nMy preferred time is: ______\n\nPlease let me know if that works. Thank you!";
+  const bodyZ='你好，我想买这件，在Redmond自提。\n\n商品：'+idx+' — '+title+pZ+'\n\n我想要：整套 / 长款 / 短款 / 手链（请删掉不要的）。\n\n可以取的时间：工作日晚上6–9点，或周末。\n我希望的时间是：______\n\n请告诉我是否可以，谢谢！';
+  const mail='mailto:joycraftstudiollc@gmail.com?subject='+encodeURIComponent('I want '+idx+' — '+title)+'&amp;body='+encodeURIComponent(bodyE+'\n\n'+bodyZ);
   return `<div class="card"><img src="${esc(c)}" loading="lazy" alt="${esc(i.id)}" onclick="this.src=this.src.includes('combo')?'${esc(f)}':'${esc(c)}'">
   <div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
-  <div class="meta"><b>${esc(i.id)} ${esc(i.name_en||i.name||'')}</b><br>${esc(i.pieces||'')}<br>
-  ${esc(i.material_en||'')} · ${esc(i.material_zh||'')}<br>Click photo for full set view · 点击图片看全图</div></div></div>`}).join('');
-});
+  <div class="meta"><b>${esc(i.id)} ${esc(dispName)}</b><br>${esc(i.pieces||'')}<br>
+  ${esc(zh?(i.material_zh||i.material_en||''):(i.material_en||''))}<br>${zh?'点击图片看全图':'Click photo for full set view'}</div><a class="buy" href="${mail}">${zh?'我想要这件':'I want this piece'}</a></div></div>`}).join('');
+}
+Joycraft.loadItems('jewelry').then(d=>{items=d;render();});
+document.getElementById('lang').onclick=e=>{zh=!zh;localStorage.setItem('joycraft-lang',zh?'zh':'en');render();};
 </script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
 </body></html>
