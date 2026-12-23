@@ -120,6 +120,21 @@
       z-index: 2
     }
 
+    /* AI model photo label: small pill at the image's top-right (the
+       sold/reserved badge sits top-left). Real photos get no label. */
+    .aibadge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(51, 51, 51, .82);
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      z-index: 2
+    }
+
     .body {
       padding: 14px 16px
     }
@@ -214,12 +229,59 @@
       z-index: 2
     }
 
+    .dimgwrap {
+      position: relative
+    }
+
     .dimg {
       width: 100%;
       max-height: 62vh;
       object-fit: contain;
       background: #fff;
       display: block
+    }
+
+    /* AI label overlaid on the detail main image + the trust note under it */
+    .daibadge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(51, 51, 51, .82);
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      z-index: 2
+    }
+
+    .dainote {
+      color: #555;
+      font-size: 14px;
+      margin-top: 10px;
+      line-height: 1.55
+    }
+
+    /* tiny "AI" marker on the AI photo's thumbnail */
+    .thwrap {
+      position: relative;
+      display: inline-block
+    }
+
+    .thwrap img {
+      display: block
+    }
+
+    .thai {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      background: rgba(51, 51, 51, .85);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 6px
     }
 
     .dnavrow {
@@ -301,13 +363,17 @@
   <div class="detail" id="detail" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
       <button class="dclose" id="dClose" type="button" aria-label="Close / 关闭">×</button>
-      <img class="dimg" id="dImg" alt="">
+      <div class="dimgwrap">
+        <img class="dimg" id="dImg" alt="">
+        <span class="daibadge" id="dAiBadge" hidden>AI styling photo</span>
+      </div>
       <div class="dnavrow">
         <button class="dnav" id="dPrev" type="button">‹ Prev</button>
         <span id="dCount"></span>
         <button class="dnav" id="dNext" type="button">Next ›</button>
       </div>
       <div class="thumbs" id="dThumbs"></div>
+      <p class="dainote" id="dAiNote" hidden></p>
       <div class="dbody">
         <h2 id="dTitle"></h2>
         <div class="price" id="dPrice"></div>
@@ -387,11 +453,14 @@
       const list = items.slice().sort((a, b) => a.sort - b.sort).filter(i => !jv || (jv === 'set') === !!i.price_usd);
       document.getElementById('grid').innerHTML = list.map(i => {
         const c = i.photos[0]?.url || '';
+        /* if the hero photo is an AI styling photo it is labeled; all
+           real photos are in the detail gallery behind it */
+        const heroAi = Joycraft.isAiPhoto(i.photos && i.photos[0]);
         const st = statusOf(i);
         const dispName = namesOf(i).disp;
         const cta = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
         return `<div class="card${st?' off':''}"><img src="${esc(c)}" loading="lazy" alt="${esc(dispName)}" onclick="openDetail('${i.id}')">
-  ${st?`<span class="badge">${badgeText(st)}</span>`:''}<div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
+  ${st?`<span class="badge">${badgeText(st)}</span>`:''}${heroAi?`<span class="aibadge">${zh?'AI搭配效果图':'AI styling photo'}</span>`:''}<div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
   <div class="meta"><b>${esc(i.id)} ${esc(dispName)}</b><br>${esc(i.pieces||'')}<br>
   ${esc(zh?(i.material_zh||i.material_en||''):(i.material_en||''))}<br>${zh?'点击图片看详情':'Click photo for details'}</div>${cta}</div></div>`
       }).join('');
@@ -403,7 +472,9 @@
 
     function drawThumbs() {
       const ph = dItem.photos || [];
-      document.getElementById('dThumbs').innerHTML = ph.map((p, k) => `<img class="th${k===dIdx?' on':''}" src="${esc(p.url)}" alt="" loading="lazy" onclick="showPhoto(${k})">`).join('');
+      document.getElementById('dThumbs').innerHTML = ph.map((p, k) => Joycraft.isAiPhoto(p) ?
+        `<span class="thwrap"><img class="th${k===dIdx?' on':''}" src="${esc(p.url)}" alt="" loading="lazy" onclick="showPhoto(${k})"><span class="thai">AI</span></span>` :
+        `<img class="th${k===dIdx?' on':''}" src="${esc(p.url)}" alt="" loading="lazy" onclick="showPhoto(${k})">`).join('');
     }
 
     function showPhoto(n) {
@@ -414,6 +485,15 @@
       img.src = ph[dIdx].url;
       img.alt = namesOf(dItem).disp;
       document.getElementById('dCount').textContent = (dIdx + 1) + ' / ' + ph.length;
+      /* AI trust label: badge + note show only while an AI styling
+         photo is on screen; real photos carry no label */
+      const ai = Joycraft.isAiPhoto(ph[dIdx]);
+      const bd = document.getElementById('dAiBadge');
+      bd.hidden = !ai;
+      bd.textContent = zh ? 'AI搭配效果图' : 'AI styling photo';
+      const nt = document.getElementById('dAiNote');
+      nt.hidden = !ai;
+      nt.textContent = zh ? 'AI生成的搭配效果图，请以实拍图和实测尺寸为准。' : 'AI-generated styling image — please go by the real photos and measurements.';
       drawThumbs();
     }
 

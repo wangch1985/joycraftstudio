@@ -93,11 +93,28 @@ function cycle(el) {
   } catch (e) {
     /* malformed data-photos: leave image as-is */ }
 }
+/* ---------- AI model photos: classification + display rule ---------- */
+// Trust rule (user, 2026-12-23): buyers trust real photos, not AI images.
+// Display rule on every catalog page: an item's AI model photo may appear
+// FIRST (as the styling hero), but ALL of its real photos (front / back /
+// detail / tag, incl. white-bg cutouts) must be right there in the same
+// card / detail gallery, and the AI image itself is always labeled
+// ("AI styling photo" badge + a detail-view note pointing at the real
+// photos and measurements). Real photos carry no label.
+// Classification uses the explicit `role` in data/items.json ("model");
+// the filename ("..._model...") is only a fallback for photos without one.
+function isAiPhoto(p) {
+  if (!p) return false;
+  const role = (p.role || '').toLowerCase();
+  if (role) return role.includes('model');
+  return (p.url || '').toLowerCase().includes('model');
+}
 window.Joycraft = {
   loadItems,
   esc: escFn,
   cycle,
   store,
   getLang,
-  setLang
+  setLang,
+  isAiPhoto
 };
