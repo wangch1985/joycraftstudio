@@ -1,9 +1,9 @@
 {
  "generated": "2026-12-22",
  "counts": {
-  "clothes": 94,
+  "clothes": 111,
   "jewelry": 22,
-  "total": 116
+  "total": 133
  },
  "items": [
   {
@@ -4504,6 +4504,987 @@
      "role": "skirt_front",
      "url": "/clothes/img/SET14_skirt_front.jpg",
      "r2_key": "clothes/SET14_skirt_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-1",
+   "kind": "clothes",
+   "sort": 201,
+   "index": "D-1",
+   "name_en": "Washed Denim Logo Dress",
+   "name_zh": "水洗牛仔提花连衣裙",
+   "brand": "PRICH",
+   "type": "dress",
+   "price_usd": 39,
+   "tag_price_rmb": 1080,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "blue",
+   "features_zh": "蓝色",
+   "composition_en": "100% cotton",
+   "composition_zh": "100%棉",
+   "measurements": "bust 84cm (33.1in), waist 72cm (28.3in), length 87cm (34.3in)",
+   "measurements_zh": "胸围84cm（33.1in），腰围72cm（28.3in），衣长87cm（34.3in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Washed Denim Logo Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D1_model.webp",
+     "r2_key": "clothes/D1_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D1_front_ai_white.webp",
+     "r2_key": "clothes/D1_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D1_front.jpg",
+     "r2_key": "clothes/D1_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D1_back_ai_white.webp",
+     "r2_key": "clothes/D1_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D1_detail.jpg",
+     "r2_key": "clothes/D1_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-2",
+   "kind": "clothes",
+   "sort": 202,
+   "index": "D-2",
+   "name_en": "Pinstripe Lace-Up Shirt Dress",
+   "name_zh": "条纹绑带衬衫连衣裙",
+   "brand": "D-HARRY",
+   "type": "dress",
+   "price_usd": 45,
+   "tag_price_rmb": 1680,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "dark navy/charcoal pinstripe (tag color 91 stripe)",
+   "features_zh": "深藏青条纹（91条纹）",
+   "composition_en": "shell 64.1% polyester, 33.8% viscose, 2.1% spandex; trim 64.3% polyester, 32.8% viscose, 2.9% spandex; lining 100% polyester",
+   "composition_zh": "主料 64.1%聚酯纤维、33.8%粘纤、2.1%氨纶；配料 64.3%聚酯纤维、32.8%粘纤、2.9%氨纶；里料 100%聚酯纤维",
+   "measurements": "bust 80cm (31.5in), waist 72cm (28.3in), length 110cm (43.3in)",
+   "measurements_zh": "胸围80cm（31.5in），腰围72cm（28.3in），衣长110cm（43.3in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Pinstripe Lace-Up Shirt Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D2_model.webp",
+     "r2_key": "clothes/D2_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D2_front_ai_white.webp",
+     "r2_key": "clothes/D2_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D2_front.jpg",
+     "r2_key": "clothes/D2_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D2_back_ai_white.webp",
+     "r2_key": "clothes/D2_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D2_detail.jpg",
+     "r2_key": "clothes/D2_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-3",
+   "kind": "clothes",
+   "sort": 203,
+   "index": "D-3",
+   "name_en": "Sparkle Two-Piece Dress Set",
+   "name_zh": "闪粉两件套连衣裙套装",
+   "brand": "LEANI 乐艾妮",
+   "type": "dress",
+   "price_usd": 39,
+   "tag_price_rmb": 966,
+   "condition": "new with tags",
+   "size": "M (160/84A)",
+   "features_en": "rust red (tag: HXT612 set, red)",
+   "features_zh": "铁锈红（吊牌：HXT612套裙，红色）",
+   "composition_en": "fabric 1: 60% polyester, 20% viscose, 20% nylon; fabric 2: 68% viscose, 27% polyester, 5% spandex; lining: 100% polyester",
+   "composition_zh": "面料1：60%聚酯纤维、20%粘纤、20%腈纶；面料2：68%粘纤、27%聚酯纤维、5%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 92cm (36.2in), length 88cm (34.6in); loose relaxed fit, no waist measurement",
+   "measurements_zh": "胸围92cm（36.2in），衣长88cm（34.6in）；宽松版型，无腰围数据",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Sparkle Two-Piece Dress Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D3_model.webp",
+     "r2_key": "clothes/D3_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D3_front_ai_white.webp",
+     "r2_key": "clothes/D3_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D3_front.jpg",
+     "r2_key": "clothes/D3_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D3_back_ai_white.webp",
+     "r2_key": "clothes/D3_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D3_detail.jpg",
+     "r2_key": "clothes/D3_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-4",
+   "kind": "clothes",
+   "sort": 204,
+   "index": "D-4",
+   "name_en": "Windowpane Check Sweatshirt Dress",
+   "name_zh": "咖啡格纹卫衣连衣裙",
+   "brand": "Bujing 布景",
+   "type": "dress",
+   "price_usd": 25,
+   "tag_price_rmb": 439,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "medium coffee check",
+   "features_zh": "中咖啡格",
+   "composition_en": "87.7% cotton, 11.3% polyester, 1.0% spandex",
+   "composition_zh": "87.7%棉、11.3%聚酯纤维、1.0%氨纶",
+   "measurements": "bust 104cm (40.9in), length 84cm (33.1in)",
+   "measurements_zh": "胸围104cm（40.9in），衣长84cm（33.1in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Windowpane Check Sweatshirt Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D4_model.webp",
+     "r2_key": "clothes/D4_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D4_front_ai_white.webp",
+     "r2_key": "clothes/D4_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D4_front.jpg",
+     "r2_key": "clothes/D4_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D4_back_ai_white.webp",
+     "r2_key": "clothes/D4_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D4_detail.jpg",
+     "r2_key": "clothes/D4_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-5",
+   "kind": "clothes",
+   "sort": 205,
+   "index": "D-5",
+   "name_en": "Tweed Shift Dress",
+   "name_zh": "粗花呢直筒连衣裙",
+   "brand": "PRICH",
+   "type": "dress",
+   "price_usd": 42,
+   "tag_price_rmb": 1380,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "red",
+   "features_zh": "红色",
+   "composition_en": "main fabric 94% polyester / 6% other fibers; trim (collar/cuffs) 72% cotton / 28% polyester; lining 100% polyester",
+   "composition_zh": "主面料：聚酯纤维94%、其他纤维6%；配料（领/袖口）：棉72%、聚酯纤维28%；里料：聚酯纤维100%",
+   "measurements": "bust 92cm (36.2in), waist 76cm (29.9in), length 84cm (33.1in)",
+   "measurements_zh": "胸围92cm（36.2in），腰围76cm（29.9in），衣长84cm（33.1in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Tweed Shift Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D5_model.webp",
+     "r2_key": "clothes/D5_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D5_front_ai_white.webp",
+     "r2_key": "clothes/D5_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D5_front.jpg",
+     "r2_key": "clothes/D5_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D5_back_ai_white.webp",
+     "r2_key": "clothes/D5_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D5_detail.jpg",
+     "r2_key": "clothes/D5_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-6",
+   "kind": "clothes",
+   "sort": 206,
+   "index": "D-6",
+   "name_en": "Light Grey Denim Shirt Dress",
+   "name_zh": "浅灰牛仔衬衫连衣裙",
+   "brand": "not stated",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": 698,
+   "condition": "new with tags",
+   "size": "not stated (tag size field garbled; sold by measurements)",
+   "features_en": "light grey",
+   "features_zh": "浅灰色",
+   "composition_en": "cotton, rayon and polyester blend (percentages not stated on label)",
+   "composition_zh": "棉、粘胶、聚酯混纺（标签未标注百分比）",
+   "measurements": "bust 90cm (35.4in), waist 70cm (27.6in), length 114cm (44.9in)",
+   "measurements_zh": "胸围90cm（35.4in），腰围70cm（27.6in），衣长114cm（44.9in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Light Grey Denim Shirt Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D6_model.webp",
+     "r2_key": "clothes/D6_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D6_front_ai_white.webp",
+     "r2_key": "clothes/D6_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D6_front.jpg",
+     "r2_key": "clothes/D6_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D6_back_ai_white.webp",
+     "r2_key": "clothes/D6_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D6_detail.jpg",
+     "r2_key": "clothes/D6_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-7",
+   "kind": "clothes",
+   "sort": 207,
+   "index": "D-7",
+   "name_en": "Tan Blazer Dress with Pleated Side Panels",
+   "name_zh": "驼色西装领百褶拼接连衣裙",
+   "brand": "CHIU-SHUI 秋水伊人",
+   "type": "dress",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "new without tags",
+   "size": "not stated (no size label visible; sold by measurements)",
+   "features_en": "tan / camel",
+   "features_zh": "驼色",
+   "composition_en": "shell 78.3% polyester / 15.5% viscose / 6.2% spandex; lining 100% polyester",
+   "composition_zh": "面料：78.3%聚酯纤维、15.5%粘纤、6.2%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 88cm (34.6in), waist 76cm (29.9in), length 84cm (33.1in)",
+   "measurements_zh": "胸围88cm（34.6in），腰围76cm（29.9in），衣长84cm（33.1in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Tan Blazer Dress with Pleated Side Panels"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D7_model.webp",
+     "r2_key": "clothes/D7_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D7_front_ai_white.webp",
+     "r2_key": "clothes/D7_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D7_front.jpg",
+     "r2_key": "clothes/D7_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D7_back_ai_white.webp",
+     "r2_key": "clothes/D7_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D7_detail.jpg",
+     "r2_key": "clothes/D7_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-8",
+   "kind": "clothes",
+   "sort": 208,
+   "index": "D-8",
+   "name_en": "Checkerboard Sheath Dress with Navy Sleeves",
+   "name_zh": "棋盘格拼藏青袖修身连衣裙",
+   "brand": "PRICH",
+   "type": "dress",
+   "price_usd": 45,
+   "tag_price_rmb": 1580,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "ivory / grey checkerboard with navy sleeves",
+   "features_zh": "象牙灰棋盘格拼藏青袖",
+   "composition_en": "shell 79% polyester / 21% nylon; trim (navy sleeves) 64.5% viscose / 31.1% nylon / 4.4% spandex; lining 100% polyester",
+   "composition_zh": "面料：79%聚酯纤维、21%锦纶；配料（藏青袖）：64.5%粘纤、31.1%锦纶、4.4%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 90cm (35.4in), waist 74cm (29.1in), length 85cm (33.5in)",
+   "measurements_zh": "胸围90cm（35.4in），腰围74cm（29.1in），衣长85cm（33.5in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Checkerboard Sheath Dress with Navy Sleeves"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D8_model.webp",
+     "r2_key": "clothes/D8_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D8_front_ai_white.webp",
+     "r2_key": "clothes/D8_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D8_front.jpg",
+     "r2_key": "clothes/D8_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D8_back_ai_white.webp",
+     "r2_key": "clothes/D8_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D8_detail.jpg",
+     "r2_key": "clothes/D8_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-9",
+   "kind": "clothes",
+   "sort": 209,
+   "index": "D-9",
+   "name_en": "Terracotta Ring-Strap Jumper Dress",
+   "name_zh": "石红圆环扣背带连衣裙",
+   "brand": "Cekeke 茜可可",
+   "type": "dress",
+   "price_usd": 32,
+   "tag_price_rmb": 880,
+   "condition": "new with tags",
+   "size": "M (160/84A)",
+   "features_en": "stone red / terracotta rust",
+   "features_zh": "石红色",
+   "composition_en": "shell 70% polyester / 25% viscose / 5% spandex; lining 100% polyester",
+   "composition_zh": "面料：70%聚酯纤维、25%粘胶纤维、5%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 88cm (34.6in), waist 74cm (29.1in), length 98cm (38.6in)",
+   "measurements_zh": "胸围88cm（34.6in），腰围74cm（29.1in），衣长98cm（38.6in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Terracotta Ring-Strap Jumper Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D9_model.webp",
+     "r2_key": "clothes/D9_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D9_front_ai_white.webp",
+     "r2_key": "clothes/D9_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D9_front.jpg",
+     "r2_key": "clothes/D9_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D9_back_ai_white.webp",
+     "r2_key": "clothes/D9_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D9_detail.jpg",
+     "r2_key": "clothes/D9_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-10",
+   "kind": "clothes",
+   "sort": 210,
+   "index": "D-10",
+   "name_en": "Plaid Jumper Dress",
+   "name_zh": "格纹背带连衣裙",
+   "brand": "E.LAND",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": 898,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "brown plaid (navy / tan / beige)",
+   "features_zh": "棕色格纹（藏青/驼/米）",
+   "composition_en": "shell 64% polyester / 34% viscose / 2% spandex; lining 100% polyester",
+   "composition_zh": "面料：64%聚酯纤维、34%粘纤、2%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 92cm (36.2in), waist 72cm (28.3in), length 88cm (34.6in)",
+   "measurements_zh": "胸围92cm（36.2in），腰围72cm（28.3in），衣长88cm（34.6in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Plaid Jumper Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D10_model.webp",
+     "r2_key": "clothes/D10_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D10_front_ai_white.webp",
+     "r2_key": "clothes/D10_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D10_front.jpg",
+     "r2_key": "clothes/D10_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D10_back_ai_white.webp",
+     "r2_key": "clothes/D10_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D10_detail.jpg",
+     "r2_key": "clothes/D10_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-11",
+   "kind": "clothes",
+   "sort": 211,
+   "index": "D-11",
+   "name_en": "Floral Embroidered Dress",
+   "name_zh": "繁花刺绣连衣裙",
+   "brand": "PUELLA",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": 599,
+   "condition": "new with tags",
+   "size": "S (155/80A)",
+   "features_en": "black",
+   "features_zh": "黑色",
+   "composition_en": "shell 63.8% polyester / 32.6% viscose / 3.6% spandex; lining 100% polyester",
+   "composition_zh": "面料：63.8%聚酯纤维、32.6%粘纤、3.6%氨纶；里料：100%聚酯纤维",
+   "measurements": "bust 84cm (33.1in), waist 74cm (29.1in), length 84cm (33.1in)",
+   "measurements_zh": "胸围84cm（33.1in），腰围74cm（29.1in），衣长84cm（33.1in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Floral Embroidered Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D11_model.webp",
+     "r2_key": "clothes/D11_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D11_front_ai_white.webp",
+     "r2_key": "clothes/D11_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D11_front.jpg",
+     "r2_key": "clothes/D11_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D11_back_ai_white.webp",
+     "r2_key": "clothes/D11_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D11_detail.jpg",
+     "r2_key": "clothes/D11_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-12",
+   "kind": "clothes",
+   "sort": 212,
+   "index": "D-12",
+   "name_en": "Sage Tweed Faux Two-Piece Dress",
+   "name_zh": "鼠尾草绿粗花呢假两件连衣裙",
+   "brand": "not stated",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": null,
+   "condition": "new without tags",
+   "size": "M 160/84A",
+   "features_en": "sage green-blue tweed with ivory collar and sleeves",
+   "features_zh": "鼠尾草绿蓝粗花呢，拼象牙白领子和袖子",
+   "composition_en": "not stated (label illegible)",
+   "composition_zh": "成分标字迹模糊，看不清，未标注",
+   "measurements": "bust 86cm (33.9in), waist 76cm (29.9in), length 86cm (33.9in)",
+   "measurements_zh": "胸围86cm（33.9in），腰围76cm（29.9in），衣长86cm（33.9in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Sage Tweed Faux Two-Piece Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D12_model.webp",
+     "r2_key": "clothes/D12_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D12_front_ai_white.webp",
+     "r2_key": "clothes/D12_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D12_front.jpg",
+     "r2_key": "clothes/D12_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D12_back_ai_white.webp",
+     "r2_key": "clothes/D12_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D12_detail.jpg",
+     "r2_key": "clothes/D12_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-13",
+   "kind": "clothes",
+   "sort": 213,
+   "index": "D-13",
+   "name_en": "Blue-Grey Tweed Jumper Dress",
+   "name_zh": "蓝灰花纱粗花呢背带连衣裙",
+   "brand": "ONE MORE 文墨",
+   "type": "dress",
+   "price_usd": 39,
+   "tag_price_rmb": 999,
+   "condition": "new with tags",
+   "size": "S (160/84A)",
+   "features_en": "blue-grey tweed with gold metallic thread and tiny sequins",
+   "features_zh": "蓝灰色花纱粗花呢，带金线和细小亮片",
+   "composition_en": "bonded fabric face 100% polyester (with metallic film fiber; sequins and braid trim excluded), base cloth 100% polyester; upper lining 100% polyester; lower lining 96% polyester / 4% spandex",
+   "composition_zh": "复合面料面布：100%聚酯纤维（含聚酯薄膜纤维，亮片、织带除外）；基布：100%聚酯纤维；上节里布：100%聚酯纤维；下节里布：96%聚酯纤维、4%氨纶",
+   "measurements": "bust 90cm (35.4in), waist 76cm (29.9in), length 87cm (34.3in)",
+   "measurements_zh": "胸围90cm（35.4in），腰围76cm（29.9in），衣长87cm（34.3in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Blue-Grey Tweed Jumper Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D13_model.webp",
+     "r2_key": "clothes/D13_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D13_front_ai_white.webp",
+     "r2_key": "clothes/D13_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D13_front.jpg",
+     "r2_key": "clothes/D13_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D13_back_ai_white.webp",
+     "r2_key": "clothes/D13_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D13_detail.jpg",
+     "r2_key": "clothes/D13_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-14",
+   "kind": "clothes",
+   "sort": 214,
+   "index": "D-14",
+   "name_en": "Red Knit Faux Two-Piece Dress",
+   "name_zh": "红色针织假两件连衣裙",
+   "brand": "E.LAND",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": null,
+   "condition": "new without tags",
+   "size": "S (160/84A)",
+   "features_en": "bright red knit vest top with orange-red, navy and light-blue plaid skirt",
+   "features_zh": "正红色针织背心上身，拼橙红、藏青、浅蓝格纹裙摆",
+   "composition_en": "knit body 100% cotton; woven plaid skirt 100% polyester (trim excluded)",
+   "composition_zh": "针织大身：棉100%；梭织：聚酯纤维100%（不包含装饰品）",
+   "measurements": "bust 80cm stretches to 110cm (31.5in to 43.3in), length 86cm (33.9in)",
+   "measurements_zh": "胸围80cm，拉伸可达110cm（31.5in–43.3in），衣长86cm（33.9in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Red Knit Faux Two-Piece Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D14_model.webp",
+     "r2_key": "clothes/D14_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D14_front_ai_white.webp",
+     "r2_key": "clothes/D14_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D14_front.jpg",
+     "r2_key": "clothes/D14_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D14_back_ai_white.webp",
+     "r2_key": "clothes/D14_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D14_detail.jpg",
+     "r2_key": "clothes/D14_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-15",
+   "kind": "clothes",
+   "sort": 215,
+   "index": "D-15",
+   "name_en": "Charcoal Grey Oversized Knit Sweater Dress",
+   "name_zh": "炭灰色宽松大版针织毛衣裙",
+   "brand": "not stated",
+   "type": "dress",
+   "price_usd": 29,
+   "tag_price_rmb": null,
+   "condition": "new without tags",
+   "size": "not stated — no labels (sold by measurements)",
+   "features_en": "charcoal grey",
+   "features_zh": "炭灰色",
+   "composition_en": "not stated — no labels",
+   "composition_zh": "无标，未标注",
+   "measurements": "bust 110cm stretches to 160cm (43.3in to 63.0in), length 86cm (33.9in)",
+   "measurements_zh": "胸围110cm，拉伸可达160cm（43.3in–63.0in），衣长86cm（33.9in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Charcoal Grey Oversized Knit Sweater Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D15_model.webp",
+     "r2_key": "clothes/D15_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D15_front_ai_white.webp",
+     "r2_key": "clothes/D15_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D15_front.jpg",
+     "r2_key": "clothes/D15_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D15_back_ai_white.webp",
+     "r2_key": "clothes/D15_back_ai_white.webp"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-16",
+   "kind": "clothes",
+   "sort": 216,
+   "index": "D-16",
+   "name_en": "Navy and Black Tweed Windowpane Bow Dress",
+   "name_zh": "藏青黑粗花呢窗格蝴蝶结连衣裙",
+   "brand": "not stated",
+   "type": "dress",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "new without tags",
+   "size": "S (160/84A)",
+   "features_en": "navy and black with cream windowpane check",
+   "features_zh": "藏青黑色配奶油色窗格",
+   "composition_en": "shell 100% polyester; sleeve fabric 73% nylon, 12% spandex, 15% silver metallic thread; lining 100% polyester",
+   "composition_zh": "面料100%聚酯纤维；袖子配料73%锦纶、12%氨纶、15%银线；里料100%聚酯纤维",
+   "measurements": "bust 92cm (36.2in), waist 76cm (29.9in), length 92cm (36.2in)",
+   "measurements_zh": "胸围92cm（36.2in），腰围76cm（29.9in），衣长92cm（36.2in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Navy and Black Tweed Windowpane Bow Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D16_model.webp",
+     "r2_key": "clothes/D16_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D16_front_ai_white.webp",
+     "r2_key": "clothes/D16_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D16_front.jpg",
+     "r2_key": "clothes/D16_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D16_back_ai_white.webp",
+     "r2_key": "clothes/D16_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D16_detail.jpg",
+     "r2_key": "clothes/D16_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-17",
+   "kind": "clothes",
+   "sort": 217,
+   "index": "D-17",
+   "name_en": "Black Lace Faux Two-Piece Dress",
+   "name_zh": "黑色蕾丝假两件连衣裙",
+   "brand": "PUELLA",
+   "type": "dress",
+   "price_usd": 35,
+   "tag_price_rmb": null,
+   "condition": "new with tags",
+   "size": "XS/S (155/80A)",
+   "features_en": "black with ivory lace",
+   "features_zh": "黑色配象牙白蕾丝",
+   "composition_en": "fabric 1 (black jumper) 39.5% nylon / 36.5% cotton / 24% viscose+lyocell; fabric 2 (ivory lace) 52.4% viscose / 41.5% nylon / 6.1% spandex; lining 100% polyester",
+   "composition_zh": "面料1（黑色背带裙）39.5%锦纶、36.5%棉、24%粘纤+莱赛尔（含微量其他纤维）；面料2（象牙蕾丝）52.4%粘纤、41.5%锦纶、6.1%氨纶；里料100%聚酯纤维",
+   "measurements": "bust 90cm (35.4in), length 82cm (32.3in)",
+   "measurements_zh": "胸围90cm（35.4in），衣长82cm（32.3in）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "Asian size",
+    "dress",
+    "Black Lace Faux Two-Piece Dress"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D17_model.webp",
+     "r2_key": "clothes/D17_model.webp"
+    },
+    {
+     "role": "front_ai_white",
+     "url": "/clothes/img/D17_front_ai_white.webp",
+     "r2_key": "clothes/D17_front_ai_white.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D17_front.jpg",
+     "r2_key": "clothes/D17_front.jpg"
+    },
+    {
+     "role": "back_ai_white",
+     "url": "/clothes/img/D17_back_ai_white.webp",
+     "r2_key": "clothes/D17_back_ai_white.webp"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/D17_detail.jpg",
+     "r2_key": "clothes/D17_detail.jpg"
     }
    ],
    "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
