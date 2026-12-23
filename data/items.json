@@ -5502,14 +5502,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-1_combo_grid.webp",
-     "r2_key": "jewelry/J-1_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-1_full.jpg",
-     "r2_key": "jewelry/J-1_full.jpg"
+     "r2_key": "jewelry/J-1_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-1_pro_grid.webp"
     }
    ]
   },
@@ -5526,14 +5521,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-2_combo_grid.webp",
-     "r2_key": "jewelry/J-2_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-2_full.jpg",
-     "r2_key": "jewelry/J-2_full.jpg"
+     "r2_key": "jewelry/J-2_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-2_pro_grid.webp"
     }
    ]
   },
@@ -5550,14 +5540,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-3_combo_grid.webp",
-     "r2_key": "jewelry/J-3_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-3_full.jpg",
-     "r2_key": "jewelry/J-3_full.jpg"
+     "r2_key": "jewelry/J-3_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-3_pro_grid.webp"
     }
    ]
   },
@@ -5574,14 +5559,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-4_combo_grid.webp",
-     "r2_key": "jewelry/J-4_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-4_full.jpg",
-     "r2_key": "jewelry/J-4_full.jpg"
+     "r2_key": "jewelry/J-4_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-4_pro_grid.webp"
     }
    ]
   },
@@ -5598,14 +5578,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-5_combo_grid.webp",
-     "r2_key": "jewelry/J-5_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-5_full.jpg",
-     "r2_key": "jewelry/J-5_full.jpg"
+     "r2_key": "jewelry/J-5_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-5_pro_grid.webp"
     }
    ]
   },
@@ -5622,14 +5597,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-6_combo_grid.webp",
-     "r2_key": "jewelry/J-6_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-6_full.jpg",
-     "r2_key": "jewelry/J-6_full.jpg"
+     "r2_key": "jewelry/J-6_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-6_pro_grid.webp"
     }
    ]
   },
@@ -5646,14 +5616,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-7_combo_grid.webp",
-     "r2_key": "jewelry/J-7_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-7_full.jpg",
-     "r2_key": "jewelry/J-7_full.jpg"
+     "r2_key": "jewelry/J-7_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-7_pro_grid.webp"
     }
    ]
   },
@@ -5670,14 +5635,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-8_combo_grid.webp",
-     "r2_key": "jewelry/J-8_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-8_full.jpg",
-     "r2_key": "jewelry/J-8_full.jpg"
+     "r2_key": "jewelry/J-8_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-8_pro_grid.webp"
     }
    ]
   },
@@ -5694,14 +5654,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-9_combo_grid.webp",
-     "r2_key": "jewelry/J-9_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-9_full.jpg",
-     "r2_key": "jewelry/J-9_full.jpg"
+     "r2_key": "jewelry/J-9_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-9_pro_grid.webp"
     }
    ]
   },
@@ -5718,14 +5673,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-10_combo_grid.webp",
-     "r2_key": "jewelry/J-10_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-10_full.jpg",
-     "r2_key": "jewelry/J-10_full.jpg"
+     "r2_key": "jewelry/J-10_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-10_pro_grid.webp"
     }
    ]
   },
@@ -5742,14 +5692,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-11_combo_grid.webp",
-     "r2_key": "jewelry/J-11_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-11_full.jpg",
-     "r2_key": "jewelry/J-11_full.jpg"
+     "r2_key": "jewelry/J-11_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-11_pro_grid.webp"
     }
    ]
   },
@@ -5766,14 +5711,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-12_combo_grid.webp",
-     "r2_key": "jewelry/J-12_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-12_full.jpg",
-     "r2_key": "jewelry/J-12_full.jpg"
+     "r2_key": "jewelry/J-12_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-12_pro_grid.webp"
     }
    ]
   },
@@ -5790,14 +5730,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-13_combo_grid.webp",
-     "r2_key": "jewelry/J-13_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-13_full.jpg",
-     "r2_key": "jewelry/J-13_full.jpg"
+     "r2_key": "jewelry/J-13_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-13_pro_grid.webp"
     }
    ]
   },
@@ -5814,14 +5749,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-14_combo_grid.webp",
-     "r2_key": "jewelry/J-14_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-14_full.jpg",
-     "r2_key": "jewelry/J-14_full.jpg"
+     "r2_key": "jewelry/J-14_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-14_pro_grid.webp"
     }
    ]
   },
@@ -5838,14 +5768,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-15_combo_grid.webp",
-     "r2_key": "jewelry/J-15_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-15_full.jpg",
-     "r2_key": "jewelry/J-15_full.jpg"
+     "r2_key": "jewelry/J-15_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-15_pro_grid.webp"
     }
    ]
   },
@@ -5862,14 +5787,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-16_combo_grid.webp",
-     "r2_key": "jewelry/J-16_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-16_full.jpg",
-     "r2_key": "jewelry/J-16_full.jpg"
+     "r2_key": "jewelry/J-16_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-16_pro_grid.webp"
     }
    ]
   },
@@ -5886,14 +5806,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-17_combo_grid.webp",
-     "r2_key": "jewelry/J-17_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-17_full.jpg",
-     "r2_key": "jewelry/J-17_full.jpg"
+     "r2_key": "jewelry/J-17_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-17_pro_grid.webp"
     }
    ]
   },
@@ -5910,14 +5825,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-18_combo_grid.webp",
-     "r2_key": "jewelry/J-18_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-18_full.jpg",
-     "r2_key": "jewelry/J-18_full.jpg"
+     "r2_key": "jewelry/J-18_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-18_pro_grid.webp"
     }
    ]
   },
@@ -5934,14 +5844,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-19_combo_grid.webp",
-     "r2_key": "jewelry/J-19_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-19_full.jpg",
-     "r2_key": "jewelry/J-19_full.jpg"
+     "r2_key": "jewelry/J-19_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-19_pro_grid.webp"
     }
    ]
   },
@@ -5958,14 +5863,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-20_combo_grid.webp",
-     "r2_key": "jewelry/J-20_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-20_full.jpg",
-     "r2_key": "jewelry/J-20_full.jpg"
+     "r2_key": "jewelry/J-20_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-20_pro_grid.webp"
     }
    ]
   },
@@ -5982,14 +5882,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-21_combo_grid.webp",
-     "r2_key": "jewelry/J-21_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-21_full.jpg",
-     "r2_key": "jewelry/J-21_full.jpg"
+     "r2_key": "jewelry/J-21_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-21_pro_grid.webp"
     }
    ]
   },
@@ -6006,14 +5901,9 @@
    "status": "available",
    "photos": [
     {
-     "role": "combo",
-     "url": "/jewelry/img/J-22_combo_grid.webp",
-     "r2_key": "jewelry/J-22_combo.jpg"
-    },
-    {
-     "role": "full",
-     "url": "/jewelry/img/J-22_full.jpg",
-     "r2_key": "jewelry/J-22_full.jpg"
+     "r2_key": "jewelry/J-22_pro.webp",
+     "role": "pro",
+     "url": "/jewelry/img/J-22_pro_grid.webp"
     }
    ]
   }
