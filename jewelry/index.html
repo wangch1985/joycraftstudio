@@ -1,34 +1,476 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Handmade Jewelry Sets — JoyCraft Studio, Redmond Pickup</title>
-<meta name="description" content="Handmade beaded jewelry sets by JoyCraft Studio in Redmond. One of a kind, local pickup.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:680px;line-height:1.6}.bar{position:sticky;top:0;background:#faf7f4;padding:14px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;z-index:5}.lang{padding:10px 14px;border:1px solid #ddd;border-radius:999px;font-size:15px;background:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;padding:24px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.meta{color:#666;font-size:14px;line-height:1.6;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.8;font-size:14px}a{color:#b3541e}.buy{display:block;margin-top:12px;background:#b3541e;color:#fff;text-align:center;padding:11px 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}</style></head><body>
-<header><h1>Handmade Jewelry Sets 手工首饰套装</h1>
-<p class="sub">Every piece is designed and made by hand at Joycraft Studio, so no two are ever exactly the same — yours will be truly one of a kind.</p>
-<p class="sub">每套都是手工设计制作，独一无二。套装含长链、短链和手链（手链在套装中免费，J-1 除外），也可以单买。任选 3 件 8 折，颜色可以定制。</p>
-<p class="sub">Redmond local pickup only · Cash / Zelle / PayPal / cards · Any 3 pieces, 20% off · Custom colors on request<br>
-<a href="../clothes/">Asian Size Clothes 衣服</a> · <a href="../">JoyCraft Studio Home</a> · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></p></header>
-<div class="bar"><button class="lang" id="lang">中文</button></div>
-<div class="grid" id="grid"><p>Loading…</p></div>
-<footer>Click photo for full set view · 点击图片看全图</footer>
-<script src="../assets/app.js"></script><script>
-let items=[],zh=localStorage.getItem('joycraft-lang')==='zh';const{esc}=Joycraft;
-function render(){const lb=document.getElementById('lang');if(lb)lb.textContent=zh?'English':'中文';
- document.getElementById('grid').innerHTML=items.sort((a,b)=>a.sort-b.sort).map(i=>{
-  const c=i.photos[0]?.url||'',f=i.photos[1]?.url||c;
-  const idx=i.id,title=i.name_en||(i.name||'').replace(/^J-\d+\s*/,'').replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g,'').replace(/^[\s—-]+/,'').trim()||idx,pE=i.price_usd?', $'+i.price_usd:'',pZ=i.price_usd?'，$'+i.price_usd:'';
-  const raw=(i.name||'').replace(/^J-\d+\s*/,'');
-  const enName=raw.replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g,'').replace(/^[\s—-]+/,'').replace(/\s+/g,' ').trim();
-  const zhName=(raw.match(/[\u4e00-\u9fff]+/g)||[]).join('');
-  const dispName=zh?(zhName||enName||raw):(enName||raw);
-  const bodyE="Hi, I'd like to buy this piece and pick it up in Redmond.\n\nItem: "+idx+' — '+title+pE+"\n\nI'd like: the full set / long / short / bracelet (delete the ones you don't want).\n\nPickup times: weekday evenings 6–9 PM, or weekends.\nMy preferred time is: ______\n\nPlease let me know if that works. Thank you!";
-  const bodyZ='你好，我想买这件，在Redmond自提。\n\n商品：'+idx+' — '+title+pZ+'\n\n我想要：整套 / 长款 / 短款 / 手链（请删掉不要的）。\n\n可以取的时间：工作日晚上6–9点，或周末。\n我希望的时间是：______\n\n请告诉我是否可以，谢谢！';
-  const mail='mailto:joycraftstudiollc@gmail.com?subject='+encodeURIComponent('I want '+idx+' — '+title)+'&amp;body='+encodeURIComponent(bodyE+'\n\n'+bodyZ);
-  return `<div class="card"><img src="${esc(c)}" loading="lazy" alt="${esc(i.id)}" onclick="this.src=this.src.includes('combo')?'${esc(f)}':'${esc(c)}'">
-  <div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Handmade Jewelry Sets — JoyCraft Studio, Redmond Pickup</title>
+  <meta name="description" content="Handmade beaded jewelry sets by JoyCraft Studio in Redmond. One of a kind, local pickup.">
+  <link rel="canonical" href="https://joycraftstudio-co.com/jewelry/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JoyCraft Studio">
+  <meta property="og:title" content="Handmade Jewelry Sets — JoyCraft Studio, Redmond Pickup">
+  <meta property="og:description" content="Handmade beaded jewelry sets by JoyCraft Studio in Redmond — every set one of a kind. Local pickup only.">
+  <meta property="og:url" content="https://joycraftstudio-co.com/jewelry/">
+  <meta property="og:image" content="https://joycraftstudio-co.com/jewelry/img/J-21_combo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* JoyCraft catalog pages — shared design: rust accent #b3541e on #faf7f4, white cards */
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #faf7f4;
+      color: #333
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      padding: 28px 20px;
+      text-align: center
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px
+    }
+
+    .sub {
+      color: #6d6d6d;
+      margin: 0 auto;
+      max-width: 680px;
+      line-height: 1.6
+    }
+
+    .bar {
+      position: sticky;
+      top: 0;
+      background: #faf7f4;
+      padding: 14px 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      z-index: 5
+    }
+
+    .bar select,
+    .lang {
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 999px;
+      font-size: 15px;
+      background: #fff
+    }
+
+    /* visible keyboard focus on every interactive element */
+    a:focus-visible,
+    button:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #b3541e;
+      outline-offset: 2px
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+      padding: 24px 20px 40px;
+      max-width: 1200px;
+      margin: auto
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+      position: relative
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+      cursor: pointer;
+      aspect-ratio: 3/2;
+      object-fit: contain;
+      background: #fff
+    }
+
+    /* sold / reserved state: greyed photo + badge, buy button disabled */
+    .card.off img {
+      filter: grayscale(.7);
+      opacity: .65
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #333;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 2
+    }
+
+    .body {
+      padding: 14px 16px
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #b3541e
+    }
+
+    .meta {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 6px
+    }
+
+    footer {
+      text-align: center;
+      color: #6d6d6d;
+      padding: 0 20px 36px;
+      line-height: 1.8;
+      font-size: 14px
+    }
+
+    a {
+      color: #b3541e
+    }
+
+    .buy {
+      display: block;
+      margin-top: 12px;
+      background: #b3541e;
+      color: #fff;
+      text-align: center;
+      padding: 11px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600
+    }
+
+    .buy.off {
+      background: #999;
+      pointer-events: none
+    }
+
+    /* how-it-works strip (text filled by render(), follows the language toggle) */
+    .howto {
+      text-align: center;
+      color: #555;
+      padding: 0 20px 10px;
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 900px;
+      margin: auto
+    }
+
+    /* ---- product detail view (modal) ---- */
+    .detail {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 25, 20, .55);
+      z-index: 50;
+      overflow: auto;
+      padding: 18px
+    }
+
+    .detail[hidden] {
+      display: none
+    }
+
+    .sheet {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px;
+      position: relative
+    }
+
+    .dclose {
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      background: none;
+      border: none;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+      color: #555;
+      z-index: 2
+    }
+
+    .dimg {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      background: #fff;
+      display: block
+    }
+
+    .dnavrow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      color: #666;
+      font-size: 14px
+    }
+
+    .dnav {
+      padding: 8px 18px;
+      border: 1px solid #ddd;
+      border-radius: 999px;
+      font-size: 14px;
+      background: #fff;
+      cursor: pointer
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px
+    }
+
+    .thumbs img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 2px solid transparent
+    }
+
+    .thumbs img.on {
+      border-color: #b3541e
+    }
+
+    .dbody {
+      padding: 14px 4px 4px
+    }
+
+    .dbody h2 {
+      margin: 0 0 6px;
+      font-size: 22px
+    }
+
+    .dnote {
+      color: #555;
+      font-size: 14px;
+      margin-top: 12px;
+      line-height: 1.55
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Handmade Jewelry Sets 手工首饰套装</h1>
+    <p class="sub">Every piece is designed and made by hand at Joycraft Studio, so no two are ever exactly the same — yours will be truly one of a kind.</p>
+    <p class="sub">每套都是手工设计制作，独一无二。套装含长链、短链和手链（手链在套装中免费，J-1 除外），也可以单买。任选 3 件 8 折，颜色可以定制。</p>
+    <p class="sub">Redmond local pickup only · Cash / Zelle / PayPal / cards · Any 3 pieces, 20% off · Custom colors on request<br>
+      <a href="../clothes/">Asian Size Clothes 衣服</a> · <a href="../">JoyCraft Studio Home</a> · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a>
+    </p>
+  </header>
+  <div class="bar">
+    <select id="jfilter" aria-label="Sets or pieces / 套装或单件"></select>
+    <button class="lang" id="lang" type="button">中文</button>
+  </div>
+  <div class="grid" id="grid">
+    <p>Loading…</p>
+  </div>
+  <div class="howto" id="howto"></div>
+  <footer>Click photo for details · 点击图片看详情<br>Redmond local pickup · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></footer>
+
+  <!-- product detail view: full photo gallery + full specs + buy CTA -->
+  <div class="detail" id="detail" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+      <button class="dclose" id="dClose" type="button" aria-label="Close / 关闭">×</button>
+      <img class="dimg" id="dImg" alt="">
+      <div class="dnavrow">
+        <button class="dnav" id="dPrev" type="button">‹ Prev</button>
+        <span id="dCount"></span>
+        <button class="dnav" id="dNext" type="button">Next ›</button>
+      </div>
+      <div class="thumbs" id="dThumbs"></div>
+      <div class="dbody">
+        <h2 id="dTitle"></h2>
+        <div class="price" id="dPrice"></div>
+        <div class="meta" id="dMeta"></div>
+        <div id="dCta"></div>
+        <p class="dnote" id="dNote"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    let items = [],
+      zh = Joycraft.getLang();
+    const {
+      esc
+    } = Joycraft;
+
+    /* ---- item naming: data carries one combined name; split it per language ---- */
+    function namesOf(i) {
+      const raw = (i.name || '').replace(/^J-\d+\s*/, '');
+      const enName = raw.replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g, '').replace(/^[\s—-]+/, '').replace(/\s+/g, ' ').trim();
+      const zhName = (raw.match(/[\u4e00-\u9fff]+/g) || []).join('');
+      const title = i.name_en || (i.name || '').replace(/^J-\d+\s*/, '').replace(/[\u3400-\u9fff\uff00-\uffef\u00b7]/g, '').replace(/^[\s—-]+/, '').trim() || i.id;
+      return {
+        title,
+        disp: zh ? (zhName || enName || raw) : (enName || raw)
+      };
+    }
+
+    /* ---- buyer email (mailto): subject/body wording is final — do not reflow ---- */
+    function mailFor(i) {
+      const idx = i.id,
+        title = namesOf(i).title,
+        pE = i.price_usd ? ', $' + i.price_usd : '',
+        pZ = i.price_usd ? '，$' + i.price_usd : '';
+      const bodyE = "Hi, I'd like to buy this piece and pick it up in Redmond.\n\nItem: " + idx + ' — ' + title + pE + "\n\nI'd like: the full set / long / short / bracelet (delete the ones you don't want).\n\nPickup times: weekday evenings 6–9 PM, or weekends.\nMy preferred time is: ______\n\nPlease let me know if that works. Thank you!";
+      const bodyZ = '你好，我想买这件，在Redmond自提。\n\n商品：' + idx + ' — ' + title + pZ + '\n\n我想要：整套 / 长款 / 短款 / 手链（请删掉不要的）。\n\n可以取的时间：工作日晚上6–9点，或周末。\n我希望的时间是：______\n\n请告诉我是否可以，谢谢！';
+      return 'mailto:joycraftstudiollc@gmail.com?subject=' + encodeURIComponent('I want ' + idx + ' — ' + title) + '&amp;body=' + encodeURIComponent(bodyE + '\n\n' + bodyZ);
+    }
+
+    /* ---- availability: sold / reserved items stay visible but cannot be bought ---- */
+    function statusOf(i) {
+      return (i.status && i.status !== 'available') ? i.status : '';
+    }
+
+    function badgeText(st) {
+      return st === 'sold' ? (zh ? '已售出' : 'Sold') : (zh ? '已预留' : 'Reserved');
+    }
+
+    /* ---- set / pieces filter: full sets carry a set price; J-1 is pieces-only ---- */
+    function fillFilter() {
+      const jf = document.getElementById('jfilter');
+      const jv = jf.value;
+      jf.innerHTML = `<option value="">${zh ? '全部' : 'All'}</option><option value="set">${zh ? '整套' : 'Full sets'}</option><option value="pieces">${zh ? '单件' : 'Pieces individually'}</option>`;
+      jf.value = jv;
+    }
+
+    /* ---- how-it-works strip: the email flow is the checkout ---- */
+    function fillHowto() {
+      document.getElementById('howto').innerHTML = zh ?
+        '购买流程：1 挑一套喜欢的 · 2 点「我想要这件」· 3 发邮件告诉我们要整套还是单件 · 4 约好取货时间 · 5 在 Redmond 取货付款 —— 仅限本地取货，不邮寄。' :
+        'How it works: 1 Pick a set · 2 Tap “I want this piece” · 3 Email us — full set or single pieces · 4 Confirm a pickup time · 5 Pick up &amp; pay in Redmond — local pickup only, no shipping.';
+    }
+
+    /* ---- card render: language label, set/pieces filter, empty state, grid ---- */
+    function render() {
+      const lb = document.getElementById('lang');
+      if (lb) lb.textContent = zh ? 'English' : '中文';
+      fillFilter();
+      fillHowto();
+      if (!items.length) {
+        document.getElementById('grid').innerHTML = '<p>Could not load the sets — please email <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a> / 加载失败，请邮件联系我们。</p>';
+        return;
+      }
+      const jv = document.getElementById('jfilter').value;
+      const list = items.slice().sort((a, b) => a.sort - b.sort).filter(i => !jv || (jv === 'set') === !!i.price_usd);
+      document.getElementById('grid').innerHTML = list.map(i => {
+        const c = i.photos[0]?.url || '';
+        const st = statusOf(i);
+        const dispName = namesOf(i).disp;
+        const cta = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
+        return `<div class="card${st?' off':''}"><img src="${esc(c)}" loading="lazy" alt="${esc(dispName)}" onclick="openDetail('${i.id}')">
+  ${st?`<span class="badge">${badgeText(st)}</span>`:''}<div class="body"><div class="price">${esc(i.price_label||('$'+i.price_usd))}</div>
   <div class="meta"><b>${esc(i.id)} ${esc(dispName)}</b><br>${esc(i.pieces||'')}<br>
-  ${esc(zh?(i.material_zh||i.material_en||''):(i.material_en||''))}<br>${zh?'点击图片看全图':'Click photo for full set view'}</div><a class="buy" href="${mail}">${zh?'我想要这件':'I want this piece'}</a></div></div>`}).join('');
-}
-Joycraft.loadItems('jewelry').then(d=>{items=d;render();});
-document.getElementById('lang').onclick=e=>{zh=!zh;localStorage.setItem('joycraft-lang',zh?'zh':'en');render();};
-</script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
-</body></html>
+  ${esc(zh?(i.material_zh||i.material_en||''):(i.material_en||''))}<br>${zh?'点击图片看详情':'Click photo for details'}</div>${cta}</div></div>`
+      }).join('');
+    }
+
+    /* ---- product detail view: gallery + full specs + buy CTA ---- */
+    let dItem = null,
+      dIdx = 0;
+
+    function drawThumbs() {
+      const ph = dItem.photos || [];
+      document.getElementById('dThumbs').innerHTML = ph.map((p, k) => `<img class="th${k===dIdx?' on':''}" src="${esc(p.url)}" alt="" loading="lazy" onclick="showPhoto(${k})">`).join('');
+    }
+
+    function showPhoto(n) {
+      const ph = (dItem && dItem.photos) || [];
+      if (!ph.length) return;
+      dIdx = (n + ph.length) % ph.length;
+      const img = document.getElementById('dImg');
+      img.src = ph[dIdx].url;
+      img.alt = namesOf(dItem).disp;
+      document.getElementById('dCount').textContent = (dIdx + 1) + ' / ' + ph.length;
+      drawThumbs();
+    }
+
+    function fillDetail() {
+      const i = dItem,
+        st = statusOf(i);
+      document.getElementById('dTitle').textContent = i.id + ' ' + namesOf(i).disp + (st ? ' — ' + badgeText(st) : '');
+      document.getElementById('dPrice').textContent = i.price_label || ('$' + i.price_usd);
+      const lines = [esc(i.pieces || ''), esc(zh ? (i.material_zh || i.material_en || '') : (i.material_en || ''))].filter(x => x && x.trim());
+      document.getElementById('dMeta').innerHTML = lines.join('<br>');
+      document.getElementById('dCta').innerHTML = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
+      document.getElementById('dNote').textContent = zh ? '每套都是手工设计制作，独一无二；也可以单买，任选3件8折，颜色可以定制。' : 'Designed and handmade — no two sets exactly the same. Pieces also sold individually; any 3 pieces 20% off; custom colors on request.';
+      document.getElementById('dPrev').textContent = zh ? '‹ 上一张' : '‹ Prev';
+      document.getElementById('dNext').textContent = zh ? '下一张 ›' : 'Next ›';
+      showPhoto(0);
+    }
+
+    function openDetail(id) {
+      const i = items.find(x => x.id === id);
+      if (!i) return;
+      dItem = i;
+      dIdx = 0;
+      fillDetail();
+      document.getElementById('detail').hidden = false;
+    }
+
+    function closeDetail() {
+      document.getElementById('detail').hidden = true;
+    }
+    document.getElementById('dClose').onclick = closeDetail;
+    document.getElementById('dPrev').onclick = () => showPhoto(dIdx - 1);
+    document.getElementById('dNext').onclick = () => showPhoto(dIdx + 1);
+    document.getElementById('detail').onclick = e => {
+      if (e.target && e.target.id === 'detail') closeDetail();
+    };
+    if (document.addEventListener) document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDetail();
+    });
+
+    /* ---- load catalog, then wire up the filter + language toggle ---- */
+    /* on empty result or rejection, render() shows the bilingual email fallback */
+    Joycraft.loadItems('jewelry').then(d => {
+      items = d || [];
+      render();
+    }).catch(() => {
+      items = [];
+      render();
+    });
+    document.getElementById('jfilter').onchange = render;
+    /* language toggle: persisted via Joycraft.store, shared across pages */
+    document.getElementById('lang').onclick = e => {
+      zh = !zh;
+      Joycraft.setLang(zh);
+      render();
+    };
+  </script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
+</body>
+
+</html>

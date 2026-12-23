@@ -1,209 +1,684 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JoyCraft Studio — Custom Jewelry &amp; Floral Creations</title>
-<meta name="description" content="JoyCraft Studio in Redmond, WA — custom jewelry and floral designs, thoughtfully handcrafted to celebrate life's special moments.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --gold:#b08d3e; --gold-soft:#c9a959; --ink:#2e2a26; --cream:#faf6ef;
-    --blush:#f3e7dc; --sage:#7d8471; --white:#ffffff;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-weight:300}
-  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2}
-  a{color:var(--gold);text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JoyCraft Studio — Custom Jewelry &amp; Floral Creations</title>
+  <meta name="description" content="JoyCraft Studio in Redmond, WA — custom jewelry and floral designs, thoughtfully handcrafted to celebrate life's special moments.">
+  <link rel="canonical" href="https://joycraftstudio-co.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JoyCraft Studio">
+  <meta property="og:title" content="JoyCraft Studio — Custom Jewelry &amp; Floral Creations">
+  <meta property="og:description" content="Handcrafted jewelry sets and floral designs from our Redmond studio, plus brand-new Asian size clothes — all for local pickup.">
+  <meta property="og:url" content="https://joycraftstudio-co.com/">
+  <meta property="og:image" content="https://joycraftstudio-co.com/img/hero-real.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #b3541e;
+      --gold-soft: #cd6a35;
+      --ink: #2e2a26;
+      --cream: #faf7f4;
+      --blush: #f3e7dc;
+      --sage: #7d8471;
+      --white: #ffffff;
+    }
 
-  header{position:sticky;top:0;background:rgba(250,246,239,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dcc8;z-index:10}
-  .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;max-width:1080px;margin:0 auto}
-  .logo{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--ink)}
-  .logo span{color:var(--gold)}
-  .nav nav a{margin-left:26px;color:var(--ink);font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
-  .nav nav a:hover{color:var(--gold)}
-  .btn{display:inline-block;background:var(--gold);color:#fff;padding:12px 30px;border-radius:999px;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;border:none;cursor:pointer}
-  .btn:hover{background:var(--gold-soft)}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
 
-  .hero{position:relative;text-align:center;color:#fff}
-  .hero img{width:100%;height:520px;object-fit:cover;display:block;filter:brightness(.82)}
-  .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 20px}
-  .hero-text .script{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(2.6rem,7vw,4.6rem);text-shadow:0 2px 18px rgba(0,0,0,.35)}
-  .hero-text .tag{letter-spacing:.35em;text-transform:uppercase;font-size:clamp(.75rem,2vw,1rem);margin-top:6px}
-  .hero-text .btn{margin-top:28px}
+    body {
+      font-family: 'Jost', sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.65;
+      font-weight: 300
+    }
 
-  section{padding:76px 0}
-  .kicker{text-align:center;color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
-  h2.title{text-align:center;font-size:2.3rem;margin-bottom:34px}
-  .about p{max-width:760px;margin:0 auto 18px;text-align:center;font-size:1.08rem}
+    h1,
+    h2,
+    h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2
+    }
 
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
-  .card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(46,42,38,.08)}
-  .card img{width:100%;height:260px;object-fit:cover;display:block}
-  .card .pad{padding:26px}
-  .card h3{font-size:1.5rem;margin-bottom:8px}
+    a {
+      color: var(--gold);
+      text-decoration: none
+    }
 
-  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-  .gallery-grid img{width:100%;height:240px;object-fit:cover;border-radius:10px;display:block}
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
 
-  .reviews{background:var(--blush);text-align:center}
-  .reviews p{font-size:1.1rem}
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(250, 247, 244, .95);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid #e7dcc8;
+      z-index: 10
+    }
 
-  .contact{background:var(--white)}
-  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;max-width:860px;margin:0 auto}
-  .hours td{padding:3px 14px 3px 0}
-  .newsletter{background:var(--sage);color:#fff;text-align:center}
-  .newsletter input{padding:12px 16px;border-radius:999px;border:none;width:min(340px,80%);margin-right:8px;font-family:inherit}
-  footer{background:var(--ink);color:#d9d2c4;text-align:center;padding:30px 20px;font-size:.92rem}
-  @media(max-width:640px){.nav nav{display:none}.hero img{height:400px}}
-</style>
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 24px;
+      max-width: 1080px;
+      margin: 0 auto
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      color: var(--ink)
+    }
+
+    .logo span {
+      color: var(--gold)
+    }
+
+    .nav nav a {
+      margin-left: 26px;
+      color: var(--ink);
+      font-size: .95rem;
+      letter-spacing: .06em;
+      text-transform: uppercase
+    }
+
+    .nav nav a:hover {
+      color: var(--gold)
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 999px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .85rem;
+      border: none;
+      cursor: pointer
+    }
+
+    .btn:hover {
+      background: var(--gold-soft)
+    }
+
+    .hero {
+      position: relative;
+      text-align: center;
+      color: #fff
+    }
+
+    .hero img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(.82)
+    }
+
+    .hero-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 0 20px
+    }
+
+    .hero-text .script {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(2.6rem, 7vw, 4.6rem);
+      text-shadow: 0 2px 18px rgba(0, 0, 0, .35)
+    }
+
+    .hero-text .tag {
+      letter-spacing: .35em;
+      text-transform: uppercase;
+      font-size: clamp(.75rem, 2vw, 1rem);
+      margin-top: 6px
+    }
+
+    .hero-text .btn {
+      margin-top: 28px
+    }
+
+    section {
+      padding: 76px 0
+    }
+
+    .kicker {
+      text-align: center;
+      color: var(--gold);
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      font-size: .8rem;
+      margin-bottom: 10px
+    }
+
+    h2.title {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 34px
+    }
+
+    .about p {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      text-align: center;
+      font-size: 1.08rem
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(46, 42, 38, .08)
+    }
+
+    .card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block
+    }
+
+    .card .pad {
+      padding: 26px
+    }
+
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 8px
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block
+    }
+
+    .reviews {
+      background: var(--blush);
+      text-align: center
+    }
+
+    .reviews p {
+      font-size: 1.1rem
+    }
+
+    .contact {
+      background: var(--white)
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 36px;
+      max-width: 860px;
+      margin: 0 auto
+    }
+
+    /* visible keyboard focus on every interactive element */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px
+    }
+
+    /* how-it-works steps */
+    .steps {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 26px;
+      list-style: none;
+      counter-reset: step;
+      text-align: center;
+      font-size: 1.02rem
+    }
+
+    .steps li {
+      counter-increment: step
+    }
+
+    .steps li::before {
+      content: counter(step);
+      display: inline-block;
+      width: 1.7em;
+      height: 1.7em;
+      line-height: 1.7em;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #fff;
+      font-weight: 500;
+      margin-right: 8px
+    }
+
+    .howto-note {
+      text-align: center;
+      color: #5f574e;
+      margin-top: 18px
+    }
+
+    /* pickup info (replaces the old walk-in hours table) */
+    .pickup p {
+      margin-bottom: 10px
+    }
+
+    /* language toggle button in the nav (same pill style family as catalog pages) */
+    .nav .lang {
+      margin-left: 26px;
+      background: none;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font: inherit;
+      font-size: .85rem;
+      letter-spacing: .06em;
+      cursor: pointer
+    }
+
+    .nav .lang:hover {
+      background: var(--gold);
+      color: #fff
+    }
+
+    .newsletter {
+      background: var(--sage);
+      color: #fff;
+      text-align: center
+    }
+
+    .newsletter input {
+      padding: 12px 16px;
+      border-radius: 999px;
+      border: none;
+      width: min(340px, 80%);
+      margin-right: 8px;
+      font-family: inherit
+    }
+
+    footer {
+      background: var(--ink);
+      color: #d9d2c4;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: .92rem
+    }
+
+    @media(max-width:640px) {
+      .nav {
+        flex-wrap: wrap;
+        gap: 6px
+      }
+
+      .nav nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2px 14px
+      }
+
+      .nav nav a {
+        margin-left: 0;
+        font-size: .8rem
+      }
+
+      .nav .lang {
+        margin-left: 0
+      }
+
+      .hero img {
+        height: 400px
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header>
-  <div class="nav">
-    <div class="logo">JoyCraft <span>Studio</span></div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#creations">Creations</a>
-      <a href="#gallery">Gallery</a>
-      <a href="jewelry/">Jewelry Sets</a>
-      <a href="clothes/">Clothes</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header>
+    <div class="nav">
+      <div class="logo">JoyCraft <span>Studio</span></div>
+      <nav>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#creations" data-i18n="nav_creations">Creations</a>
+        <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+        <a href="jewelry/" data-i18n="nav_jewelry">Jewelry Sets</a>
+        <a href="clothes/" data-i18n="nav_clothes">Clothes</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <button class="lang" id="lang" type="button">中文</button>
+      </nav>
+    </div>
+  </header>
 
-<div class="hero">
-  <img src="img/hero-real.webp" alt="Colorful handcrafted flower arrangements in vases">
-  <div class="hero-text">
-    <div class="script">JoyCraft Studio</div>
-    <div class="tag">Custom Jewelry &amp; Floral Creations</div>
-    <a class="btn" href="#contact">Shop Now</a>
+  <div class="hero">
+    <img src="img/hero-real.webp" alt="Colorful handcrafted flower arrangements in vases" data-i18n-alt="hero_alt">
+    <div class="hero-text">
+      <h1 class="script">JoyCraft Studio</h1>
+      <div class="tag" data-i18n="hero_tag">Custom Jewelry &amp; Floral Creations</div>
+      <a class="btn" href="jewelry/" data-i18n="hero_shop">Shop Now</a>
+    </div>
   </div>
-</div>
 
-<section id="about" class="about">
-  <div class="wrap">
-    <div class="kicker">Welcome</div>
-    <h2 class="title">About JoyCraft Studio</h2>
-    <p>At JoyCraft Studio, we believe that the most meaningful creations are made with heart, intention, and a touch of joy. Our studio specializes in custom jewelry and floral designs, thoughtfully handcrafted to celebrate life&rsquo;s special moments&mdash;big and small.</p>
-    <p>Each piece we create is inspired by beauty, emotion, and individuality. From delicate jewelry made to tell your story to floral arrangements that capture nature&rsquo;s charm, every design is carefully crafted with attention to detail and love for the art. We take pride in transforming ideas into timeless keepsakes that feel personal, elegant, and joyful.</p>
-    <p>JoyCraft Studio is more than a brand&mdash;it&rsquo;s a creative space where craftsmanship meets happiness. Whether you&rsquo;re looking for a meaningful gift or something uniquely yours, we&rsquo;re here to help you create something truly special.</p>
-  </div>
-</section>
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="kicker" data-i18n="about_kicker">Welcome</div>
+      <h2 class="title" data-i18n="about_title">About JoyCraft Studio</h2>
+      <p data-i18n="about_p1">At JoyCraft Studio, we believe that the most meaningful creations are made with heart, intention, and a touch of joy. Our studio specializes in custom jewelry and floral designs, thoughtfully handcrafted to celebrate life&rsquo;s special moments&mdash;big and small.</p>
+      <p data-i18n="about_p2">Each piece we create is inspired by beauty, emotion, and individuality. From delicate jewelry made to tell your story to floral arrangements that capture nature&rsquo;s charm, every design is carefully crafted with attention to detail and love for the art. We take pride in transforming ideas into timeless keepsakes that feel personal, elegant, and joyful.</p>
+      <p data-i18n="about_p3">JoyCraft Studio is more than a brand&mdash;it&rsquo;s a creative space where craftsmanship meets happiness. Whether you&rsquo;re looking for a meaningful gift or something uniquely yours, we&rsquo;re here to help you create something truly special.</p>
+    </div>
+  </section>
 
-<section id="creations" style="padding-top:0">
-  <div class="wrap">
-    <div class="kicker">What We Make</div>
-    <h2 class="title">Our Creations</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="img/card-jewelry.webp" alt="Handcrafted beaded necklaces with pearl-drop pendants">
-        <div class="pad">
-          <h3>Custom Jewelry</h3>
-          <p>Delicate, personal pieces made to tell your story &mdash; necklaces, earrings, bracelets and keepsakes crafted by hand for gifts and special occasions.</p>
+  <section id="creations" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker" data-i18n="creations_kicker">What We Make</div>
+      <h2 class="title" data-i18n="creations_title">Our Creations</h2>
+      <div class="cards">
+        <div class="card">
+          <a href="jewelry/"><img loading="lazy" src="img/card-jewelry.webp" alt="Handcrafted beaded necklaces with pearl-drop pendants" data-i18n-alt="card_jewelry_alt"></a>
+          <div class="pad">
+            <h3><a href="jewelry/" data-i18n="card_jewelry_title">Custom Jewelry</a></h3>
+            <p data-i18n="card_jewelry_text">Delicate, personal pieces made to tell your story &mdash; necklaces, earrings, bracelets and keepsakes crafted by hand for gifts and special occasions.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img loading="lazy" src="img/card-floral.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase" data-i18n-alt="card_floral_alt">
+          <div class="pad">
+            <h3 data-i18n="card_floral_title">Floral Designs</h3>
+            <p data-i18n="card_floral_text">Arrangements and decorations that capture nature&rsquo;s charm &mdash; for celebrations, weddings, home d&eacute;cor, and moments worth remembering.</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="clothes/"><img src="clothes/img/C68_model.webp" loading="lazy" alt="Brand-new Asian size clothes, local pickup in Redmond" data-i18n-alt="card_clothes_alt"></a>
+          <div class="pad">
+            <h3><a href="clothes/" data-i18n="card_clothes_title">Asian Size Clothes</a></h3>
+            <p data-i18n="card_clothes_text">Brand-new pieces in Asian sizes &mdash; most with tags &mdash; shared locally in Redmond. Coats, knits, dresses and sets, all ready for local pickup.</p>
+          </div>
         </div>
       </div>
-      <div class="card">
-        <img src="img/card-floral.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase">
-        <div class="pad">
-          <h3>Floral Designs</h3>
-          <p>Arrangements and decorations that capture nature&rsquo;s charm &mdash; for celebrations, weddings, home d&eacute;cor, and moments worth remembering.</p>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker" data-i18n="gallery_kicker">Gallery</div>
+      <h2 class="title" data-i18n="gallery_title">JoyCraft Studio&rsquo;s Exquisite Creations</h2>
+      <p style="text-align:center;max-width:640px;margin:-14px auto 30px" data-i18n="gallery_intro">A showcase of bespoke and handcrafted jewelry and floral pieces from our Redmond studio.</p>
+      <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:6px 0 16px" data-i18n="gallery_jewelry">Jewelry</h3>
+      <div class="gallery-grid" id="galleryGrid">
+        <img loading="lazy" src="img/gallery-01.webp" alt="Pink and amber beaded necklace set on display busts">
+        <img loading="lazy" src="img/gallery-04.webp" alt="Pastel butterfly beaded necklaces with pearl-drop pendants">
+        <img loading="lazy" src="img/gallery-06.webp" alt="Green and blue beaded floral necklaces">
+        <img loading="lazy" src="img/gallery-09.webp" alt="Purple and lavender beaded necklaces with crystal charms">
+        <img loading="lazy" src="img/gallery-10.webp" alt="Blue and black beaded necklaces with gold fringe pendant">
+        <img loading="lazy" src="img/gallery-11.webp" alt="Black beaded necklace and bracelet collection, flat lay">
+        <img loading="lazy" src="img/gallery-12.webp" alt="Pink and white beaded necklaces with shell pendant, flat lay">
+        <img loading="lazy" src="img/j-turquoise.webp" alt="Turquoise, red and blue beaded necklace and bracelet set">
+        <img loading="lazy" src="img/j-green.webp" alt="Green beaded necklace and bracelet set">
+        <img loading="lazy" src="img/j-yellow.webp" alt="Yellow and amber beaded necklace set with flower charms">
+        <img loading="lazy" src="img/j-redgold.webp" alt="Red, amber and gold beaded necklace set with teardrop pendants">
+        <img loading="lazy" src="img/j-silver.webp" alt="Silver and grey crystal beaded necklace and bracelet set">
+      </div>
+      <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:34px 0 16px" data-i18n="gallery_floral">Floral Designs</h3>
+      <div class="gallery-grid">
+        <img loading="lazy" src="img/f-01.webp" alt="A colorful collection of handcrafted vase arrangements — dahlias, gladiolus and orchids">
+        <img loading="lazy" src="img/f-02.webp" alt="Tall magenta gladiolus arrangement in a clear vase">
+        <img loading="lazy" src="img/f-03.webp" alt="White lilies, red and pink gladiolus and purple dahlias in vases">
+        <img loading="lazy" src="img/f-05.webp" alt="Yellow dahlia close-up in a grey-blue vase">
+        <img loading="lazy" src="img/f-07.webp" alt="Orange lilies and magenta carnations in a red glass vase">
+        <img loading="lazy" src="img/f-08.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase">
+        <img loading="lazy" src="img/f-09.webp" alt="Purple and white orchids with orange lilies in vases">
+        <img loading="lazy" src="img/f-10.webp" alt="Red and white flowers in a blue jar">
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="wrap">
+      <div class="kicker" data-i18n="studio_kicker">From the Studio</div>
+      <h2 class="title" data-i18n="studio_title">Always Something New</h2>
+      <p data-i18n="studio_text">New pieces are added as they&rsquo;re made &mdash; take a look at the <a href="jewelry/">jewelry</a> and <a href="clothes/">clothes</a> pages for the latest.</p>
+    </div>
+  </section>
+
+  <!-- how it works: no online checkout — the email flow is the conversion -->
+  <section class="howto" style="padding:56px 0 8px">
+    <div class="wrap">
+      <div class="kicker" data-i18n="howto_kicker">How It Works</div>
+      <h2 class="title" data-i18n="howto_title">Easy Local Pickup</h2>
+      <ol class="steps">
+        <li data-i18n="step1"><strong>Pick a piece</strong> you love</li>
+        <li data-i18n="step2">Tap <strong>&ldquo;I want this piece&rdquo;</strong></li>
+        <li data-i18n="step3"><strong>Email us</strong> with your size</li>
+        <li data-i18n="step4"><strong>Confirm</strong> a pickup time together</li>
+        <li data-i18n="step5"><strong>Pick up &amp; pay</strong> in Redmond</li>
+      </ol>
+      <p class="howto-note" data-i18n="howto_note">Local pickup only, no shipping. Cash, Zelle, PayPal and cards accepted.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="kicker" data-i18n="contact_kicker">Contact Us</div>
+      <h2 class="title" data-i18n="contact_title">Say hello &mdash; we&rsquo;d love to hear from you</h2>
+      <div class="contact-grid">
+        <div>
+          <h3 style="font-size:1.4rem;margin-bottom:8px">JoyCraft Studio</h3>
+          <p data-i18n="contact_intro">Questions about a piece, sizing, or a custom order? Email us anytime &mdash; we read and reply to every message personally.</p>
+          <p style="margin-top:14px"><span data-i18n="contact_email_label">Email us anytime:</span><br>
+            <a href="mailto:joycraftstudiollc@gmail.com"><strong>joycraftstudiollc@gmail.com</strong></a>
+          </p>
+          <p style="margin-top:14px"><a class="btn" href="mailto:joycraftstudiollc@gmail.com?subject=JoyCraft%20Studio%20inquiry" data-i18n="contact_btn">Drop Us a Line!</a></p>
+        </div>
+        <div class="pickup">
+          <h3 style="font-size:1.4rem;margin-bottom:8px" data-i18n="pickup_title">Pickup</h3>
+          <p data-i18n="pickup_hours">Pickup hours: weekday evenings 6&ndash;9 PM, and weekends by appointment.</p>
+          <p data-i18n="pickup_note">Message or email first and we&rsquo;ll set a time together &mdash; please don&rsquo;t just drop by.</p>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="gallery" style="padding-top:0">
-  <div class="wrap">
-    <div class="kicker">Gallery</div>
-    <h2 class="title">JoyCraft Studio&rsquo;s Exquisite Creations</h2>
-    <p style="text-align:center;max-width:640px;margin:-14px auto 30px">A showcase of bespoke and handcrafted jewelry and floral pieces from our Redmond studio.</p>
-    <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:6px 0 16px">Jewelry</h3>
-    <div class="gallery-grid" id="galleryGrid">
-      <img src="img/gallery-01.webp" alt="Pink and amber beaded necklace set on display busts">
-      <img src="img/gallery-04.webp" alt="Pastel butterfly beaded necklaces with pearl-drop pendants">
-      <img src="img/gallery-06.webp" alt="Green and blue beaded floral necklaces">
-      <img src="img/gallery-09.webp" alt="Purple and lavender beaded necklaces with crystal charms">
-      <img src="img/gallery-10.webp" alt="Blue and black beaded necklaces with gold fringe pendant">
-      <img src="img/gallery-11.webp" alt="Black beaded necklace and bracelet collection, flat lay">
-      <img src="img/gallery-12.webp" alt="Pink and white beaded necklaces with shell pendant, flat lay">
-      <img src="img/j-turquoise.webp" alt="Turquoise, red and blue beaded necklace and bracelet set">
-      <img src="img/j-green.webp" alt="Green beaded necklace and bracelet set">
-      <img src="img/j-yellow.webp" alt="Yellow and amber beaded necklace set with flower charms">
-      <img src="img/j-redgold.webp" alt="Red, amber and gold beaded necklace set with teardrop pendants">
-      <img src="img/j-silver.webp" alt="Silver and grey crystal beaded necklace and bracelet set">
+  <section class="newsletter">
+    <div class="wrap">
+      <h2 class="title" style="color:#fff" data-i18n="news_title">Keep in Touch</h2>
+      <p style="margin-bottom:20px" data-i18n="news_text">Get 10% off your first purchase when you sign up for our newsletter!</p>
+      <form onsubmit="window.location.href='mailto:joycraftstudiollc@gmail.com?subject=Newsletter%20signup&body=Please%20add%20me%20to%20the%20JoyCraft%20Studio%20newsletter:%20'+encodeURIComponent(this.email.value);return false;">
+        <input type="email" name="email" required placeholder="Email Address" aria-label="Email Address" data-i18n-ph="news_ph">
+        <button class="btn" type="submit" data-i18n="news_btn">Sign Up</button>
+      </form>
     </div>
-    <h3 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:34px 0 16px">Floral Designs</h3>
-    <div class="gallery-grid">
-      <img src="img/f-01.webp" alt="A colorful collection of handcrafted vase arrangements — dahlias, gladiolus and orchids">
-      <img src="img/f-02.webp" alt="Tall magenta gladiolus arrangement in a clear vase">
-      <img src="img/f-03.webp" alt="White lilies, red and pink gladiolus and purple dahlias in vases">
-      <img src="img/f-05.webp" alt="Yellow dahlia close-up in a grey-blue vase">
-      <img src="img/f-07.webp" alt="Orange lilies and magenta carnations in a red glass vase">
-      <img src="img/f-08.webp" alt="Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase">
-      <img src="img/f-09.webp" alt="Purple and white orchids with orange lilies in vases">
-      <img src="img/f-10.webp" alt="Red and white flowers in a blue jar">
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="reviews">
-  <div class="wrap">
-    <div class="kicker">Reviews</div>
-    <h2 class="title">Hear from our satisfied customers!</h2>
-    <p>Reviews coming soon!</p>
-  </div>
-</section>
+  <footer>
+    <span data-i18n="footer_rights">Copyright &copy; 2026 JoyCraft Studio &mdash; All Rights Reserved.</span><br>
+    <span data-i18n="footer_addr">JoyCraft Studio LLC &middot; Redmond, Washington</span>
+  </footer>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <div class="kicker">Contact Us</div>
-    <h2 class="title">Better yet, see us in person!</h2>
-    <div class="contact-grid">
-      <div>
-        <h3 style="font-size:1.4rem;margin-bottom:8px">JoyCraft Studio</h3>
-        <p>We love our customers, so feel free to visit during normal business hours.</p>
-        <p style="margin-top:14px">Email us anytime:<br>
-        <a href="mailto:joycraftstudiollc@gmail.com"><strong>joycraftstudiollc@gmail.com</strong></a></p>
-        <p style="margin-top:14px"><a class="btn" href="mailto:joycraftstudiollc@gmail.com?subject=JoyCraft%20Studio%20inquiry">Drop Us a Line!</a></p>
-      </div>
-      <div>
-        <h3 style="font-size:1.4rem;margin-bottom:8px">Hours</h3>
-        <table class="hours">
-          <tr><td>Mon</td><td>09:00 am &ndash; 05:00 pm</td></tr>
-          <tr><td>Tue</td><td>09:00 am &ndash; 05:00 pm</td></tr>
-          <tr><td>Wed</td><td>09:00 am &ndash; 05:00 pm</td></tr>
-          <tr><td>Thu</td><td>09:00 am &ndash; 05:00 pm</td></tr>
-          <tr><td>Fri</td><td>09:00 am &ndash; 05:00 pm</td></tr>
-          <tr><td>Sat</td><td>Closed</td></tr>
-          <tr><td>Sun</td><td>Closed</td></tr>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
+  <!-- language toggle: shares the 'joycraft-lang' choice with the catalog pages, via Joycraft.store (safe storage) -->
+  <script src="assets/app.js"></script>
+  <script>
+    /* ---- homepage copy: English / 中文 (keys match the data-i18n attributes above) ---- */
+    const COPY = {
+      en: {
+        nav_about: 'About',
+        nav_creations: 'Creations',
+        nav_gallery: 'Gallery',
+        nav_jewelry: 'Jewelry Sets',
+        nav_clothes: 'Clothes',
+        nav_contact: 'Contact',
+        hero_tag: 'Custom Jewelry & Floral Creations',
+        hero_shop: 'Shop Now',
+        hero_alt: 'Colorful handcrafted flower arrangements in vases',
+        about_kicker: 'Welcome',
+        about_title: 'About JoyCraft Studio',
+        about_p1: 'At JoyCraft Studio, we believe that the most meaningful creations are made with heart, intention, and a touch of joy. Our studio specializes in custom jewelry and floral designs, thoughtfully handcrafted to celebrate life’s special moments—big and small.',
+        about_p2: 'Each piece we create is inspired by beauty, emotion, and individuality. From delicate jewelry made to tell your story to floral arrangements that capture nature’s charm, every design is carefully crafted with attention to detail and love for the art. We take pride in transforming ideas into timeless keepsakes that feel personal, elegant, and joyful.',
+        about_p3: 'JoyCraft Studio is more than a brand—it’s a creative space where craftsmanship meets happiness. Whether you’re looking for a meaningful gift or something uniquely yours, we’re here to help you create something truly special.',
+        creations_kicker: 'What We Make',
+        creations_title: 'Our Creations',
+        card_jewelry_title: 'Custom Jewelry',
+        card_jewelry_text: 'Delicate, personal pieces made to tell your story — necklaces, earrings, bracelets and keepsakes crafted by hand for gifts and special occasions.',
+        card_jewelry_alt: 'Handcrafted beaded necklaces with pearl-drop pendants',
+        card_floral_title: 'Floral Designs',
+        card_floral_text: 'Arrangements and decorations that capture nature’s charm — for celebrations, weddings, home décor, and moments worth remembering.',
+        card_floral_alt: 'Blue hydrangeas, yellow daylilies and white peonies in a blue glass vase',
+        card_clothes_title: 'Asian Size Clothes',
+        card_clothes_text: 'Brand-new pieces in Asian sizes — most with tags — shared locally in Redmond. Coats, knits, dresses and sets, all ready for local pickup.',
+        card_clothes_alt: 'Brand-new Asian size clothes, local pickup in Redmond',
+        gallery_kicker: 'Gallery',
+        gallery_title: 'JoyCraft Studio’s Exquisite Creations',
+        gallery_intro: 'A showcase of bespoke and handcrafted jewelry and floral pieces from our Redmond studio.',
+        gallery_jewelry: 'Jewelry',
+        gallery_floral: 'Floral Designs',
+        studio_kicker: 'From the Studio',
+        studio_title: 'Always Something New',
+        studio_text: 'New pieces are added as they’re made — take a look at the <a href="jewelry/">jewelry</a> and <a href="clothes/">clothes</a> pages for the latest.',
+        howto_kicker: 'How It Works',
+        howto_title: 'Easy Local Pickup',
+        step1: '<strong>Pick a piece</strong> you love',
+        step2: 'Tap <strong>“I want this piece”</strong>',
+        step3: '<strong>Email us</strong> with your size',
+        step4: '<strong>Confirm</strong> a pickup time together',
+        step5: '<strong>Pick up &amp; pay</strong> in Redmond',
+        howto_note: 'Local pickup only, no shipping. Cash, Zelle, PayPal and cards accepted.',
+        contact_kicker: 'Contact Us',
+        contact_title: 'Say hello — we’d love to hear from you',
+        contact_intro: 'Questions about a piece, sizing, or a custom order? Email us anytime — we read and reply to every message personally.',
+        contact_email_label: 'Email us anytime:',
+        contact_btn: 'Drop Us a Line!',
+        pickup_title: 'Pickup',
+        pickup_hours: 'Pickup hours: weekday evenings 6–9 PM, and weekends by appointment.',
+        pickup_note: 'Message or email first and we’ll set a time together — please don’t just drop by.',
+        news_title: 'Keep in Touch',
+        news_text: 'Get 10% off your first purchase when you sign up for our newsletter!',
+        news_ph: 'Email Address',
+        news_btn: 'Sign Up',
+        footer_rights: 'Copyright © 2026 JoyCraft Studio — All Rights Reserved.',
+        footer_addr: 'JoyCraft Studio LLC · Redmond, Washington'
+      },
+      zh: {
+        nav_about: '关于我们',
+        nav_creations: '作品',
+        nav_gallery: '画廊',
+        nav_jewelry: '首饰套装',
+        nav_clothes: '衣服',
+        nav_contact: '联系我们',
+        hero_tag: '定制首饰与花艺设计',
+        hero_shop: '去逛逛',
+        hero_alt: '花瓶里色彩缤纷的手工花艺',
+        about_kicker: '欢迎',
+        about_title: '关于 JoyCraft Studio',
+        about_p1: '在 JoyCraft Studio，我们相信最有意义的作品，来自用心、专注和一点点快乐。我们的工作室专注于定制首饰与花艺设计，每一件都精心手工制作，为生活中大大小小的特别时刻增添光彩。',
+        about_p2: '我们的每一件作品都源于美、情感与个性。从讲述你故事的精致首饰，到捕捉自然之美的花艺，每一件设计都注重细节、满怀热爱。我们乐于把想法变成经久耐看的纪念品——贴心、优雅又充满喜悦。',
+        about_p3: 'JoyCraft Studio 不只是一个品牌——它是一个让手艺与快乐相遇的创作空间。无论你在寻找一份有意义的礼物，还是想拥有一件独一无二的作品，我们都乐意帮你做出真正特别的东西。',
+        creations_kicker: '我们的手艺',
+        creations_title: '作品展示',
+        card_jewelry_title: '定制首饰',
+        card_jewelry_text: '精致而贴心的作品，讲述你的故事——项链、耳环、手链和纪念品，均为手工制作，适合送礼和特别场合。',
+        card_jewelry_alt: '手工串珠项链，带珍珠吊坠',
+        card_floral_title: '花艺设计',
+        card_floral_text: '捕捉自然之美的花艺与装饰——适合庆典、婚礼、家居布置和值得纪念的时刻。',
+        card_floral_alt: '蓝色玻璃花瓶里的蓝绣球、黄萱草和白牡丹',
+        card_clothes_title: '亚洲码衣服',
+        card_clothes_text: '全新亚洲码衣服——大多带吊牌——在 Redmond 本地分享。大衣、针织、连衣裙和套装，都可以本地取货。',
+        card_clothes_alt: '全新亚洲码衣服，Redmond 本地取货',
+        gallery_kicker: '画廊',
+        gallery_title: 'JoyCraft Studio 精美作品集',
+        gallery_intro: '展示我们 Redmond 工作室的定制与手工首饰、花艺作品。',
+        gallery_jewelry: '首饰',
+        gallery_floral: '花艺设计',
+        studio_kicker: '来自工作室',
+        studio_title: '总有新作品',
+        studio_text: '新作品做好就会上架——最新款式请看<a href="jewelry/">首饰</a>和<a href="clothes/">衣服</a>页面。',
+        howto_kicker: '购买流程',
+        howto_title: '本地取货很简单',
+        step1: '<strong>挑一件</strong>喜欢的作品',
+        step2: '点<strong>「我想要这件」</strong>',
+        step3: '<strong>发邮件</strong>告诉我们你的尺码',
+        step4: '一起<strong>约好</strong>取货时间',
+        step5: '在 Redmond <strong>取货付款</strong>',
+        howto_note: '仅限本地取货，不邮寄。可付现金、Zelle、PayPal 或刷卡。',
+        contact_kicker: '联系我们',
+        contact_title: '欢迎联系我们',
+        contact_intro: '对某件作品、尺码或定制有疑问？随时发邮件给我们——每封邮件我们都会亲自回复。',
+        contact_email_label: '随时邮件联系：',
+        contact_btn: '给我们写邮件',
+        pickup_title: '取货时间',
+        pickup_hours: '取货时间：工作日晚上6–9点，周末请提前约。',
+        pickup_note: '先发消息或邮件约好时间再来哦，不要直接上门。',
+        news_title: '保持联系',
+        news_text: '订阅我们的通讯，首单立享9折优惠！',
+        news_ph: '邮箱地址',
+        news_btn: '订阅',
+        footer_rights: '© 2026 JoyCraft Studio · 版权所有',
+        footer_addr: 'JoyCraft Studio LLC · 华盛顿州 Redmond'
+      }
+    };
+    let homeZh = Joycraft.getLang();
 
-<section class="newsletter">
-  <div class="wrap">
-    <h2 class="title" style="color:#fff">Keep in Touch</h2>
-    <p style="margin-bottom:20px">Get 10% off your first purchase when you sign up for our newsletter!</p>
-    <form onsubmit="window.location.href='mailto:joycraftstudiollc@gmail.com?subject=Newsletter%20signup&body=Please%20add%20me%20to%20the%20JoyCraft%20Studio%20newsletter:%20'+encodeURIComponent(this.email.value);return false;">
-      <input type="email" name="email" required placeholder="Email Address" aria-label="Email Address">
-      <button class="btn" type="submit">Sign Up</button>
-    </form>
-  </div>
-</section>
-
-<footer>
-  Copyright &copy; 2026 JoyCraft Studio &mdash; All Rights Reserved.<br>
-  JoyCraft Studio LLC &middot; Redmond, Washington
-</footer>
-
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
+    /* ---- apply the current language to every tagged element ---- */
+    function applyHomeLang() {
+      const t = homeZh ? COPY.zh : COPY.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const v = t[el.dataset.i18n];
+        if (v != null) el.innerHTML = v;
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+        const v = t[el.dataset.i18nPh];
+        if (v != null) el.placeholder = v;
+      });
+      document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+        const v = t[el.dataset.i18nAlt];
+        if (v != null) el.alt = v;
+      });
+      document.documentElement.lang = homeZh ? 'zh-CN' : 'en';
+      const lb = document.getElementById('lang');
+      if (lb) lb.textContent = homeZh ? 'English' : '中文';
+    }
+    /* language toggle: persisted via Joycraft.store, shared across pages */
+    document.getElementById('lang').onclick = () => {
+      homeZh = !homeZh;
+      Joycraft.setLang(homeZh);
+      applyHomeLang();
+    };
+    applyHomeLang();
+  </script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
 </body>
+
 </html>

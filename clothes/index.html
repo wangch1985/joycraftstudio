@@ -1,36 +1,555 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Asian Size Clothes — Brand New, Redmond Pickup</title>
-<meta name="description" content="Brand-new Asian size clothes, most with tags, local pickup in Redmond, WA.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif;background:#faf7f4;color:#333}header{background:#fff;border-bottom:1px solid #eee;padding:28px 20px;text-align:center}h1{margin:0 0 8px;font-size:26px}.sub{color:#777;margin:0 auto;max-width:640px;line-height:1.5}.bar{position:sticky;top:0;background:#faf7f4;padding:14px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;z-index:5}.bar input,.bar select,.lang{padding:10px 14px;border:1px solid #ddd;border-radius:999px;font-size:15px;background:#fff}.bar input{width:min(420px,90vw)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;padding:10px 20px 40px;max-width:1200px;margin:auto}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card img{width:100%;display:block;cursor:pointer}.body{padding:14px 16px}.price{font-size:22px;font-weight:700;color:#b3541e}.tag{color:#999;text-decoration:line-through;font-size:14px;margin-left:8px}.meta{color:#666;font-size:14px;line-height:1.55;margin-top:6px}footer{text-align:center;color:#888;padding:0 20px 36px;line-height:1.7;font-size:14px}.none{text-align:center;color:#999;padding:40px}a{color:#b3541e}.buy{display:block;margin-top:12px;background:#b3541e;color:#fff;text-align:center;padding:11px 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}</style></head><body>
-<header><h1>Asian Size Clothes — Brand New, Redmond Pickup</h1>
-<p class="sub">Pieces I bought for myself and didn't get to wear, shared locally in Redmond. Asian sizes, brand new — most with tags, a few without (marked on each card). Redmond pickup only, no shipping. Cash, Zelle, PayPal and cards accepted. Bundle: $100+ → 10% off.</p>
-<p class="sub"><a href="../jewelry/">Handmade Jewelry Sets 首饰</a> · <a href="../">JoyCraft Studio Home</a></p></header>
-<div class="bar"><input id="q" type="search" placeholder="Search: wool, coat, PRICH, 大衣, 连衣裙…">
-<select id="sort"><option value="sort">Item #</option><option value="low">Price ↑</option><option value="high">Price ↓</option></select>
-<button class="lang" id="lang">中文</button></div>
-<div class="grid" id="grid"><p class="none">Loading…</p></div><div class="none" id="none" hidden>No items match. / 没有找到。</div>
-<footer>Please check measurements before pickup; once paid and taken home, no returns.<br>请自提前确认尺码，付款拿走后不退换。 · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></footer>
-<script src="../assets/app.js"></script><script>
-let items=[],zh=localStorage.getItem('joycraft-lang')==='zh';const{esc}=Joycraft;
-function render(){const lb=document.getElementById('lang');if(lb)lb.textContent=zh?'English':'中文';const q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sort').value;
- let list=items.filter(i=>!q||JSON.stringify(i).toLowerCase().includes(q));
- if(s==='low')list.sort((a,b)=>a.price_usd-b.price_usd);else if(s==='high')list.sort((a,b)=>b.price_usd-a.price_usd);else list.sort((a,b)=>a.sort-b.sort);
- document.getElementById('none').hidden=list.length>0;
- document.getElementById('grid').innerHTML=list.map(i=>{const f=i.photos[0]?.url||'',b=i.photos[1]?.url||f;
-  const idx=(i.id&&i.id.indexOf('C-')!==0)?i.id:'#'+i.sort,title=i.name_en||'',titleZ=i.name_zh||title,pE=i.price_usd?', $'+i.price_usd:'',pZ=i.price_usd?'，$'+i.price_usd:'';
-  const szE=i.size?('Size: '+i.size+(i.measurements?'; '+i.measurements:'')):(i.measurements||'');
-  const szZ=i.size?('尺码：'+i.size+(i.measurements_zh?'；'+i.measurements_zh:'')):(i.measurements_zh?'尺码：'+i.measurements_zh:'');
-  const bodyE="Hi, I'd like to buy this piece and pick it up in Redmond.\n\nItem: "+idx+' — '+title+pE+(szE?'\n'+szE:'')+"\n\nMy usual size is ____ and my bust is about ____ cm/in.\n\nPickup times: weekday evenings 6–9 PM, or weekends.\nMy preferred time is: ______\n\nPlease let me know if that works. Thank you!";
-  const bodyZ='你好，我想买这件，在Redmond自提。\n\n商品：'+idx+' — '+titleZ+pZ+(szZ?'\n'+szZ:'')+'\n\n我平时的尺码是____，胸围大约____厘米。\n\n可以取的时间：工作日晚上6–9点，或周末。\n我希望的时间是：______\n\n请告诉我是否可以，谢谢！';
-  const mail='mailto:joycraftstudiollc@gmail.com?subject='+encodeURIComponent('I want '+idx+' — '+title)+'&amp;body='+encodeURIComponent(bodyE+'\n\n'+bodyZ);
-  const cond=i.condition==='NWT'?(zh?'全新带吊牌':'Brand new with tags'):(zh?'全新无吊牌':'Brand new without tags');
-  const tag=(i.condition==='NWT'&&i.tag_price_rmb)?`<span class="tag">¥${i.tag_price_rmb}</span>`:'';
-  return `<div class="card"><img src="${esc(f)}" loading="lazy" alt="#${i.sort}" onclick="this.src=this.src.includes('front')?'${esc(b)}':'${esc(f)}'">
-  <div class="body"><div class="price">$${i.price_usd}${tag}</div><div class="meta"><b>#${i.sort} ${esc(zh?(i.name_zh||i.name_en):i.name_en)}</b><br>
-  ${esc(i.size||'')} · ${cond}<br>${esc(zh?(i.features_zh||''): (i.features_en||''))}<br>
-  ${esc(zh?(i.composition_zh||''): (i.composition_en||''))}<br>${esc(zh?(i.measurements_zh||''): (i.measurements||''))}</div><a class="buy" href="${mail}">${zh?'我想要这件':'I want this piece'}</a></div></div>`}).join('');}
-Joycraft.loadItems('clothes').then(d=>{items=d;render();});
-document.getElementById('q').oninput=render;document.getElementById('sort').onchange=render;
-document.getElementById('lang').onclick=e=>{zh=!zh;localStorage.setItem('joycraft-lang',zh?'zh':'en');render();};
-</script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asian Size Clothes — Brand New, Redmond Pickup</title>
+  <meta name="description" content="Brand-new Asian size clothes, most with tags, local pickup in Redmond, WA.">
+  <link rel="canonical" href="https://joycraftstudio-co.com/clothes/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JoyCraft Studio">
+  <meta property="og:title" content="Asian Size Clothes — Brand New, Redmond Pickup">
+  <meta property="og:description" content="Brand-new Asian size clothes — coats, dresses, knits and sets, most with tags. Local pickup in Redmond, WA.">
+  <meta property="og:url" content="https://joycraftstudio-co.com/clothes/">
+  <meta property="og:image" content="https://joycraftstudio-co.com/clothes/img/C68_model.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* JoyCraft catalog pages — shared design: rust accent #b3541e on #faf7f4, white cards */
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #faf7f4;
+      color: #333
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      padding: 28px 20px;
+      text-align: center
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px
+    }
+
+    .sub {
+      color: #6d6d6d;
+      margin: 0 auto;
+      max-width: 640px;
+      line-height: 1.5
+    }
+
+    /* size note: Asian sizes run small — the #1 fit friction, kept prominent */
+    .note {
+      color: #b3541e;
+      font-weight: 600;
+      margin: 10px auto 0;
+      max-width: 640px;
+      line-height: 1.5
+    }
+
+    .bar {
+      position: sticky;
+      top: 0;
+      background: #faf7f4;
+      padding: 14px 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      z-index: 5
+    }
+
+    .bar input,
+    .bar select,
+    .lang {
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 999px;
+      font-size: 15px;
+      background: #fff
+    }
+
+    .bar input {
+      width: min(420px, 90vw)
+    }
+
+    /* visible keyboard focus on every interactive element */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #b3541e;
+      outline-offset: 2px
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+      padding: 10px 20px 40px;
+      max-width: 1200px;
+      margin: auto
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+      position: relative
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+      cursor: pointer;
+      aspect-ratio: 4/5;
+      object-fit: contain;
+      background: #fff
+    }
+
+    /* sold / reserved state: greyed photo + badge, buy button disabled */
+    .card.off img {
+      filter: grayscale(.7);
+      opacity: .65
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #333;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 2
+    }
+
+    .body {
+      padding: 14px 16px
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #b3541e
+    }
+
+    .tag {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 14px;
+      margin-left: 8px
+    }
+
+    .meta {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.55;
+      margin-top: 6px
+    }
+
+    footer {
+      text-align: center;
+      color: #6d6d6d;
+      padding: 0 20px 36px;
+      line-height: 1.7;
+      font-size: 14px
+    }
+
+    .none {
+      text-align: center;
+      color: #999;
+      padding: 40px
+    }
+
+    a {
+      color: #b3541e
+    }
+
+    .buy {
+      display: block;
+      margin-top: 12px;
+      background: #b3541e;
+      color: #fff;
+      text-align: center;
+      padding: 11px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600
+    }
+
+    .buy.off {
+      background: #999;
+      pointer-events: none
+    }
+
+    /* how-it-works strip (text filled by render(), follows the language toggle) */
+    .howto {
+      text-align: center;
+      color: #555;
+      padding: 0 20px 10px;
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 900px;
+      margin: auto
+    }
+
+    /* ---- product detail view (modal) ---- */
+    .detail {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 25, 20, .55);
+      z-index: 50;
+      overflow: auto;
+      padding: 18px
+    }
+
+    .detail[hidden] {
+      display: none
+    }
+
+    .sheet {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px;
+      position: relative
+    }
+
+    .dclose {
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      background: none;
+      border: none;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+      color: #555;
+      z-index: 2
+    }
+
+    .dimg {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      background: #fff;
+      display: block
+    }
+
+    .dnavrow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      color: #666;
+      font-size: 14px
+    }
+
+    .dnav {
+      padding: 8px 18px;
+      border: 1px solid #ddd;
+      border-radius: 999px;
+      font-size: 14px;
+      background: #fff;
+      cursor: pointer
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px
+    }
+
+    .thumbs img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 2px solid transparent
+    }
+
+    .thumbs img.on {
+      border-color: #b3541e
+    }
+
+    .dbody {
+      padding: 14px 4px 4px
+    }
+
+    .dbody h2 {
+      margin: 0 0 6px;
+      font-size: 22px
+    }
+
+    .dnote {
+      color: #b3541e;
+      font-size: 14px;
+      margin-top: 12px;
+      line-height: 1.55
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Asian Size Clothes — Brand New, Redmond Pickup</h1>
+    <p class="sub">Pieces I bought for myself and didn't get to wear, shared locally in Redmond. Asian sizes, brand new — most with tags, a few without (marked on each card). Redmond pickup only, no shipping. Cash, Zelle, PayPal and cards accepted. Bundle: $100+ → 10% off.</p>
+    <p class="note">Asian sizes run small — please check each piece's measurements. 亚洲码偏小，请对照每件的实测尺寸。</p>
+    <p class="sub"><a href="../jewelry/">Handmade Jewelry Sets 首饰</a> · <a href="../">JoyCraft Studio Home</a></p>
+  </header>
+  <div class="bar"><input id="q" type="search" placeholder="Search: wool, coat, PRICH, 大衣, 连衣裙…" aria-label="Search / 搜索">
+    <select id="cat" aria-label="Category / 分类"></select>
+    <select id="size" aria-label="Size / 尺码"></select>
+    <select id="sort" aria-label="Sort / 排序">
+      <option value="sort">Item #</option>
+      <option value="low">Price ↑</option>
+      <option value="high">Price ↓</option>
+    </select>
+    <button class="lang" id="lang" type="button">中文</button>
+  </div>
+  <div class="grid" id="grid">
+    <p class="none">Loading…</p>
+  </div>
+  <div class="none" id="none" hidden>No items match. / 没有找到。</div>
+  <div class="howto" id="howto"></div>
+  <footer>Please check measurements before pickup; once paid and taken home, no returns.<br>请自提前确认尺码，付款拿走后不退换。 · <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></footer>
+
+  <!-- product detail view: full photo gallery + full specs + buy CTA -->
+  <div class="detail" id="detail" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+      <button class="dclose" id="dClose" type="button" aria-label="Close / 关闭">×</button>
+      <img class="dimg" id="dImg" alt="">
+      <div class="dnavrow">
+        <button class="dnav" id="dPrev" type="button">‹ Prev</button>
+        <span id="dCount"></span>
+        <button class="dnav" id="dNext" type="button">Next ›</button>
+      </div>
+      <div class="thumbs" id="dThumbs"></div>
+      <div class="dbody">
+        <h2 id="dTitle"></h2>
+        <div class="price" id="dPrice"></div>
+        <div class="meta" id="dMeta"></div>
+        <div id="dCta"></div>
+        <p class="dnote" id="dNote"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    let items = [],
+      zh = Joycraft.getLang();
+    const {
+      esc
+    } = Joycraft;
+
+    /* ---- buyer email (mailto): subject/body wording is final — do not reflow ---- */
+    function mailFor(i) {
+      const idx = (i.id && i.id.indexOf('C-') !== 0) ? i.id : '#' + i.sort,
+        title = i.name_en || '',
+        titleZ = i.name_zh || title,
+        pE = i.price_usd ? ', $' + i.price_usd : '',
+        pZ = i.price_usd ? '，$' + i.price_usd : '';
+      const szE = i.size ? ('Size: ' + i.size + (i.measurements ? '; ' + i.measurements : '')) : (i.measurements || '');
+      const szZ = i.size ? ('尺码：' + i.size + (i.measurements_zh ? '；' + i.measurements_zh : '')) : (i.measurements_zh ? '尺码：' + i.measurements_zh : '');
+      const bodyE = "Hi, I'd like to buy this piece and pick it up in Redmond.\n\nItem: " + idx + ' — ' + title + pE + (szE ? '\n' + szE : '') + "\n\nMy usual size is ____ and my bust is about ____ cm/in.\n\nPickup times: weekday evenings 6–9 PM, or weekends.\nMy preferred time is: ______\n\nPlease let me know if that works. Thank you!";
+      const bodyZ = '你好，我想买这件，在Redmond自提。\n\n商品：' + idx + ' — ' + titleZ + pZ + (szZ ? '\n' + szZ : '') + '\n\n我平时的尺码是____，胸围大约____厘米。\n\n可以取的时间：工作日晚上6–9点，或周末。\n我希望的时间是：______\n\n请告诉我是否可以，谢谢！';
+      return 'mailto:joycraftstudiollc@gmail.com?subject=' + encodeURIComponent('I want ' + idx + ' — ' + title) + '&amp;body=' + encodeURIComponent(bodyE + '\n\n' + bodyZ);
+    }
+
+    /* ---- availability: sold / reserved items stay visible but cannot be bought ---- */
+    function statusOf(i) {
+      return (i.status && i.status !== 'available') ? i.status : '';
+    }
+
+    function badgeText(st) {
+      return st === 'sold' ? (zh ? '已售出' : 'Sold') : (zh ? '已预留' : 'Reserved');
+    }
+
+    /* ---- category + size filters, derived from the catalog data (type / name / size fields) ---- */
+    const CATS = [
+      ['coats', 'Coats & Jackets', '外套'],
+      ['dresses', 'Dresses', '连衣裙'],
+      ['sweaters', 'Sweaters & Knits', '毛衣针织'],
+      ['sets', 'Sets', '套装'],
+      ['other', 'Tops & More', '上衣及其他']
+    ];
+
+    function catOf(i) {
+      const t = (i.type || '').toLowerCase(),
+        n = (i.name_en || '').toLowerCase();
+      if (t.includes('coat')) return 'coats';
+      if (t === 'dress' || i.id.indexOf('D-') === 0) return 'dresses';
+      if (t.includes('set') || i.id.indexOf('SET-') === 0) return 'sets';
+      if (t.includes('sweater') || t.includes('cardigan')) return 'sweaters';
+      if (t) return 'other';
+      if (n.includes('dress')) return 'dresses';
+      if (n.includes('coat') || n.includes('jacket') || n.includes('down')) return 'coats';
+      if (n.includes('set')) return 'sets';
+      if (n.includes('sweater') || n.includes('cardigan') || n.includes('knit')) return 'sweaters';
+      return 'other';
+    }
+
+    function sizeOf(i) {
+      const m = (i.size || '').match(/^\s*(XS|S|M|L|XL|F)(?=[\s(]|$)/);
+      return m ? m[1] : '';
+    }
+
+    function fillFilters() {
+      const cat = document.getElementById('cat'),
+        siz = document.getElementById('size');
+      const cv = cat.value,
+        sv = siz.value;
+      const counts = {};
+      items.forEach(i => {
+        const c = catOf(i);
+        counts[c] = (counts[c] || 0) + 1;
+      });
+      cat.innerHTML = `<option value="">${zh ? '全部分类' : 'All categories'}</option>` + CATS.filter(c => counts[c[0]]).map(c => `<option value="${c[0]}">${zh ? c[2] : c[1]} (${counts[c[0]]})</option>`).join('');
+      cat.value = cv;
+      const sizes = ['XS', 'S', 'M', 'L', 'XL', 'F'].filter(s => items.some(i => sizeOf(i) === s));
+      siz.innerHTML = `<option value="">${zh ? '全部尺码' : 'All sizes'}</option>` + sizes.map(s => `<option value="${s}">${s === 'F' ? (zh ? '均码 F' : 'Free size (F)') : s}</option>`).join('');
+      siz.value = sv;
+    }
+
+    /* ---- how-it-works strip: the email flow is the checkout ---- */
+    function fillHowto() {
+      document.getElementById('howto').innerHTML = zh ?
+        '购买流程：1 挑一件喜欢的 · 2 点「我想要这件」· 3 发邮件写上你的尺码 · 4 约好取货时间 · 5 在 Redmond 取货付款 —— 仅限本地取货，不邮寄。' :
+        'How it works: 1 Pick a piece · 2 Tap “I want this piece” · 3 Email us with your size · 4 Confirm a pickup time · 5 Pick up &amp; pay in Redmond — local pickup only, no shipping.';
+    }
+
+    /* ---- card render: language label, search + category + size filter, sort, grid ---- */
+    function render() {
+      const lb = document.getElementById('lang');
+      if (lb) lb.textContent = zh ? 'English' : '中文';
+      fillFilters();
+      fillHowto();
+      const q = document.getElementById('q').value.toLowerCase(),
+        s = document.getElementById('sort').value,
+        cv = document.getElementById('cat').value,
+        sv = document.getElementById('size').value;
+      let list = items.filter(i => !q || [i.id, i.name_en, i.name_zh, i.size, i.features_en, i.features_zh, i.composition_en, i.composition_zh, i.measurements, i.measurements_zh].join(' ').toLowerCase().includes(q));
+      if (cv) list = list.filter(i => catOf(i) === cv);
+      if (sv) list = list.filter(i => sizeOf(i) === sv);
+      if (s === 'low') list.sort((a, b) => a.price_usd - b.price_usd);
+      else if (s === 'high') list.sort((a, b) => b.price_usd - a.price_usd);
+      else list.sort((a, b) => a.sort - b.sort);
+      document.getElementById('none').hidden = list.length > 0;
+      document.getElementById('grid').innerHTML = list.map(i => {
+        const f = i.photos[0]?.url || '';
+        const st = statusOf(i);
+        const cond = i.condition === 'NWT' ? (zh ? '全新带吊牌' : 'Brand new with tags') : (zh ? '全新无吊牌' : 'Brand new without tags');
+        const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag">¥${i.tag_price_rmb}</span>` : '';
+        const nm = zh ? (i.name_zh || i.name_en) : i.name_en;
+        const lines = [(i.size ? esc(i.size) + ' · ' : '') + cond, esc(zh ? (i.features_zh || '') : (i.features_en || '')), esc(zh ? (i.composition_zh || '') : (i.composition_en || '')), esc(zh ? (i.measurements_zh || '') : (i.measurements || '')), zh ? '点击图片看详情' : 'Click photo for details'].filter(x => x && x.trim());
+        const cta = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
+        return `<div class="card${st?' off':''}"><img src="${esc(f)}" loading="lazy" alt="${esc(nm)}" onclick="openDetail('${i.id}')">
+  ${st?`<span class="badge">${badgeText(st)}</span>`:''}<div class="body"><div class="price">$${i.price_usd}${tag}</div><div class="meta"><b>#${i.sort} ${esc(nm)}</b><br>
+  ${lines.join('<br>')}</div>${cta}</div></div>`
+      }).join('');
+    }
+
+    /* ---- product detail view: gallery + full specs + buy CTA ---- */
+    let dItem = null,
+      dIdx = 0;
+
+    function drawThumbs() {
+      const ph = dItem.photos || [];
+      document.getElementById('dThumbs').innerHTML = ph.map((p, k) => `<img class="th${k===dIdx?' on':''}" src="${esc(p.url)}" alt="" loading="lazy" onclick="showPhoto(${k})">`).join('');
+    }
+
+    function showPhoto(n) {
+      const ph = (dItem && dItem.photos) || [];
+      if (!ph.length) return;
+      dIdx = (n + ph.length) % ph.length;
+      const img = document.getElementById('dImg');
+      img.src = ph[dIdx].url;
+      img.alt = zh ? (dItem.name_zh || dItem.name_en) : dItem.name_en;
+      document.getElementById('dCount').textContent = (dIdx + 1) + ' / ' + ph.length;
+      drawThumbs();
+    }
+
+    function fillDetail() {
+      const i = dItem,
+        st = statusOf(i);
+      const nm = zh ? (i.name_zh || i.name_en) : i.name_en;
+      const cond = i.condition === 'NWT' ? (zh ? '全新带吊牌' : 'Brand new with tags') : (zh ? '全新无吊牌' : 'Brand new without tags');
+      const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag">¥${i.tag_price_rmb}</span>` : '';
+      document.getElementById('dTitle').textContent = '#' + i.sort + ' ' + nm + (st ? ' — ' + badgeText(st) : '');
+      document.getElementById('dPrice').innerHTML = '$' + i.price_usd + tag;
+      const lines = [esc(i.brand || ''), (i.size ? esc(i.size) + ' · ' : '') + cond, esc(zh ? (i.features_zh || '') : (i.features_en || '')), esc(zh ? (i.composition_zh || '') : (i.composition_en || '')), esc(zh ? (i.measurements_zh || '') : (i.measurements || ''))].filter(x => x && x.trim());
+      document.getElementById('dMeta').innerHTML = lines.join('<br>');
+      document.getElementById('dCta').innerHTML = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
+      document.getElementById('dNote').textContent = zh ? '亚洲码偏小，请对照上面的实测尺寸；取货前请确认尺码，付款拿走后不退换。' : 'Asian sizes run small — please check the measurements above. Please confirm your size before pickup; once paid and taken home, no returns.';
+      document.getElementById('dPrev').textContent = zh ? '‹ 上一张' : '‹ Prev';
+      document.getElementById('dNext').textContent = zh ? '下一张 ›' : 'Next ›';
+      showPhoto(0);
+    }
+
+    function openDetail(id) {
+      const i = items.find(x => x.id === id);
+      if (!i) return;
+      dItem = i;
+      dIdx = 0;
+      fillDetail();
+      document.getElementById('detail').hidden = false;
+    }
+
+    function closeDetail() {
+      document.getElementById('detail').hidden = true;
+    }
+    document.getElementById('dClose').onclick = closeDetail;
+    document.getElementById('dPrev').onclick = () => showPhoto(dIdx - 1);
+    document.getElementById('dNext').onclick = () => showPhoto(dIdx + 1);
+    document.getElementById('detail').onclick = e => {
+      if (e.target && e.target.id === 'detail') closeDetail();
+    };
+    if (document.addEventListener) document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDetail();
+    });
+
+    /* ---- load failure fallback: never leave the page stuck on "Loading…" ---- */
+    function loadFail() {
+      document.getElementById('none').hidden = true;
+      document.getElementById('grid').innerHTML = '<p class="none">Could not load the clothes — please email <a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a><br>加载失败，请邮件联系我们：<a href="mailto:joycraftstudiollc@gmail.com">joycraftstudiollc@gmail.com</a></p>';
+    }
+
+    /* ---- load catalog, then wire up search / filters / sort / language controls ---- */
+    Joycraft.loadItems('clothes').then(d => {
+      if (d && d.length) {
+        items = d;
+        render();
+      } else loadFail();
+    }).catch(loadFail);
+    document.getElementById('q').oninput = render;
+    document.getElementById('sort').onchange = render;
+    document.getElementById('cat').onchange = render;
+    document.getElementById('size').onchange = render;
+    /* language toggle: persisted via Joycraft.store, shared across pages */
+    document.getElementById('lang').onclick = e => {
+      zh = !zh;
+      Joycraft.setLang(zh);
+      render();
+    };
+  </script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "848f5162f3874c13b9362a2dc33db270"}'></script>
+</body>
+
+</html>

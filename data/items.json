@@ -51,7 +51,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item1_front_en.jpg",
+     "url": "/clothes/img/item1_front_en_grid.webp",
      "r2_key": "clothes/item1_front_en.jpg"
     },
     {
@@ -106,7 +106,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item2_front_en.jpg",
+     "url": "/clothes/img/item2_front_en_grid.webp",
      "r2_key": "clothes/item2_front_en.jpg"
     },
     {
@@ -160,7 +160,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item3_front_en.jpg",
+     "url": "/clothes/img/item3_front_en_grid.webp",
      "r2_key": "clothes/item3_front_en.jpg"
     },
     {
@@ -212,7 +212,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item4_front_en.jpg",
+     "url": "/clothes/img/item4_front_en_grid.webp",
      "r2_key": "clothes/item4_front_en.jpg"
     },
     {
@@ -266,7 +266,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item5_front_en.jpg",
+     "url": "/clothes/img/item5_front_en_grid.webp",
      "r2_key": "clothes/item5_front_en.jpg"
     },
     {
@@ -324,7 +324,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item6_front_en.jpg",
+     "url": "/clothes/img/item6_front_en_grid.webp",
      "r2_key": "clothes/item6_front_en.jpg"
     },
     {
@@ -378,7 +378,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item7_front_en.jpg",
+     "url": "/clothes/img/item7_front_en_grid.webp",
      "r2_key": "clothes/item7_front_en.jpg"
     },
     {
@@ -432,7 +432,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item8_front_en.jpg",
+     "url": "/clothes/img/item8_front_en_grid.webp",
      "r2_key": "clothes/item8_front_en.jpg"
     },
     {
@@ -486,7 +486,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item9_front_en.jpg",
+     "url": "/clothes/img/item9_front_en_grid.webp",
      "r2_key": "clothes/item9_front_en.jpg"
     },
     {
@@ -545,7 +545,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item10_front_en.jpg",
+     "url": "/clothes/img/item10_front_en_grid.webp",
      "r2_key": "clothes/item10_front_en.jpg"
     },
     {
@@ -593,7 +593,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item11_front_en.jpg",
+     "url": "/clothes/img/item11_front_en_grid.webp",
      "r2_key": "clothes/item11_front_en.jpg"
     },
     {
@@ -640,7 +640,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item12_front_en.jpg",
+     "url": "/clothes/img/item12_front_en_grid.webp",
      "r2_key": "clothes/item12_front_en.jpg"
     },
     {
@@ -689,7 +689,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item13_front_en.jpg",
+     "url": "/clothes/img/item13_front_en_grid.webp",
      "r2_key": "clothes/item13_front_en.jpg"
     },
     {
@@ -736,7 +736,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item14_front_en.jpg",
+     "url": "/clothes/img/item14_front_en_grid.webp",
      "r2_key": "clothes/item14_front_en.jpg"
     },
     {
@@ -785,7 +785,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item15_front_en.jpg",
+     "url": "/clothes/img/item15_front_en_grid.webp",
      "r2_key": "clothes/item15_front_en.jpg"
     },
     {
@@ -832,7 +832,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item16_front_en.jpg",
+     "url": "/clothes/img/item16_front_en_grid.webp",
      "r2_key": "clothes/item16_front_en.jpg"
     },
     {
@@ -879,7 +879,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item17_front_en.jpg",
+     "url": "/clothes/img/item17_front_en_grid.webp",
      "r2_key": "clothes/item17_front_en.jpg"
     },
     {
@@ -926,7 +926,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item18_front_en.jpg",
+     "url": "/clothes/img/item18_front_en_grid.webp",
      "r2_key": "clothes/item18_front_en.jpg"
     },
     {
@@ -975,7 +975,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item19_front_en.jpg",
+     "url": "/clothes/img/item19_front_en_grid.webp",
      "r2_key": "clothes/item19_front_en.jpg"
     },
     {
@@ -1022,7 +1022,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item20_front_en.jpg",
+     "url": "/clothes/img/item20_front_en_grid.webp",
      "r2_key": "clothes/item20_front_en.jpg"
     },
     {
@@ -1074,7 +1074,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item21_front_en.jpg",
+     "url": "/clothes/img/item21_front_en_grid.webp",
      "r2_key": "clothes/item21_front_en.jpg"
     },
     {
@@ -1130,7 +1130,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item22_front_en.jpg",
+     "url": "/clothes/img/item22_front_en_grid.webp",
      "r2_key": "clothes/item22_front_en.jpg"
     },
     {
@@ -1180,7 +1180,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item23_front_en.jpg",
+     "url": "/clothes/img/item23_front_en_grid.webp",
      "r2_key": "clothes/item23_front_en.jpg"
     },
     {
@@ -1230,7 +1230,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item24_front_en.jpg",
+     "url": "/clothes/img/item24_front_en_grid.webp",
      "r2_key": "clothes/item24_front_en.jpg"
     },
     {
@@ -1281,7 +1281,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item25_front_en.jpg",
+     "url": "/clothes/img/item25_front_en_grid.webp",
      "r2_key": "clothes/item25_front_en.jpg"
     },
     {
@@ -1335,7 +1335,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item26_front_en.jpg",
+     "url": "/clothes/img/item26_front_en_grid.webp",
      "r2_key": "clothes/item26_front_en.jpg"
     },
     {
@@ -1390,7 +1390,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item27_front_en.jpg",
+     "url": "/clothes/img/item27_front_en_grid.webp",
      "r2_key": "clothes/item27_front_en.jpg"
     },
     {
@@ -1441,7 +1441,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item28_front_en.jpg",
+     "url": "/clothes/img/item28_front_en_grid.webp",
      "r2_key": "clothes/item28_front_en.jpg"
     },
     {
@@ -1490,7 +1490,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item29_front_en.jpg",
+     "url": "/clothes/img/item29_front_en_grid.webp",
      "r2_key": "clothes/item29_front_en.jpg"
     },
     {
@@ -1543,7 +1543,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item30_front_en.jpg",
+     "url": "/clothes/img/item30_front_en_grid.webp",
      "r2_key": "clothes/item30_front_en.jpg"
     },
     {
@@ -1598,7 +1598,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item31_front_en.jpg",
+     "url": "/clothes/img/item31_front_en_grid.webp",
      "r2_key": "clothes/item31_front_en.jpg"
     },
     {
@@ -1650,7 +1650,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item32_front_en.jpg",
+     "url": "/clothes/img/item32_front_en_grid.webp",
      "r2_key": "clothes/item32_front_en.jpg"
     },
     {
@@ -1684,7 +1684,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item33_front_en.jpg",
+     "url": "/clothes/img/item33_front_en_grid.webp",
      "r2_key": "clothes/item33_front_en.jpg"
     },
     {
@@ -1718,7 +1718,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item34_front_en.jpg",
+     "url": "/clothes/img/item34_front_en_grid.webp",
      "r2_key": "clothes/item34_front_en.jpg"
     },
     {
@@ -1752,7 +1752,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item35_front_en.jpg",
+     "url": "/clothes/img/item35_front_en_grid.webp",
      "r2_key": "clothes/item35_front_en.jpg"
     },
     {
@@ -1786,7 +1786,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item36_front_en.jpg",
+     "url": "/clothes/img/item36_front_en_grid.webp",
      "r2_key": "clothes/item36_front_en.jpg"
     },
     {
@@ -1820,7 +1820,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item37_front_en.jpg",
+     "url": "/clothes/img/item37_front_en_grid.webp",
      "r2_key": "clothes/item37_front_en.jpg"
     },
     {
@@ -1854,7 +1854,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item38_front_en.jpg",
+     "url": "/clothes/img/item38_front_en_grid.webp",
      "r2_key": "clothes/item38_front_en.jpg"
     },
     {
@@ -1888,7 +1888,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item39_front_en.jpg",
+     "url": "/clothes/img/item39_front_en_grid.webp",
      "r2_key": "clothes/item39_front_en.jpg"
     },
     {
@@ -1922,7 +1922,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item40_front_en.jpg",
+     "url": "/clothes/img/item40_front_en_grid.webp",
      "r2_key": "clothes/item40_front_en.jpg"
     },
     {
@@ -1956,7 +1956,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item41_front_en.jpg",
+     "url": "/clothes/img/item41_front_en_grid.webp",
      "r2_key": "clothes/item41_front_en.jpg"
     },
     {
@@ -1990,7 +1990,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item42_front_en.jpg",
+     "url": "/clothes/img/item42_front_en_grid.webp",
      "r2_key": "clothes/item42_front_en.jpg"
     },
     {
@@ -2024,7 +2024,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item43_front_en.jpg",
+     "url": "/clothes/img/item43_front_en_grid.webp",
      "r2_key": "clothes/item43_front_en.jpg"
     },
     {
@@ -2058,7 +2058,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item44_front_en.jpg",
+     "url": "/clothes/img/item44_front_en_grid.webp",
      "r2_key": "clothes/item44_front_en.jpg"
     },
     {
@@ -2092,7 +2092,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item45_front_en.jpg",
+     "url": "/clothes/img/item45_front_en_grid.webp",
      "r2_key": "clothes/item45_front_en.jpg"
     },
     {
@@ -2126,7 +2126,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item46_front_en.jpg",
+     "url": "/clothes/img/item46_front_en_grid.webp",
      "r2_key": "clothes/item46_front_en.jpg"
     },
     {
@@ -2160,7 +2160,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item47_front_en.jpg",
+     "url": "/clothes/img/item47_front_en_grid.webp",
      "r2_key": "clothes/item47_front_en.jpg"
     },
     {
@@ -2194,7 +2194,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item49_front_en.jpg",
+     "url": "/clothes/img/item49_front_en_grid.webp",
      "r2_key": "clothes/item49_front_en.jpg"
     },
     {
@@ -2228,7 +2228,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item50_front_en.jpg",
+     "url": "/clothes/img/item50_front_en_grid.webp",
      "r2_key": "clothes/item50_front_en.jpg"
     },
     {
@@ -2262,7 +2262,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item51_front_en.jpg",
+     "url": "/clothes/img/item51_front_en_grid.webp",
      "r2_key": "clothes/item51_front_en.jpg"
     },
     {
@@ -2296,7 +2296,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item52_front_en.jpg",
+     "url": "/clothes/img/item52_front_en_grid.webp",
      "r2_key": "clothes/item52_front_en.jpg"
     },
     {
@@ -2330,7 +2330,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item53_front_en.jpg",
+     "url": "/clothes/img/item53_front_en_grid.webp",
      "r2_key": "clothes/item53_front_en.jpg"
     },
     {
@@ -2364,7 +2364,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item55_front_en.jpg",
+     "url": "/clothes/img/item55_front_en_grid.webp",
      "r2_key": "clothes/item55_front_en.jpg"
     },
     {
@@ -2398,7 +2398,7 @@
    "photos": [
     {
      "role": "front",
-     "url": "/clothes/img/item56_front_en.jpg",
+     "url": "/clothes/img/item56_front_en_grid.webp",
      "r2_key": "clothes/item56_front_en.jpg"
     },
     {
@@ -2440,7 +2440,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C57_model.webp",
+     "url": "/clothes/img/C57_model_grid.webp",
      "r2_key": "clothes/C57_model.webp"
     },
     {
@@ -2493,7 +2493,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C58_model.webp",
+     "url": "/clothes/img/C58_model_grid.webp",
      "r2_key": "clothes/C58_model.webp"
     },
     {
@@ -2546,7 +2546,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C59_model.webp",
+     "url": "/clothes/img/C59_model_grid.webp",
      "r2_key": "clothes/C59_model.webp"
     },
     {
@@ -2594,7 +2594,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C60_model.webp",
+     "url": "/clothes/img/C60_model_grid.webp",
      "r2_key": "clothes/C60_model.webp"
     },
     {
@@ -2647,7 +2647,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C61_model.webp",
+     "url": "/clothes/img/C61_model_grid.webp",
      "r2_key": "clothes/C61_model.webp"
     },
     {
@@ -2700,7 +2700,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C62_model.webp",
+     "url": "/clothes/img/C62_model_grid.webp",
      "r2_key": "clothes/C62_model.webp"
     },
     {
@@ -2753,7 +2753,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C63_model.webp",
+     "url": "/clothes/img/C63_model_grid.webp",
      "r2_key": "clothes/C63_model.webp"
     },
     {
@@ -2801,7 +2801,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C64_model.webp",
+     "url": "/clothes/img/C64_model_grid.webp",
      "r2_key": "clothes/C64_model.webp"
     },
     {
@@ -2849,7 +2849,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C65_model.webp",
+     "url": "/clothes/img/C65_model_grid.webp",
      "r2_key": "clothes/C65_model.webp"
     },
     {
@@ -2897,7 +2897,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C66_model.webp",
+     "url": "/clothes/img/C66_model_grid.webp",
      "r2_key": "clothes/C66_model.webp"
     },
     {
@@ -2945,7 +2945,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C67_model.webp",
+     "url": "/clothes/img/C67_model_grid.webp",
      "r2_key": "clothes/C67_model.webp"
     },
     {
@@ -2997,7 +2997,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C68_model.webp",
+     "url": "/clothes/img/C68_model_grid.webp",
      "r2_key": "clothes/C68_model.webp"
     },
     {
@@ -3044,7 +3044,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C69_model.webp",
+     "url": "/clothes/img/C69_model_grid.webp",
      "r2_key": "clothes/C69_model.webp"
     },
     {
@@ -3096,7 +3096,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C70_model.webp",
+     "url": "/clothes/img/C70_model_grid.webp",
      "r2_key": "clothes/C70_model.webp"
     },
     {
@@ -3148,7 +3148,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C71_model.webp",
+     "url": "/clothes/img/C71_model_grid.webp",
      "r2_key": "clothes/C71_model.webp"
     },
     {
@@ -3195,7 +3195,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C72_model.webp",
+     "url": "/clothes/img/C72_model_grid.webp",
      "r2_key": "clothes/C72_model.webp"
     },
     {
@@ -3247,7 +3247,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C74_model.webp",
+     "url": "/clothes/img/C74_model_grid.webp",
      "r2_key": "clothes/C74_model.webp"
     },
     {
@@ -3294,7 +3294,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C75_model.webp",
+     "url": "/clothes/img/C75_model_grid.webp",
      "r2_key": "clothes/C75_model.webp"
     },
     {
@@ -3341,7 +3341,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C76_model.webp",
+     "url": "/clothes/img/C76_model_grid.webp",
      "r2_key": "clothes/C76_model.webp"
     },
     {
@@ -3393,7 +3393,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C77_model.webp",
+     "url": "/clothes/img/C77_model_grid.webp",
      "r2_key": "clothes/C77_model.webp"
     },
     {
@@ -3440,7 +3440,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C78_model.webp",
+     "url": "/clothes/img/C78_model_grid.webp",
      "r2_key": "clothes/C78_model.webp"
     },
     {
@@ -3492,7 +3492,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C79_model.webp",
+     "url": "/clothes/img/C79_model_grid.webp",
      "r2_key": "clothes/C79_model.webp"
     },
     {
@@ -3539,7 +3539,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C80_model.webp",
+     "url": "/clothes/img/C80_model_grid.webp",
      "r2_key": "clothes/C80_model.webp"
     },
     {
@@ -3586,7 +3586,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C81_model.webp",
+     "url": "/clothes/img/C81_model_grid.webp",
      "r2_key": "clothes/C81_model.webp"
     },
     {
@@ -3633,7 +3633,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C82_model.webp",
+     "url": "/clothes/img/C82_model_grid.webp",
      "r2_key": "clothes/C82_model.webp"
     },
     {
@@ -3680,7 +3680,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/C83_model.webp",
+     "url": "/clothes/img/C83_model_grid.webp",
      "r2_key": "clothes/C83_model.webp"
     },
     {
@@ -3728,7 +3728,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET1_model.webp",
+     "url": "/clothes/img/SET1_model_grid.webp",
      "r2_key": "clothes/SET1_model.webp"
     },
     {
@@ -3786,7 +3786,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET2_model.webp",
+     "url": "/clothes/img/SET2_model_grid.webp",
      "r2_key": "clothes/SET2_model.webp"
     },
     {
@@ -3844,7 +3844,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET3_model.webp",
+     "url": "/clothes/img/SET3_model_grid.webp",
      "r2_key": "clothes/SET3_model.webp"
     },
     {
@@ -3902,7 +3902,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET4_model.webp",
+     "url": "/clothes/img/SET4_model_grid.webp",
      "r2_key": "clothes/SET4_model.webp"
     },
     {
@@ -3960,7 +3960,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET5_model.webp",
+     "url": "/clothes/img/SET5_model_grid.webp",
      "r2_key": "clothes/SET5_model.webp"
     },
     {
@@ -4018,7 +4018,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET6_model.webp",
+     "url": "/clothes/img/SET6_model_grid.webp",
      "r2_key": "clothes/SET6_model.webp"
     },
     {
@@ -4076,7 +4076,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET7_model.webp",
+     "url": "/clothes/img/SET7_model_grid.webp",
      "r2_key": "clothes/SET7_model.webp"
     },
     {
@@ -4134,7 +4134,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET8_model.webp",
+     "url": "/clothes/img/SET8_model_grid.webp",
      "r2_key": "clothes/SET8_model.webp"
     },
     {
@@ -4192,7 +4192,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET9_model.webp",
+     "url": "/clothes/img/SET9_model_grid.webp",
      "r2_key": "clothes/SET9_model.webp"
     },
     {
@@ -4250,7 +4250,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET10_model.webp",
+     "url": "/clothes/img/SET10_model_grid.webp",
      "r2_key": "clothes/SET10_model.webp"
     },
     {
@@ -4308,7 +4308,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET11_model.webp",
+     "url": "/clothes/img/SET11_model_grid.webp",
      "r2_key": "clothes/SET11_model.webp"
     },
     {
@@ -4366,7 +4366,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET12_model.webp",
+     "url": "/clothes/img/SET12_model_grid.webp",
      "r2_key": "clothes/SET12_model.webp"
     },
     {
@@ -4424,7 +4424,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET13_model.webp",
+     "url": "/clothes/img/SET13_model_grid.webp",
      "r2_key": "clothes/SET13_model.webp"
     },
     {
@@ -4482,7 +4482,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/SET14_model.webp",
+     "url": "/clothes/img/SET14_model_grid.webp",
      "r2_key": "clothes/SET14_model.webp"
     },
     {
@@ -4540,7 +4540,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D1_model.webp",
+     "url": "/clothes/img/D1_model_grid.webp",
      "r2_key": "clothes/D1_model.webp"
     },
     {
@@ -4598,7 +4598,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D2_model.webp",
+     "url": "/clothes/img/D2_model_grid.webp",
      "r2_key": "clothes/D2_model.webp"
     },
     {
@@ -4656,7 +4656,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D3_model.webp",
+     "url": "/clothes/img/D3_model_grid.webp",
      "r2_key": "clothes/D3_model.webp"
     },
     {
@@ -4714,7 +4714,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D4_model.webp",
+     "url": "/clothes/img/D4_model_grid.webp",
      "r2_key": "clothes/D4_model.webp"
     },
     {
@@ -4772,7 +4772,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D5_model.webp",
+     "url": "/clothes/img/D5_model_grid.webp",
      "r2_key": "clothes/D5_model.webp"
     },
     {
@@ -4830,7 +4830,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D6_model.webp",
+     "url": "/clothes/img/D6_model_grid.webp",
      "r2_key": "clothes/D6_model.webp"
     },
     {
@@ -4888,7 +4888,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D7_model.webp",
+     "url": "/clothes/img/D7_model_grid.webp",
      "r2_key": "clothes/D7_model.webp"
     },
     {
@@ -4946,7 +4946,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D8_model.webp",
+     "url": "/clothes/img/D8_model_grid.webp",
      "r2_key": "clothes/D8_model.webp"
     },
     {
@@ -5004,7 +5004,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D9_model.webp",
+     "url": "/clothes/img/D9_model_grid.webp",
      "r2_key": "clothes/D9_model.webp"
     },
     {
@@ -5062,7 +5062,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D10_model.webp",
+     "url": "/clothes/img/D10_model_grid.webp",
      "r2_key": "clothes/D10_model.webp"
     },
     {
@@ -5120,7 +5120,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D11_model.webp",
+     "url": "/clothes/img/D11_model_grid.webp",
      "r2_key": "clothes/D11_model.webp"
     },
     {
@@ -5178,7 +5178,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D12_model.webp",
+     "url": "/clothes/img/D12_model_grid.webp",
      "r2_key": "clothes/D12_model.webp"
     },
     {
@@ -5236,7 +5236,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D13_model.webp",
+     "url": "/clothes/img/D13_model_grid.webp",
      "r2_key": "clothes/D13_model.webp"
     },
     {
@@ -5294,7 +5294,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D14_model.webp",
+     "url": "/clothes/img/D14_model_grid.webp",
      "r2_key": "clothes/D14_model.webp"
     },
     {
@@ -5352,7 +5352,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D15_model.webp",
+     "url": "/clothes/img/D15_model_grid.webp",
      "r2_key": "clothes/D15_model.webp"
     },
     {
@@ -5405,7 +5405,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D16_model.webp",
+     "url": "/clothes/img/D16_model_grid.webp",
      "r2_key": "clothes/D16_model.webp"
     },
     {
@@ -5463,7 +5463,7 @@
    "photos": [
     {
      "role": "model",
-     "url": "/clothes/img/D17_model.webp",
+     "url": "/clothes/img/D17_model_grid.webp",
      "r2_key": "clothes/D17_model.webp"
     },
     {
@@ -5503,7 +5503,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-1_combo.jpg",
+     "url": "/jewelry/img/J-1_combo_grid.webp",
      "r2_key": "jewelry/J-1_combo.jpg"
     },
     {
@@ -5527,7 +5527,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-2_combo.jpg",
+     "url": "/jewelry/img/J-2_combo_grid.webp",
      "r2_key": "jewelry/J-2_combo.jpg"
     },
     {
@@ -5551,7 +5551,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-3_combo.jpg",
+     "url": "/jewelry/img/J-3_combo_grid.webp",
      "r2_key": "jewelry/J-3_combo.jpg"
     },
     {
@@ -5575,7 +5575,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-4_combo.jpg",
+     "url": "/jewelry/img/J-4_combo_grid.webp",
      "r2_key": "jewelry/J-4_combo.jpg"
     },
     {
@@ -5599,7 +5599,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-5_combo.jpg",
+     "url": "/jewelry/img/J-5_combo_grid.webp",
      "r2_key": "jewelry/J-5_combo.jpg"
     },
     {
@@ -5623,7 +5623,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-6_combo.jpg",
+     "url": "/jewelry/img/J-6_combo_grid.webp",
      "r2_key": "jewelry/J-6_combo.jpg"
     },
     {
@@ -5647,7 +5647,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-7_combo.jpg",
+     "url": "/jewelry/img/J-7_combo_grid.webp",
      "r2_key": "jewelry/J-7_combo.jpg"
     },
     {
@@ -5671,7 +5671,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-8_combo.jpg",
+     "url": "/jewelry/img/J-8_combo_grid.webp",
      "r2_key": "jewelry/J-8_combo.jpg"
     },
     {
@@ -5695,7 +5695,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-9_combo.jpg",
+     "url": "/jewelry/img/J-9_combo_grid.webp",
      "r2_key": "jewelry/J-9_combo.jpg"
     },
     {
@@ -5719,7 +5719,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-10_combo.jpg",
+     "url": "/jewelry/img/J-10_combo_grid.webp",
      "r2_key": "jewelry/J-10_combo.jpg"
     },
     {
@@ -5743,7 +5743,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-11_combo.jpg",
+     "url": "/jewelry/img/J-11_combo_grid.webp",
      "r2_key": "jewelry/J-11_combo.jpg"
     },
     {
@@ -5767,7 +5767,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-12_combo.jpg",
+     "url": "/jewelry/img/J-12_combo_grid.webp",
      "r2_key": "jewelry/J-12_combo.jpg"
     },
     {
@@ -5791,7 +5791,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-13_combo.jpg",
+     "url": "/jewelry/img/J-13_combo_grid.webp",
      "r2_key": "jewelry/J-13_combo.jpg"
     },
     {
@@ -5815,7 +5815,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-14_combo.jpg",
+     "url": "/jewelry/img/J-14_combo_grid.webp",
      "r2_key": "jewelry/J-14_combo.jpg"
     },
     {
@@ -5839,7 +5839,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-15_combo.jpg",
+     "url": "/jewelry/img/J-15_combo_grid.webp",
      "r2_key": "jewelry/J-15_combo.jpg"
     },
     {
@@ -5863,7 +5863,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-16_combo.jpg",
+     "url": "/jewelry/img/J-16_combo_grid.webp",
      "r2_key": "jewelry/J-16_combo.jpg"
     },
     {
@@ -5887,7 +5887,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-17_combo.jpg",
+     "url": "/jewelry/img/J-17_combo_grid.webp",
      "r2_key": "jewelry/J-17_combo.jpg"
     },
     {
@@ -5911,7 +5911,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-18_combo.jpg",
+     "url": "/jewelry/img/J-18_combo_grid.webp",
      "r2_key": "jewelry/J-18_combo.jpg"
     },
     {
@@ -5935,7 +5935,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-19_combo.jpg",
+     "url": "/jewelry/img/J-19_combo_grid.webp",
      "r2_key": "jewelry/J-19_combo.jpg"
     },
     {
@@ -5959,7 +5959,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-20_combo.jpg",
+     "url": "/jewelry/img/J-20_combo_grid.webp",
      "r2_key": "jewelry/J-20_combo.jpg"
     },
     {
@@ -5983,7 +5983,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-21_combo.jpg",
+     "url": "/jewelry/img/J-21_combo_grid.webp",
      "r2_key": "jewelry/J-21_combo.jpg"
     },
     {
@@ -6007,7 +6007,7 @@
    "photos": [
     {
      "role": "combo",
-     "url": "/jewelry/img/J-22_combo.jpg",
+     "url": "/jewelry/img/J-22_combo_grid.webp",
      "r2_key": "jewelry/J-22_combo.jpg"
     },
     {
