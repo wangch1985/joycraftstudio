@@ -375,7 +375,7 @@
     <p class="note">Asian sizes run small — please check each piece's measurements. 亚洲码偏小，请对照每件的实测尺寸。</p>
     <p class="sub"><a href="../jewelry/">Handmade Jewelry Sets 首饰</a> · <a href="../">JoyCraft Studio Home</a></p>
   </header>
-  <div class="bar"><input id="q" type="search" placeholder="Search: wool, coat, PRICH, 大衣, 连衣裙…" aria-label="Search / 搜索">
+  <div class="bar"><input id="q" type="search" placeholder="Search: wool, coat, PRICH…" data-ph-en="Search: wool, coat, PRICH…" data-ph-zh="搜索：羊毛、大衣、连衣裙…" aria-label="Search / 搜索">
     <select id="cat" aria-label="Category / 分类"></select>
     <select id="size" aria-label="Size / 尺码"></select>
     <select id="sort" aria-label="Sort / 排序">
@@ -503,6 +503,8 @@
 
     /* ---- card render: language label, search + category + size filter, sort, grid ---- */
     function render() {
+      const qEl = document.getElementById('q');
+      qEl.placeholder = zh ? qEl.dataset.phZh : qEl.dataset.phEn;
       const lb = document.getElementById('lang');
       if (lb) lb.textContent = zh ? 'English' : '中文';
       fillFilters();
@@ -525,7 +527,7 @@
         const heroAi = Joycraft.isAiPhoto(i.photos && i.photos[0]);
         const st = statusOf(i);
         const cond = i.condition === 'NWT' ? (zh ? '全新带吊牌' : 'Brand new with tags') : (zh ? '全新无吊牌' : 'Brand new without tags');
-        const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag">¥${i.tag_price_rmb}</span>` : '';
+        const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag"> · ${zh ? '吊牌' : 'tag'} ¥${Number(i.tag_price_rmb).toLocaleString('en-US')}</span>` : '';
         const nm = zh ? (i.name_zh || i.name_en) : i.name_en;
         const lines = [(i.size ? esc(i.size) + ' · ' : '') + cond, esc(zh ? (i.features_zh || '') : (i.features_en || '')), esc(zh ? (i.composition_zh || '') : (i.composition_en || '')), esc(zh ? (i.measurements_zh || '') : (i.measurements || '')), zh ? '点击图片看详情' : 'Click photo for details'].filter(x => x && x.trim());
         const cta = st ? `<span class="buy off" aria-disabled="true">${badgeText(st)}</span>` : `<a class="buy" href="${mailFor(i)}">${zh?'我想要这件':'I want this piece'}</a>`;
@@ -571,7 +573,7 @@
         st = statusOf(i);
       const nm = zh ? (i.name_zh || i.name_en) : i.name_en;
       const cond = i.condition === 'NWT' ? (zh ? '全新带吊牌' : 'Brand new with tags') : (zh ? '全新无吊牌' : 'Brand new without tags');
-      const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag">¥${i.tag_price_rmb}</span>` : '';
+      const tag = (i.condition === 'NWT' && i.tag_price_rmb) ? `<span class="tag"> · ${zh ? '吊牌' : 'tag'} ¥${Number(i.tag_price_rmb).toLocaleString('en-US')}</span>` : '';
       document.getElementById('dTitle').textContent = '#' + i.sort + ' ' + nm + (st ? ' — ' + badgeText(st) : '');
       document.getElementById('dPrice').innerHTML = '$' + i.price_usd + tag;
       const lines = [esc(i.brand || ''), (i.size ? esc(i.size) + ' · ' : '') + cond, esc(zh ? (i.features_zh || '') : (i.features_en || '')), esc(zh ? (i.composition_zh || '') : (i.composition_en || '')), esc(zh ? (i.measurements_zh || '') : (i.measurements || ''))].filter(x => x && x.trim());

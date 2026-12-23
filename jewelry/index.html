@@ -36,7 +36,14 @@
 
     h1 {
       margin: 0 0 8px;
-      font-size: 26px
+      font-size: 26px;
+      overflow-wrap: break-word
+    }
+
+    @media(max-width:640px) {
+      h1 {
+        font-size: 20px
+      }
     }
 
     .sub {
