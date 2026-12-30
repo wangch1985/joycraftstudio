@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "counts": {
-  "clothes": 487,
+  "clothes": 532,
   "jewelry": 22,
-  "total": 509
+  "total": 554
  },
  "items": [
   {
@@ -25651,6 +25651,2145 @@
      "r2_key": "clothes/D190_detail.jpg"
     }
    ]
+  },
+  {
+   "id": "TOP-19",
+   "kind": "clothes",
+   "sort": 594,
+   "index": "TOP-19",
+   "name_en": "Chartreuse Lime-Green Pullover Hoodie with CALIFORNIA Bear Graphic",
+   "name_zh": "黄绿色小熊字母印花连帽卫衣",
+   "brand": "JIANYI",
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Pullover hoodie in chartreuse lime green. Raglan long sleeves with ribbed cuffs, ribbed hem band, hood with drawstring through metal eyelets. Navy arched CALIFORNIA lettering across the chest with STEVE and 84 below, and a small embroidered cartoon bear character (green T sweatshirt, jeans, cap) between them. Small red woven tag at the lower left side seam.",
+   "features_zh": "Pullover hoodie in chartreuse lime green. Raglan long sleeves with ribbed cuffs, ribbed hem band, hood with drawstring through metal eyelets. Navy arched CALIFORNIA lettering across the chest with STEVE and 84 below, and a small embroidered cartoon bear character (green T sweatshirt, jeans, cap) between them. Small red woven tag at the lower left side seam.",
+   "composition_en": "Main material: 95% cotton, 5% polyester (per care label)",
+   "composition_zh": "主料：95%棉、5%聚酯纤维",
+   "measurements": "bust 120cm (47.2in), length 67cm (26.0in) — user-measured",
+   "measurements_zh": "胸围120cm，衣长67cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Chartreuse Lime-Green Pullover Hoodie with CALIFORNIA Bear Graphic"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP19_model_grid.webp",
+     "r2_key": "clothes/TOP19_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP19_front.jpg",
+     "r2_key": "clothes/TOP19_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP19_detail.jpg",
+     "r2_key": "clothes/TOP19_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-20",
+   "kind": "clothes",
+   "sort": 595,
+   "index": "TOP-20",
+   "name_en": "TEENIE WEENIE Light Lavender Bear Sweatshirt - Forest Cabin",
+   "name_zh": "TEENIE WEENIE 浅紫色小熊卫衣（Forest Cabin）",
+   "brand": "TEENIE WEENIE",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 789,
+   "condition": "NWT",
+   "size": "L (170/92A; USA L / EUR 38 / KOR FM)",
+   "features_en": "Crew-neck pullover sweatshirt in light lavender. Ribbed collar, cuffs and hem, dropped shoulders, long sleeves, purple inner neck trim. Chest graphic: TEENIE WEENIE 'The FOREST CABIN' lettering above an embroidered bear wearing ski goggles and a puffer jacket and holding a mug, over a printed pine-forest scene. Small black woven T.W. CABIN label at the lower left hem.",
+   "features_zh": "Crew-neck pullover sweatshirt in light lavender. Ribbed collar, cuffs and hem, dropped shoulders, long sleeves, purple inner neck trim. Chest graphic: TEENIE WEENIE 'The FOREST CABIN' lettering above an embroidered bear wearing ski goggles and a puffer jacket and holding a mug, over a printed pine-forest scene. Small black woven T.W. CABIN label at the lower left hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 120cm (47.2in), length 65cm (25.6in) — user-measured",
+   "measurements_zh": "胸围120cm，衣长65cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "TEENIE WEENIE Light Lavender Bear Sweatshirt - Forest Cabin"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP20_model_grid.webp",
+     "r2_key": "clothes/TOP20_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP20_front.jpg",
+     "r2_key": "clothes/TOP20_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP20_detail.jpg",
+     "r2_key": "clothes/TOP20_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-21",
+   "kind": "clothes",
+   "sort": 596,
+   "index": "TOP-21",
+   "name_en": "TEENIE WEENIE Black Hoodie with T.W. Bear Embroidery",
+   "name_zh": "TEENIE WEENIE 黑色小熊刺绣连帽卫衣",
+   "brand": "TEENIE WEENIE",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 798,
+   "condition": "NWT",
+   "size": "M (165/88A; USA M / EUR 36 / KOR FM)",
+   "features_en": "Black pullover hoodie with drawstring hood (metal eyelet), kangaroo pocket, ribbed cuffs and hem. Red stripe tape runs down both sleeves with white lettering down one sleeve. Small embroidered T.W. BEAR at the left chest - a bear in a red puffer jacket and knit hat holding ski poles and a mug.",
+   "features_zh": "Black pullover hoodie with drawstring hood (metal eyelet), kangaroo pocket, ribbed cuffs and hem. Red stripe tape runs down both sleeves with white lettering down one sleeve. Small embroidered T.W. BEAR at the left chest - a bear in a red puffer jacket and knit hat holding ski poles and a mug.",
+   "composition_en": "Body fabric: 69% cotton, 31% polyester; hood lining: 100% cotton (per certificate)",
+   "composition_zh": "大身面料：69%棉、31%聚酯纤维；帽子里料：100%棉",
+   "measurements": "bust 106cm (41.7in), length 72cm (28.3in) — user-measured",
+   "measurements_zh": "胸围106cm，衣长72cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "TEENIE WEENIE Black Hoodie with T.W. Bear Embroidery"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP21_model_grid.webp",
+     "r2_key": "clothes/TOP21_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP21_front.jpg",
+     "r2_key": "clothes/TOP21_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP21_detail.jpg",
+     "r2_key": "clothes/TOP21_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-22",
+   "kind": "clothes",
+   "sort": 597,
+   "index": "TOP-22",
+   "name_en": "TFINF VVFINF Salmon Pink Long Hoodie with Bear Graphic",
+   "name_zh": "TFINF VVFINF 粉色小熊长款连帽卫衣",
+   "brand": "TFINF VVFINF",
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": 998,
+   "condition": "NWT",
+   "size": "M (165/88A; USA M / EUR 36 / KOR FM)",
+   "features_en": "Longline pullover hoodie in salmon pink. Drawstring hood with a ribbed V-notch insert at the neckline, long sleeves with ribbed cuffs, wide ribbed hem band, side openings at the hem. Chest graphic: 'Original TFINF VVFINF' lettering, a 97 laurel mark, and a seated bear with a bow wearing a striped shirt and jeans above a 'Bear Club' ribbon banner.",
+   "features_zh": "Longline pullover hoodie in salmon pink. Drawstring hood with a ribbed V-notch insert at the neckline, long sleeves with ribbed cuffs, wide ribbed hem band, side openings at the hem. Chest graphic: 'Original TFINF VVFINF' lettering, a 97 laurel mark, and a seated bear with a bow wearing a striped shirt and jeans above a 'Bear Club' ribbon banner.",
+   "composition_en": "Body fabric: 65.5% cotton, 31.5% polyester (certificate text partially legible; any remaining component not readable in the photo)",
+   "composition_zh": "大身面料：65.5%棉、31.5%聚酯纤维（合格证字迹部分可读，其余成分未看清）",
+   "measurements": "bust 106cm (41.7in), length 74cm (29.1in) — user-measured",
+   "measurements_zh": "胸围106cm，衣长74cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "TFINF VVFINF Salmon Pink Long Hoodie with Bear Graphic"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP22_model_grid.webp",
+     "r2_key": "clothes/TOP22_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP22_front.jpg",
+     "r2_key": "clothes/TOP22_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP22_detail.jpg",
+     "r2_key": "clothes/TOP22_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-23",
+   "kind": "clothes",
+   "sort": 598,
+   "index": "TOP-23",
+   "name_en": "La Chapelle Taro Purple Sweatshirt with Necklace Embroidery",
+   "name_zh": "La Chapelle 香芋紫项链刺绣卫衣",
+   "brand": "La Chapelle",
+   "type": "top",
+   "price_usd": 20,
+   "tag_price_rmb": 369,
+   "condition": "NWT",
+   "size": "S (155/80A, 36)",
+   "features_en": "Crew-neck pullover sweatshirt in taro purple (soft lilac). Dropped shoulders, long sleeves, ribbed collar, cuffs and hem. The chest is embroidered with a layered necklace design - fine white chain stitching with a tiny pendant - and small 'La Chapelle' lettering.",
+   "features_zh": "Crew-neck pullover sweatshirt in taro purple (soft lilac). Dropped shoulders, long sleeves, ribbed collar, cuffs and hem. The chest is embroidered with a layered necklace design - fine white chain stitching with a tiny pendant - and small 'La Chapelle' lettering.",
+   "composition_en": "Fabric: 51% cotton, 49% polyester (rib trim excluded, per certificate)",
+   "composition_zh": "面料：51%棉、49%聚酯纤维（罗纹除外）",
+   "measurements": "bust 106cm (41.7in), length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围106cm，衣长58cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "La Chapelle Taro Purple Sweatshirt with Necklace Embroidery"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP23_model_grid.webp",
+     "r2_key": "clothes/TOP23_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP23_front.jpg",
+     "r2_key": "clothes/TOP23_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP23_detail.jpg",
+     "r2_key": "clothes/TOP23_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-24",
+   "kind": "clothes",
+   "sort": 599,
+   "index": "TOP-24",
+   "name_en": "Heman Heather Taupe Sweatshirt with Three Horse Embroidery",
+   "name_zh": "禾蔓 灰驼色三匹小马刺绣假两件卫衣",
+   "brand": "禾蔓 (Heman)",
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Crew-neck pullover sweatshirt in heather taupe. Raglan long sleeves, ribbed collar, cuffs and hem. Three small embroidered horses across the chest (navy, cream and red, each with a tiny saddle). Faux-layered design: a white inner layer shows at the neckline and below the hem.",
+   "features_zh": "Crew-neck pullover sweatshirt in heather taupe. Raglan long sleeves, ribbed collar, cuffs and hem. Three small embroidered horses across the chest (navy, cream and red, each with a tiny saddle). Faux-layered design: a white inner layer shows at the neckline and below the hem.",
+   "composition_en": "Outer: 69.1% cotton, 30.9% polyester; inner layer: 95% polyester, 5% spandex (per certificate)",
+   "composition_zh": "面布：69.1%棉、30.9%涤；里布：95%聚酯纤维、5%氨纶",
+   "measurements": "bust 110cm (43.3in), length 60cm (23.6in) — user-measured",
+   "measurements_zh": "胸围110cm，衣长60cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Heman Heather Taupe Sweatshirt with Three Horse Embroidery"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP24_model_grid.webp",
+     "r2_key": "clothes/TOP24_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP24_front.jpg",
+     "r2_key": "clothes/TOP24_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP24_detail.jpg",
+     "r2_key": "clothes/TOP24_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-25",
+   "kind": "clothes",
+   "sort": 600,
+   "index": "TOP-25",
+   "name_en": "YUNSIHE Navy Paddington Bear Sweatshirt with Cream Polo Collar",
+   "name_zh": "YUNSIHE 藏青色帕丁顿熊翻领卫衣",
+   "brand": "YUNSIHE",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Navy pullover sweatshirt with a cream polo-style collar (tiny bear-face embroidery on one collar point). Large chest embroidery of the Paddington-style bear in a pink hat and blue duffle coat, waving, framed by ribbon bows and 'Sweet Bear - BEAR - Fluffy Little Bear' lettering. Long sleeves with ribbed cuffs, ribbed hem, small bear patch near one cuff.",
+   "features_zh": "Navy pullover sweatshirt with a cream polo-style collar (tiny bear-face embroidery on one collar point). Large chest embroidery of the Paddington-style bear in a pink hat and blue duffle coat, waving, framed by ribbon bows and 'Sweet Bear - BEAR - Fluffy Little Bear' lettering. Long sleeves with ribbed cuffs, ribbed hem, small bear patch near one cuff.",
+   "composition_en": "Main: 95% cotton, 5% spandex (per care label)",
+   "composition_zh": "主面：95%棉、5%氨纶",
+   "measurements": "bust 118cm (46.5in), length 65cm (25.6in) — user-measured",
+   "measurements_zh": "胸围118cm，衣长65cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "YUNSIHE Navy Paddington Bear Sweatshirt with Cream Polo Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP25_model_grid.webp",
+     "r2_key": "clothes/TOP25_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP25_front.jpg",
+     "r2_key": "clothes/TOP25_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP25_detail.jpg",
+     "r2_key": "clothes/TOP25_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-26",
+   "kind": "clothes",
+   "sort": 601,
+   "index": "TOP-26",
+   "name_en": "Ivory Snoopy Sweatshirt with Black Polo Collar",
+   "name_zh": "米白色史努比刺绣黑翻领加绒卫衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L",
+   "features_en": "Ivory pullover sweatshirt with a black polo-style collar, dropped shoulders, long sleeves with ribbed cuffs and a ribbed hem. Black line embroidery at the chest: two Snoopy poses with Woodstock and the lettering 'Beloved kitty / SNOOPY / WANT Everything / Life to CHANGE' as printed. Fleece-lined inside.",
+   "features_zh": "Ivory pullover sweatshirt with a black polo-style collar, dropped shoulders, long sleeves with ribbed cuffs and a ribbed hem. Black line embroidery at the chest: two Snoopy poses with Woodstock and the lettering 'Beloved kitty / SNOOPY / WANT Everything / Life to CHANGE' as printed. Fleece-lined inside.",
+   "composition_en": "65% cotton, 35% polyester (per care label); fleece-lined inside",
+   "composition_zh": "成份：65%棉、35%聚酯纤维；内里加绒",
+   "measurements": "bust 116cm (45.7in), length 61cm (24.0in) — user-measured",
+   "measurements_zh": "胸围116cm，衣长61cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Ivory Snoopy Sweatshirt with Black Polo Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP26_model_grid.webp",
+     "r2_key": "clothes/TOP26_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP26_front.jpg",
+     "r2_key": "clothes/TOP26_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP26_detail.jpg",
+     "r2_key": "clothes/TOP26_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-27",
+   "kind": "clothes",
+   "sort": 602,
+   "index": "TOP-27",
+   "name_en": "TEENIE VICKY Heather Grey Hiking Bear Hoodie",
+   "name_zh": "TEENIE VICKY 灰色徒步小熊连帽卫衣",
+   "brand": "TEENIE VICKY",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 698,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Heather grey pullover hoodie with drawstring hood (metal eyelets, silver cord tips), long sleeves with ribbed cuffs and a ribbed hem. Chest graphic: gold 'LET'S HIT THE TRAIL' lettering with a sun and cloud, beside an embroidered hiking bear wearing a cap, fleece jacket and backpack with boots.",
+   "features_zh": "Heather grey pullover hoodie with drawstring hood (metal eyelets, silver cord tips), long sleeves with ribbed cuffs and a ribbed hem. Chest graphic: gold 'LET'S HIT THE TRAIL' lettering with a sun and cloud, beside an embroidered hiking bear wearing a cap, fleece jacket and backpack with boots.",
+   "composition_en": "78% cotton, 15% polyester, 7% spandex; lining 100% polyester (per certificate)",
+   "composition_zh": "商品成分：78%棉、15%涤纶、7%氨纶；内里100%聚酯纤维",
+   "measurements": "bust 116cm (45.7in), length 64cm (25.2in) — user-measured",
+   "measurements_zh": "胸围116cm，衣长64cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "TEENIE VICKY Heather Grey Hiking Bear Hoodie"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP27_model_grid.webp",
+     "r2_key": "clothes/TOP27_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP27_front.jpg",
+     "r2_key": "clothes/TOP27_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP27_detail.jpg",
+     "r2_key": "clothes/TOP27_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-28",
+   "kind": "clothes",
+   "sort": 603,
+   "index": "TOP-28",
+   "name_en": "La Chapelle Light Khaki Hoodie with Mystery M Embroidery",
+   "name_zh": "La Chapelle 浅卡其连帽卫衣（Mystery小标）",
+   "brand": "La Chapelle",
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": 559,
+   "condition": "NWT",
+   "size": "S (155/80A, 36)",
+   "features_en": "Light khaki pullover hoodie with thick braided drawstrings (dipped tips), a kangaroo pocket, long sleeves with ribbed cuffs and a ribbed hem. Small tonal 'Mystery' M embroidery at the left chest.",
+   "features_zh": "Light khaki pullover hoodie with thick braided drawstrings (dipped tips), a kangaroo pocket, long sleeves with ribbed cuffs and a ribbed hem. Small tonal 'Mystery' M embroidery at the left chest.",
+   "composition_en": "Face: 94.3% cotton, 5.7% spandex; back: 88.5% polyester, 11.5% spandex; hem/cuffs: 97.8% cotton, 2.2% spandex (per certificate)",
+   "composition_zh": "正面：94.3%棉、5.7%氨纶；反面：88.5%聚酯纤维、11.5%氨纶；下摆袖口：97.8%棉、2.2%氨纶",
+   "measurements": "bust 100cm (39.4in), length 62cm (24.4in) — user-measured",
+   "measurements_zh": "胸围100cm，衣长62cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "La Chapelle Light Khaki Hoodie with Mystery M Embroidery"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP28_model_grid.webp",
+     "r2_key": "clothes/TOP28_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP28_front.jpg",
+     "r2_key": "clothes/TOP28_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP28_detail.jpg",
+     "r2_key": "clothes/TOP28_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-29",
+   "kind": "clothes",
+   "sort": 604,
+   "index": "TOP-29",
+   "name_en": "ULEKEY Heather Blush Pink Sweatshirt with Three Puppy Appliques",
+   "name_zh": "ULEKEY 粉色三只小狗贴布卫衣",
+   "brand": "ULEKEY",
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Heather blush-pink crew-neck sweatshirt with raglan long sleeves, ribbed collar, cuffs and hem, and a cream inner collar layer. Three fluffy white puppy appliques on the chest - one sitting with a pearl collar and bow, one lying down with a ribbon, one sitting in a striped cap - beside embroidered 'FASHION MODELING' lettering with a tiny pearl heart.",
+   "features_zh": "Heather blush-pink crew-neck sweatshirt with raglan long sleeves, ribbed collar, cuffs and hem, and a cream inner collar layer. Three fluffy white puppy appliques on the chest - one sitting with a pearl collar and bow, one lying down with a ribbon, one sitting in a striped cap - beside embroidered 'FASHION MODELING' lettering with a tiny pearl heart.",
+   "composition_en": "Main: 61.6% cotton, 38.4% polyester (per care label)",
+   "composition_zh": "主料：61.6%棉、38.4%聚酯纤维",
+   "measurements": "bust 118cm (46.5in), length 65cm (25.6in) — user-measured",
+   "measurements_zh": "胸围118cm，衣长65cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "ULEKEY Heather Blush Pink Sweatshirt with Three Puppy Appliques"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP29_model_grid.webp",
+     "r2_key": "clothes/TOP29_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP29_front.jpg",
+     "r2_key": "clothes/TOP29_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP29_detail.jpg",
+     "r2_key": "clothes/TOP29_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-30",
+   "kind": "clothes",
+   "sort": 605,
+   "index": "TOP-30",
+   "name_en": "Blush Pink Chipmunk Embroidery Sweatshirt - Nut Lovers",
+   "name_zh": "浅粉色花栗鼠刺绣卫衣（Nut Lovers）",
+   "brand": "大泽田",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 598,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Pale blush-pink crew-neck sweatshirt with dropped shoulders, long sleeves, ribbed collar, cuffs and hem, and a brown inner collar layer showing at the neckline and cuffs. Large chest embroidery collage: two chipmunks peeking over a plaid cloud applique at the top, picnic and nut-harvest scenes below, acorns scattered throughout, with 'Chip and Dale / Nut Lovers / Celebrates Nut Harvest' lettering as printed.",
+   "features_zh": "Pale blush-pink crew-neck sweatshirt with dropped shoulders, long sleeves, ribbed collar, cuffs and hem, and a brown inner collar layer showing at the neckline and cuffs. Large chest embroidery collage: two chipmunks peeking over a plaid cloud applique at the top, picnic and nut-harvest scenes below, acorns scattered throughout, with 'Chip and Dale / Nut Lovers / Celebrates Nut Harvest' lettering as printed.",
+   "composition_en": "Fabric: 65% cotton, 35% polyester (per certificate)",
+   "composition_zh": "面料：65%棉、35%涤",
+   "measurements": "bust 130cm (51.2in), length 65cm (25.6in) — user-measured",
+   "measurements_zh": "胸围130cm，衣长65cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Blush Pink Chipmunk Embroidery Sweatshirt - Nut Lovers"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP30_model_grid.webp",
+     "r2_key": "clothes/TOP30_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP30_front.jpg",
+     "r2_key": "clothes/TOP30_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP30_detail.jpg",
+     "r2_key": "clothes/TOP30_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-31",
+   "kind": "clothes",
+   "sort": 606,
+   "index": "TOP-31",
+   "name_en": "DEER Cream Squirrel Wreath Sweatshirt with Brown Polo Collar",
+   "name_zh": "DEER 奶油色松鼠花环棕翻领卫衣",
+   "brand": "DEER",
+   "type": "top",
+   "price_usd": 20,
+   "tag_price_rmb": 299,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Cream pullover sweatshirt with a brown polo collar (a small dragonfly embroidered on one collar point), dropped shoulders, long sleeves with ribbed cuffs, a ribbed hem and a white faux-layered inner hem. Chest embroidery: a squirrel in overalls and a cap holding an acorn, framed by a clover wreath with a bow and bells, and 'Thank you for coming!' script underneath. Small squirrel patch at the lower hem.",
+   "features_zh": "Cream pullover sweatshirt with a brown polo collar (a small dragonfly embroidered on one collar point), dropped shoulders, long sleeves with ribbed cuffs, a ribbed hem and a white faux-layered inner hem. Chest embroidery: a squirrel in overalls and a cap holding an acorn, framed by a clover wreath with a bow and bells, and 'Thank you for coming!' script underneath. Small squirrel patch at the lower hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 120cm (47.2in), length 70cm (27.6in) — user-measured",
+   "measurements_zh": "胸围120cm，衣长70cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "DEER Cream Squirrel Wreath Sweatshirt with Brown Polo Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP31_model_grid.webp",
+     "r2_key": "clothes/TOP31_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP31_front.jpg",
+     "r2_key": "clothes/TOP31_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP31_detail.jpg",
+     "r2_key": "clothes/TOP31_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-32",
+   "kind": "clothes",
+   "sort": 607,
+   "index": "TOP-32",
+   "name_en": "New Balance Violet Mock-Neck Sweatshirt - Boston Lettering",
+   "name_zh": "New Balance 紫色高领卫衣（Boston字母）",
+   "brand": "New Balance",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 499,
+   "condition": "NWT",
+   "size": "L (170/92A)",
+   "features_en": "Violet mock-neck sweatshirt with a ribbed high collar, dropped shoulders with panel seams, long sleeves with ribbed cuffs and a ribbed hem with a back vent. Cream chest lettering 'new balance / BOSTON MA.02135' with a fine woven stripe band running from the lettering across the chest.",
+   "features_zh": "Violet mock-neck sweatshirt with a ribbed high collar, dropped shoulders with panel seams, long sleeves with ribbed cuffs and a ribbed hem with a back vent. Cream chest lettering 'new balance / BOSTON MA.02135' with a fine woven stripe band running from the lettering across the chest.",
+   "composition_en": "Fabric: 70% polyester, 30% cotton; rib trim: 97.6% cotton, 2.4% spandex (per certificate)",
+   "composition_zh": "面料：70%聚酯纤维、30%棉；罗纹：97.6%棉、2.4%氨纶",
+   "measurements": "bust 130cm (51.2in), length 62cm (24.4in) — user-measured",
+   "measurements_zh": "胸围130cm，衣长62cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "New Balance Violet Mock-Neck Sweatshirt - Boston Lettering"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP32_model_grid.webp",
+     "r2_key": "clothes/TOP32_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP32_front.jpg",
+     "r2_key": "clothes/TOP32_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP32_detail.jpg",
+     "r2_key": "clothes/TOP32_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-33",
+   "kind": "clothes",
+   "sort": 608,
+   "index": "TOP-33",
+   "name_en": "TEENIE WEENIE Cream Zip-Up Hoodie with Bear Patch and Faux-Fur Hood",
+   "name_zh": "TEENIE WEENIE 奶油色小熊拉链帽衫（毛绒帽边）",
+   "brand": "TEENIE WEENIE",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M (165/88A)",
+   "features_en": "Cream zip-up hoodie with a faux-fur-trimmed hood, black front zipper with a bear-head pull, and a black-and-white striped drawstring ending in a white pom-pom. Kangaroo pockets with soft faux-fur trim, a large fuzzy bear-face chest patch wearing a beanie with 'R.ATHL' lettering, and black stripe bands on the ribbed cuffs and hem.",
+   "features_zh": "Cream zip-up hoodie with a faux-fur-trimmed hood, black front zipper with a bear-head pull, and a black-and-white striped drawstring ending in a white pom-pom. Kangaroo pockets with soft faux-fur trim, a large fuzzy bear-face chest patch wearing a beanie with 'R.ATHL' lettering, and black stripe bands on the ribbed cuffs and hem.",
+   "composition_en": "Fabric: 85% cotton, 15% polyester; lining: 100% cotton (per care label; pile/trim excluded)",
+   "composition_zh": "面料：85%棉、15%聚酯纤维；里布：100%棉（装饰毛球除外）",
+   "measurements": "bust 92cm (36.2in), length 68cm (26.8in) — user-measured",
+   "measurements_zh": "胸围92cm，衣长68cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "TEENIE WEENIE Cream Zip-Up Hoodie with Bear Patch and Faux-Fur Hood"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP33_model_grid.webp",
+     "r2_key": "clothes/TOP33_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP33_front.jpg",
+     "r2_key": "clothes/TOP33_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP33_detail.jpg",
+     "r2_key": "clothes/TOP33_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-34",
+   "kind": "clothes",
+   "sort": 609,
+   "index": "TOP-34",
+   "name_en": "Alluring Grace Poem Charcoal Grey Sailor-Collar Sweatshirt",
+   "name_zh": "Alluring Grace Poem 深灰色海军领卫衣",
+   "brand": "Alluring Grace Poem",
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Charcoal heather-grey pullover sweatshirt with a wide sailor collar trimmed with black double stripes and a matching front neck tie. Long sleeves with striped cuffs, a banded hem, and a small woven label at the chest.",
+   "features_zh": "Charcoal heather-grey pullover sweatshirt with a wide sailor collar trimmed with black double stripes and a matching front neck tie. Long sleeves with striped cuffs, a banded hem, and a small woven label at the chest.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), length 54cm (21.3in) — user-measured",
+   "measurements_zh": "胸围100cm，衣长54cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Alluring Grace Poem Charcoal Grey Sailor-Collar Sweatshirt"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP34_model_grid.webp",
+     "r2_key": "clothes/TOP34_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP34_front.jpg",
+     "r2_key": "clothes/TOP34_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP34_detail.jpg",
+     "r2_key": "clothes/TOP34_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-35",
+   "kind": "clothes",
+   "sort": 610,
+   "index": "TOP-35",
+   "name_en": "Shuoshuo+ Heather Grey Knit Jacket with Stand Collar",
+   "name_zh": "硕硕+ 灰色针织立领开衫外套",
+   "brand": "硕硕+ (Shuoshuojia)",
+   "type": "top",
+   "price_usd": 39,
+   "tag_price_rmb": 1988,
+   "condition": "NWT",
+   "size": "M (tag sticker)",
+   "features_en": "Heather grey knit cardigan jacket with a stand collar (two buttons at the neck), a full seven-button front, curved princess seams and long sleeves. The front hem comes to soft points for a slightly asymmetric finish.",
+   "features_zh": "Heather grey knit cardigan jacket with a stand collar (two buttons at the neck), a full seven-button front, curved princess seams and long sleeves. The front hem comes to soft points for a slightly asymmetric finish.",
+   "composition_en": "100% cotton (per tag)",
+   "composition_zh": "面料成份：100%棉",
+   "measurements": "bust 92cm (36.2in), length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围92cm，衣长58cm（她量）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Shuoshuo+ Heather Grey Knit Jacket with Stand Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP35_model_grid.webp",
+     "r2_key": "clothes/TOP35_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP35_front.jpg",
+     "r2_key": "clothes/TOP35_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP35_detail.jpg",
+     "r2_key": "clothes/TOP35_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-38",
+   "kind": "clothes",
+   "sort": 611,
+   "index": "TOP-38",
+   "name_en": "Damudi Ivory Jacquard Knit Cardigan with Black Piping and Pearl Buttons",
+   "name_zh": "Damudi 米白提花针织开衫（黑边珍珠扣）",
+   "brand": "Damudi",
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Ivory fine-knit cardigan with a pointed collar edged in black piping, a black-piped front placket with pearl buttons, a tonal jacquard letter pattern, and small white crochet flowers with black centers scattered across the front; ribbed cuffs and hem.",
+   "features_zh": "Ivory fine-knit cardigan with a pointed collar edged in black piping, a black-piped front placket with pearl buttons, a tonal jacquard letter pattern, and small white crochet flowers with black centers scattered across the front; ribbed cuffs and hem.",
+   "composition_en": "48.2% mercerized wool, 30.4% Tencel, 21.4% organza yarn (as printed on the care label)",
+   "composition_zh": "成分：48.2%丝光羊毛、30.4%天丝、21.4%欧根纱（按水洗标原文）",
+   "measurements": "bust 94cm (37.0in), knit stretches to about 120cm (47.2in); length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围94cm，可拉伸至约120cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Damudi Ivory Jacquard Knit Cardigan with Black Piping and Pearl Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP38_model_grid.webp",
+     "r2_key": "clothes/TOP38_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP38_front.jpg",
+     "r2_key": "clothes/TOP38_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP38_detail.jpg",
+     "r2_key": "clothes/TOP38_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-39",
+   "kind": "clothes",
+   "sort": 612,
+   "index": "TOP-39",
+   "name_en": "Puella Rust Ribbed Long-Sleeve Top with Shoulder Buckle Chain",
+   "name_zh": "Puella 咖色罗纹长袖上衣（肩部搭扣链条）",
+   "brand": "Puella",
+   "type": "top",
+   "price_usd": 20,
+   "tag_price_rmb": 199,
+   "condition": "NWT",
+   "size": "S (155/80A)",
+   "features_en": "Rust-brown ribbed long-sleeve top with a small mock band collar and a V-notch neckline; a buckle strap at the left shoulder carries a short chain with a disc and ring charm.",
+   "features_zh": "Rust-brown ribbed long-sleeve top with a small mock band collar and a V-notch neckline; a buckle strap at the left shoulder carries a short chain with a disc and ring charm.",
+   "composition_en": "78.6% polyester, 18% recycled cellulose fiber, 3.4% spandex (per certificate)",
+   "composition_zh": "面料：78.6%聚酯纤维、18%再生纤维素纤维、3.4%氨纶",
+   "measurements": "bust 74cm (29.1in), stretches to about 94cm (37.0in); length 50cm (19.7in) - her corrected note '74弹94,50', 2026-12-30 (replaces the earlier 88/56, which belonged to the wrongly photographed pairing)",
+   "measurements_zh": "胸围74cm，可拉伸至约94cm；衣长50cm（她更正：74弹94,50；此前的88,56作废）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Puella Rust Ribbed Long-Sleeve Top with Shoulder Buckle Chain"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP39_model_grid.webp",
+     "r2_key": "clothes/TOP39_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP39_front.jpg",
+     "r2_key": "clothes/TOP39_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP39_detail.jpg",
+     "r2_key": "clothes/TOP39_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-40",
+   "kind": "clothes",
+   "sort": 613,
+   "index": "TOP-40",
+   "name_en": "Light Blue Sequin Bow Knit Cardigan with Pearl Buttons",
+   "name_zh": "浅蓝亮片蝴蝶结针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Light powder-blue crew-neck cardigan in a soft fuzzy knit, fastened with pearl-style buttons and scattered with silver sequin bow motifs; ribbed cuffs and hem.",
+   "features_zh": "Light powder-blue crew-neck cardigan in a soft fuzzy knit, fastened with pearl-style buttons and scattered with silver sequin bow motifs; ribbed cuffs and hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 110cm (43.3in), knit stretches to about 130cm (51.2in); length 51cm (20.1in) — user-measured",
+   "measurements_zh": "胸围110cm，可拉伸至约130cm；衣长51cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Light Blue Sequin Bow Knit Cardigan with Pearl Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP40_model_grid.webp",
+     "r2_key": "clothes/TOP40_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP40_front.jpg",
+     "r2_key": "clothes/TOP40_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-41",
+   "kind": "clothes",
+   "sort": 614,
+   "index": "TOP-41",
+   "name_en": "Mint Knit Cardigan with Gold Buttons and Bear Embroidery",
+   "name_zh": "薄荷绿小熊刺绣针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Pale mint crew-neck cardigan fastened with a row of small gold-tone buttons; a tiny embroidered bear in a red beret and red-and-white striped top sits at the left chest; ribbed cuffs and hem.",
+   "features_zh": "Pale mint crew-neck cardigan fastened with a row of small gold-tone buttons; a tiny embroidered bear in a red beret and red-and-white striped top sits at the left chest; ribbed cuffs and hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), knit stretches to about 120cm (47.2in); length 53cm (20.9in) — user-measured",
+   "measurements_zh": "胸围100cm，可拉伸至约120cm；衣长53cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Mint Knit Cardigan with Gold Buttons and Bear Embroidery"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP41_model_grid.webp",
+     "r2_key": "clothes/TOP41_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP41_front.jpg",
+     "r2_key": "clothes/TOP41_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-42",
+   "kind": "clothes",
+   "sort": 615,
+   "index": "TOP-42",
+   "name_en": "Rust Red Fuzzy Sweater with Calico Cat Intarsia",
+   "name_zh": "锈红毛绒三花猫提花毛衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Rust-red fuzzy crew-neck sweater with a large calico cat worked in intarsia across the chest; soft brushed texture, ribbed hem.",
+   "features_zh": "Rust-red fuzzy crew-neck sweater with a large calico cat worked in intarsia across the chest; soft brushed texture, ribbed hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 110cm (43.3in), knit stretches to about 140cm (55.1in); length 57cm (22.4in) — user-measured",
+   "measurements_zh": "胸围110cm，可拉伸至约140cm；衣长57cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Rust Red Fuzzy Sweater with Calico Cat Intarsia"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP42_model_grid.webp",
+     "r2_key": "clothes/TOP42_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP42_front.jpg",
+     "r2_key": "clothes/TOP42_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-43",
+   "kind": "clothes",
+   "sort": 616,
+   "index": "TOP-43",
+   "name_en": "La Chapelle Grey-Blue Fuzzy Open Cardigan",
+   "name_zh": "La Chapelle 灰蓝毛绒开衫",
+   "brand": "La Chapelle",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 469,
+   "condition": "NWT",
+   "size": "S (155/80A, 36)",
+   "features_en": "Grey-blue fuzzy eyelash-knit open cardigan with a scalloped round neckline and long sleeves; soft, plush texture throughout, worn open with softly draped front panels.",
+   "features_zh": "Grey-blue fuzzy eyelash-knit open cardigan with a scalloped round neckline and long sleeves; soft, plush texture throughout, worn open with softly draped front panels.",
+   "composition_en": "89.1% nylon, 10.9% polyester (rib trim excluded, per certificate)",
+   "composition_zh": "面料：89.1%锦纶、10.9%聚酯纤维（罗纹除外）",
+   "measurements": "bust 104cm (40.9in), knit stretches to about 130cm (51.2in); length 54cm (21.3in) — user-measured",
+   "measurements_zh": "胸围104cm，可拉伸至约130cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "La Chapelle Grey-Blue Fuzzy Open Cardigan"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP43_model_grid.webp",
+     "r2_key": "clothes/TOP43_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP43_front.jpg",
+     "r2_key": "clothes/TOP43_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP43_detail.jpg",
+     "r2_key": "clothes/TOP43_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-44",
+   "kind": "clothes",
+   "sort": 617,
+   "index": "TOP-44",
+   "name_en": "Bujing Light Grey-Blue Mock-Neck Sweater with Ribbon Bows",
+   "name_zh": "布景 浅灰蓝半高领蝴蝶结毛衫",
+   "brand": "Bujing （布景）",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 499,
+   "condition": "NWT",
+   "size": "M (165/88A)",
+   "features_en": "Light grey-blue mock-neck sweater with cream CUT UP intarsia lettering at the chest, cream satin ribbon bows at the right shoulder and at the small hem pocket, and cream trim at the ribbed cuffs and scalloped hem.",
+   "features_zh": "Light grey-blue mock-neck sweater with cream CUT UP intarsia lettering at the chest, cream satin ribbon bows at the right shoulder and at the small hem pocket, and cream trim at the ribbed cuffs and scalloped hem.",
+   "composition_en": "75.3% acrylic, 24.7% wool (per hang tag)",
+   "composition_zh": "成份：75.3%腈纶、24.7%绵羊毛",
+   "measurements": "bust 110cm (43.3in), knit stretches to about 120cm (47.2in); length 60cm (23.6in) — user-measured",
+   "measurements_zh": "胸围110cm，可拉伸至约120cm；衣长60cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Bujing Light Grey-Blue Mock-Neck Sweater with Ribbon Bows"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP44_model_grid.webp",
+     "r2_key": "clothes/TOP44_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP44_front.jpg",
+     "r2_key": "clothes/TOP44_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP44_detail.jpg",
+     "r2_key": "clothes/TOP44_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-45",
+   "kind": "clothes",
+   "sort": 618,
+   "index": "TOP-45",
+   "name_en": "Salmon Pink Ribbed Knit Top with White Faux-Fur Cuffs",
+   "name_zh": "粉色罗纹针织上衣（白色仿毛袖口）",
+   "brand": null,
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Salmon-pink fine ribbed knit long-sleeve top with a round neck; both cuffs are trimmed with white faux fur.",
+   "features_zh": "Salmon-pink fine ribbed knit long-sleeve top with a round neck; both cuffs are trimmed with white faux fur.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 76cm (29.9in), rib knit stretches to about 110cm (43.3in); length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围76cm，罗纹可拉伸至约110cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Salmon Pink Ribbed Knit Top with White Faux-Fur Cuffs"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP45_model_grid.webp",
+     "r2_key": "clothes/TOP45_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP45_front.jpg",
+     "r2_key": "clothes/TOP45_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-46",
+   "kind": "clothes",
+   "sort": 619,
+   "index": "TOP-46",
+   "name_en": "Black Mock-Neck Fine-Knit Long-Sleeve Top",
+   "name_zh": "黑色半高领针织打底上衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 20,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Black fine-knit long-sleeve top with a mock turtleneck collar; a clean, fitted basic layering piece.",
+   "features_zh": "Black fine-knit long-sleeve top with a mock turtleneck collar; a clean, fitted basic layering piece.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 78cm (30.7in), knit stretches to about 100cm (39.4in); length 54cm (21.3in) — user-measured",
+   "measurements_zh": "胸围78cm，可拉伸至约100cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Black Mock-Neck Fine-Knit Long-Sleeve Top"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP46_model_grid.webp",
+     "r2_key": "clothes/TOP46_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP46_front.jpg",
+     "r2_key": "clothes/TOP46_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-47",
+   "kind": "clothes",
+   "sort": 620,
+   "index": "TOP-47",
+   "name_en": "Lagogo Cream Teddy Bear Applique Sweater",
+   "name_zh": "Lagogo 本白泰迪熊贴布针织衫",
+   "brand": "Lagogo",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": 469,
+   "condition": "NWT",
+   "size": "S (155/80A)",
+   "features_en": "Cream crew-neck sweater with large brown corduroy 'Teddy' script applique across the chest and an embroidered teddy bear in a beret and denim shirt seated over the word TOGETHER; ribbed collar, cuffs and hem.",
+   "features_zh": "Cream crew-neck sweater with large brown corduroy 'Teddy' script applique across the chest and an embroidered teddy bear in a beret and denim shirt seated over the word TOGETHER; ribbed collar, cuffs and hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 104cm (40.9in), knit stretches to about 130cm (51.2in); length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围104cm，可拉伸至约130cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Lagogo Cream Teddy Bear Applique Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP47_model_grid.webp",
+     "r2_key": "clothes/TOP47_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP47_front.jpg",
+     "r2_key": "clothes/TOP47_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP47_detail.jpg",
+     "r2_key": "clothes/TOP47_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-48",
+   "kind": "clothes",
+   "sort": 621,
+   "index": "TOP-48",
+   "name_en": "Navy Zip-Up Knit Cardigan with White Piping",
+   "name_zh": "藏青拉链针织开衫（白色嵌线）",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Navy fine-knit zip-up cardigan with a small stand collar, two-way front zipper and thin white piping tracing both armholes; ribbed cuffs and hem. Photographed over a grey inner layer - whether that grey layer is attached to the cardigan or a separate piece is TO CONFIRM with her (asked 2026-12-30).",
+   "features_zh": "Navy fine-knit zip-up cardigan with a small stand collar, two-way front zipper and thin white piping tracing both armholes; ribbed cuffs and hem. Photographed over a grey inner layer - whether that grey layer is attached to the cardigan or a separate piece is TO CONFIRM with her (asked 2026-12-30).",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), knit stretches to about 130cm (51.2in); length 60cm (23.6in) — user-measured",
+   "measurements_zh": "胸围100cm，可拉伸至约130cm；衣长60cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Navy Zip-Up Knit Cardigan with White Piping"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP48_model_grid.webp",
+     "r2_key": "clothes/TOP48_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP48_front.jpg",
+     "r2_key": "clothes/TOP48_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-49",
+   "kind": "clothes",
+   "sort": 622,
+   "index": "TOP-49",
+   "name_en": "Blue and Cream Striped Ribbed Polo Knit Top",
+   "name_zh": "蓝白条纹翻领罗纹针织上衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Ribbed knit long-sleeve top with wide horizontal stripes in dusty blue and cream, a polo collar and an open V placket; ribbed cuffs and hem band in blue.",
+   "features_zh": "Ribbed knit long-sleeve top with wide horizontal stripes in dusty blue and cream, a polo collar and an open V placket; ribbed cuffs and hem band in blue.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 80cm (31.5in), rib knit stretches to about 110cm (43.3in); length 54cm (21.3in) — user-measured",
+   "measurements_zh": "胸围80cm，罗纹可拉伸至约110cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Blue and Cream Striped Ribbed Polo Knit Top"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP49_model_grid.webp",
+     "r2_key": "clothes/TOP49_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP49_front.jpg",
+     "r2_key": "clothes/TOP49_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-50",
+   "kind": "clothes",
+   "sort": 623,
+   "index": "TOP-50",
+   "name_en": "Cream Pinstripe Knit Cardigan with Gold Buttons",
+   "name_zh": "米白彩条纹金扣针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (per user)",
+   "features_en": "Cream crew-neck cardigan with thin horizontal pinstripes in navy, tan and pink, fastened with gold-tone swirl buttons; the ribbed hem band and cuffs are finished with a navy edge.",
+   "features_zh": "Cream crew-neck cardigan with thin horizontal pinstripes in navy, tan and pink, fastened with gold-tone swirl buttons; the ribbed hem band and cuffs are finished with a navy edge.",
+   "composition_en": "polyester (per user)",
+   "composition_zh": "成分：聚酯纤维（她注）",
+   "measurements": "bust 96cm (37.8in), knit stretches to about 120cm (47.2in); length 53cm (20.9in) — user-measured",
+   "measurements_zh": "胸围96cm，可拉伸至约120cm；衣长53cm；尺码L；成分聚酯纤维（她注）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Cream Pinstripe Knit Cardigan with Gold Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP50_model_grid.webp",
+     "r2_key": "clothes/TOP50_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP50_front.jpg",
+     "r2_key": "clothes/TOP50_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-51",
+   "kind": "clothes",
+   "sort": 624,
+   "index": "TOP-51",
+   "name_en": "Black and White Striped Knit Cardigan with Gold Buttons",
+   "name_zh": "黑白条纹金扣针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Black and white wide-stripe crew-neck cardigan fastened with gold-tone crest buttons down a solid black placket; a black S applique sits on the left chest pocket.",
+   "features_zh": "Black and white wide-stripe crew-neck cardigan fastened with gold-tone crest buttons down a solid black placket; a black S applique sits on the left chest pocket.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), knit stretches to about 120cm (47.2in); length 54cm (21.3in) — user-measured",
+   "measurements_zh": "胸围100cm，可拉伸至约120cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Black and White Striped Knit Cardigan with Gold Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP51_model_grid.webp",
+     "r2_key": "clothes/TOP51_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP51_front.jpg",
+     "r2_key": "clothes/TOP51_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-52",
+   "kind": "clothes",
+   "sort": 625,
+   "index": "TOP-52",
+   "name_en": "Dusty Blue Fair Isle Chenille Sweater",
+   "name_zh": "雾蓝费尔岛菱格雪尼尔毛衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Dusty-blue chenille crew-neck sweater with a cream Fair Isle diamond-pattern band across the chest and upper sleeves; ribbed collar, cuffs and hem; soft velvety texture.",
+   "features_zh": "Dusty-blue chenille crew-neck sweater with a cream Fair Isle diamond-pattern band across the chest and upper sleeves; ribbed collar, cuffs and hem; soft velvety texture.",
+   "composition_en": "100% polyester (per care label)",
+   "composition_zh": "成分：100%聚酯纤维",
+   "measurements": "bust 96cm (37.8in), knit stretches to about 110cm (43.3in); length 57cm (22.4in) — user-measured",
+   "measurements_zh": "胸围96cm，可拉伸至约110cm；衣长57cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Dusty Blue Fair Isle Chenille Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP52_model_grid.webp",
+     "r2_key": "clothes/TOP52_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP52_front.jpg",
+     "r2_key": "clothes/TOP52_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP52_detail.jpg",
+     "r2_key": "clothes/TOP52_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-53",
+   "kind": "clothes",
+   "sort": 626,
+   "index": "TOP-53",
+   "name_en": "Heather Grey Sailor-Collar Sweater with Neck Tie",
+   "name_zh": "灰色水手领系带针织衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Heather grey fine-knit sweater with a wide sailor collar edged in a black stripe, tied at the front into a long neck bow with black-edged ends; long sleeves.",
+   "features_zh": "Heather grey fine-knit sweater with a wide sailor collar edged in a black stripe, tied at the front into a long neck bow with black-edged ends; long sleeves.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 114cm (44.9in), knit stretches to about 140cm (55.1in); length 66cm (26.0in) — user-measured",
+   "measurements_zh": "胸围114cm，可拉伸至约140cm；衣长66cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Heather Grey Sailor-Collar Sweater with Neck Tie"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP53_model_grid.webp",
+     "r2_key": "clothes/TOP53_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP53_front.jpg",
+     "r2_key": "clothes/TOP53_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-54",
+   "kind": "clothes",
+   "sort": 627,
+   "index": "TOP-54",
+   "name_en": "Oatmeal Hooded Ribbed Cardigan with Faux-Fur Trim and Ribbon Lacing",
+   "name_zh": "燕麦灰连帽仿毛边绑带针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Heather oatmeal-grey ribbed knit hooded cardigan with grey faux-fur trim around the hood, satin ribbon lacing down both sleeves and along the front placket, large black buttons and turn-back buttoned cuffs.",
+   "features_zh": "Heather oatmeal-grey ribbed knit hooded cardigan with grey faux-fur trim around the hood, satin ribbon lacing down both sleeves and along the front placket, large black buttons and turn-back buttoned cuffs.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 106cm (41.7in), knit stretches to about 140cm (55.1in); length 62cm (24.4in) — user-measured",
+   "measurements_zh": "胸围106cm，可拉伸至约140cm；衣长62cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Oatmeal Hooded Ribbed Cardigan with Faux-Fur Trim and Ribbon Lacing"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP54_model_grid.webp",
+     "r2_key": "clothes/TOP54_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP54_front.jpg",
+     "r2_key": "clothes/TOP54_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-55",
+   "kind": "clothes",
+   "sort": 628,
+   "index": "TOP-55",
+   "name_en": "OUSEFU Cream Sweater with Fluffy Pearl-Edged Hearts",
+   "name_zh": "OUSEFU 米白珍珠爱心毛绒针织衫",
+   "brand": "OUSEFU",
+   "type": "top",
+   "price_usd": 32,
+   "tag_price_rmb": 1599,
+   "condition": "NWT",
+   "size": "F (free size)",
+   "features_en": "Cream crew-neck sweater scattered with fluffy heart appliques, each heart edged with small pearls, over a softly sparkling knit; ribbed collar, cuffs and hem.",
+   "features_zh": "Cream crew-neck sweater scattered with fluffy heart appliques, each heart edged with small pearls, over a softly sparkling knit; ribbed collar, cuffs and hem.",
+   "composition_en": "48.3% wool, 24% acrylic, 16% nylon, 11.7% polyester fiber (last line partially obscured on the tag photo; percentages as printed)",
+   "composition_zh": "面料：48.3%羊毛、24%腈纶、16%锦纶、11.7%聚酯类纤维（末行字迹部分遮挡，按吊牌所印记录）",
+   "measurements": "bust 120cm (47.2in), knit stretches to about 160cm (63.0in); length 58cm (22.8in) — user-measured",
+   "measurements_zh": "胸围120cm，可拉伸至约160cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "OUSEFU Cream Sweater with Fluffy Pearl-Edged Hearts"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP55_model_grid.webp",
+     "r2_key": "clothes/TOP55_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP55_front.jpg",
+     "r2_key": "clothes/TOP55_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/TOP55_detail.jpg",
+     "r2_key": "clothes/TOP55_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-56",
+   "kind": "clothes",
+   "sort": 629,
+   "index": "TOP-56",
+   "name_en": "Heather Pink Hooded Knit Cardigan",
+   "name_zh": "粉色混色连帽针织开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Heather pink hooded knit cardigan with a drawstring hood and five brown buttons down the front; relaxed dolman sleeves with ribbed cuffs and a ribbed hem.",
+   "features_zh": "Heather pink hooded knit cardigan with a drawstring hood and five brown buttons down the front; relaxed dolman sleeves with ribbed cuffs and a ribbed hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 116cm (45.7in), knit stretches to about 140cm (55.1in); length 68cm (26.8in) — user-measured",
+   "measurements_zh": "胸围116cm，可拉伸至约140cm；衣长68cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Heather Pink Hooded Knit Cardigan"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP56_model_grid.webp",
+     "r2_key": "clothes/TOP56_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP56_front.jpg",
+     "r2_key": "clothes/TOP56_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-57",
+   "kind": "clothes",
+   "sort": 630,
+   "index": "TOP-57",
+   "name_en": "Dusty Pink Cable-Knit Cardigan with Sailor Collar and Toggle Buttons",
+   "name_zh": "灰粉色绞花水手领牛角扣开衫",
+   "brand": null,
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Dusty pink cable-knit cardigan with an allover cable and diamond pattern, a wide sailor-style collar, three dark toggle buttons and two front patch pockets; ribbed cuffs and hem.",
+   "features_zh": "Dusty pink cable-knit cardigan with an allover cable and diamond pattern, a wide sailor-style collar, three dark toggle buttons and two front patch pockets; ribbed cuffs and hem.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in); length 62cm (24.4in) — user-measured",
+   "measurements_zh": "胸围100cm；衣长62cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Dusty Pink Cable-Knit Cardigan with Sailor Collar and Toggle Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP57_model_grid.webp",
+     "r2_key": "clothes/TOP57_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP57_front.jpg",
+     "r2_key": "clothes/TOP57_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-58",
+   "kind": "clothes",
+   "sort": 631,
+   "index": "TOP-58",
+   "name_en": "Camel Mock-Neck Knit Top with Diagonal Seam",
+   "name_zh": "驼色半高领斜线针织上衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 20,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Camel fine-knit long-sleeve top with a mock turtleneck collar and a single diagonal seam running across the front; clean fitted basic with a design twist.",
+   "features_zh": "Camel fine-knit long-sleeve top with a mock turtleneck collar and a single diagonal seam running across the front; clean fitted basic with a design twist.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 90cm (35.4in), knit stretches to about 110cm (43.3in); length 50cm (19.7in) — user-measured",
+   "measurements_zh": "胸围90cm，可拉伸至约110cm；衣长50cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Camel Mock-Neck Knit Top with Diagonal Seam"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP58_model_grid.webp",
+     "r2_key": "clothes/TOP58_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP58_front.jpg",
+     "r2_key": "clothes/TOP58_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-59",
+   "kind": "clothes",
+   "sort": 632,
+   "index": "TOP-59",
+   "name_en": "WESTLINK Cream Fuzzy Sweater with Gold Glitter Reindeer",
+   "name_zh": "WESTLINK 米白金色麋鹿毛绒毛衣",
+   "brand": "WESTLINK",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Cream fuzzy eyelash-knit crew-neck sweater with a large gold glitter reindeer intarsia across the front and smaller deer motifs on the sleeves; sparkle flecks throughout; ribbed cuffs and hem. Festive holiday piece.",
+   "features_zh": "Cream fuzzy eyelash-knit crew-neck sweater with a large gold glitter reindeer intarsia across the front and smaller deer motifs on the sleeves; sparkle flecks throughout; ribbed cuffs and hem. Festive holiday piece.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 130cm (51.2in); length 74cm (29.1in) — user-measured",
+   "measurements_zh": "胸围130cm；衣长74cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "WESTLINK Cream Fuzzy Sweater with Gold Glitter Reindeer"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP59_model_grid.webp",
+     "r2_key": "clothes/TOP59_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP59_front.jpg",
+     "r2_key": "clothes/TOP59_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-42",
+   "kind": "clothes",
+   "sort": 633,
+   "index": "SET-42",
+   "name_en": "Lilac Two-Piece Sweatsuit Set - Zip-Up Hoodie and Elastic-Waist Pants",
+   "name_zh": "香芋紫拉链帽衫+松紧腰长裤两件套",
+   "brand": null,
+   "type": "two-piece set",
+   "price_usd": 45,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "XL (per user, 2026-12-29)",
+   "features_en": "Two-piece lilac sweatsuit set. Zip-up hoodie with a drawstring hood, silver front zipper, curved princess seams, ribbed cuffs and a small gold-tone emblem at the chest. Matching straight-leg pants with an elastic waist, side pockets and stitched side seams.",
+   "features_zh": "Two-piece lilac sweatsuit set. Zip-up hoodie with a drawstring hood, silver front zipper, curved princess seams, ribbed cuffs and a small gold-tone emblem at the chest. Matching straight-leg pants with an elastic waist, side pockets and stitched side seams.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 98cm (38.6in); pants waist 64cm (25.2in), elastic stretches to about 80cm (31.5in) — user-measured",
+   "measurements_zh": "上衣胸围98cm；裤腰围64cm，松紧可拉伸至约80cm；上衣衣长、裤长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Lilac Two-Piece Sweatsuit Set - Zip-Up Hoodie and Elastic-Waist Pants"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET42_model_grid.webp",
+     "r2_key": "clothes/SET42_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET42_top_front.jpg",
+     "r2_key": "clothes/SET42_top_front.jpg"
+    },
+    {
+     "role": "pants_front",
+     "url": "/clothes/img/SET42_pants_front.jpg",
+     "r2_key": "clothes/SET42_pants_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-44",
+   "kind": "clothes",
+   "sort": 634,
+   "index": "SET-44",
+   "name_en": "Dra&Sum Ivory and Black Plaid Tweed Blazer and Skirt Set",
+   "name_zh": "Dra&Sum 黑白格纹粗花呢西装+半身裙两件套",
+   "brand": "Dra&Sum",
+   "type": "two-piece set",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L",
+   "features_en": "Two-piece plaid tweed set in ivory and black. The blazer has a notched lapel, three black buttons with gold-tone rims, two flap pockets cut on the bias, long sleeves and a light lining. The matching A-line mini skirt is in the same plaid tweed.",
+   "features_zh": "Two-piece plaid tweed set in ivory and black. The blazer has a notched lapel, three black buttons with gold-tone rims, two flap pockets cut on the bias, long sleeves and a light lining. The matching A-line mini skirt is in the same plaid tweed.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 90cm (35.4in); skirt waist 70cm (27.6in) — user-measured",
+   "measurements_zh": "上衣胸围90cm；裙腰围70cm；衣长、裙长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Dra&Sum Ivory and Black Plaid Tweed Blazer and Skirt Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET44_model_grid.webp",
+     "r2_key": "clothes/SET44_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET44_top_front.jpg",
+     "r2_key": "clothes/SET44_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET44_skirt_front.jpg",
+     "r2_key": "clothes/SET44_skirt_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/SET44_detail.jpg",
+     "r2_key": "clothes/SET44_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-45",
+   "kind": "clothes",
+   "sort": 635,
+   "index": "SET-45",
+   "name_en": "FZ Dusty Khaki Two-Piece Set - Zip-Up Hoodie and Wide-Leg Pants",
+   "name_zh": "FZ 卡其色拉链帽衫+阔腿裤休闲套装",
+   "brand": "FZ",
+   "type": "two-piece set",
+   "price_usd": 45,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "M",
+   "features_en": "Two-piece dusty-khaki sweatsuit set. Zip-up hoodie with a drawstring hood, curved princess seams, ribbed cuffs and a banded hem. Matching wide-leg pants with an elastic drawstring waist, side pockets and stitched center creases.",
+   "features_zh": "Two-piece dusty-khaki sweatsuit set. Zip-up hoodie with a drawstring hood, curved princess seams, ribbed cuffs and a banded hem. Matching wide-leg pants with an elastic drawstring waist, side pockets and stitched center creases.",
+   "composition_en": "95% polyester, 5% spandex (per certificate)",
+   "composition_zh": "材质：聚酯纤维95%、氨纶5%",
+   "measurements": "top bust 114cm (44.9in); pants waist 66cm (26.0in), elastic stretches to about 100cm (39.4in) — user-measured",
+   "measurements_zh": "上衣胸围114cm；裤腰围66cm，松紧可拉伸至约100cm；衣长、裤长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "FZ Dusty Khaki Two-Piece Set - Zip-Up Hoodie and Wide-Leg Pants"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET45_model_grid.webp",
+     "r2_key": "clothes/SET45_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET45_top_front.jpg",
+     "r2_key": "clothes/SET45_top_front.jpg"
+    },
+    {
+     "role": "pants_front",
+     "url": "/clothes/img/SET45_pants_front.jpg",
+     "r2_key": "clothes/SET45_pants_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/SET45_detail.jpg",
+     "r2_key": "clothes/SET45_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-46",
+   "kind": "clothes",
+   "sort": 636,
+   "index": "SET-46",
+   "name_en": "ONE MORE Grey-Pink Lapel Two-Piece Set - Zip Shirt and Wrap Skirt",
+   "name_zh": "文墨 ONE MORE 灰粉翻领套装（拉链衬衫+裹片半身裙）",
+   "brand": "ONE MORE （文墨）",
+   "type": "two-piece set",
+   "price_usd": 55,
+   "tag_price_rmb": 1099,
+   "condition": "NWT",
+   "size": "Top 160/84A (S); skirt 160/66A",
+   "features_en": "Two-piece grey-pink set. The long-sleeve shirt has a point collar, a front zipper with a ring pull, two angled chest flap pockets, button cuffs and a curved hem. The matching A-line mini skirt has an asymmetric wrap front panel fastened with a gold-tone button.",
+   "features_zh": "Two-piece grey-pink set. The long-sleeve shirt has a point collar, a front zipper with a ring pull, two angled chest flap pockets, button cuffs and a curved hem. The matching A-line mini skirt has an asymmetric wrap front panel fastened with a gold-tone button.",
+   "composition_en": "Top and skirt: 84.5% viscose, 15.5% linen; skirt front wrap-panel lining: 100% polyester (per certificate)",
+   "composition_zh": "上装、下装：84.5%粘纤、15.5%亚麻；下装前活片里布：100%聚酯纤维",
+   "measurements": "top bust 106cm (41.7in); skirt waist 68cm (26.8in) — user-measured",
+   "measurements_zh": "上衣胸围106cm；裙腰围68cm；衣长、裙长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "ONE MORE Grey-Pink Lapel Two-Piece Set - Zip Shirt and Wrap Skirt"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET46_model_grid.webp",
+     "r2_key": "clothes/SET46_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET46_top_front.jpg",
+     "r2_key": "clothes/SET46_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET46_skirt_front.jpg",
+     "r2_key": "clothes/SET46_skirt_front.jpg"
+    },
+    {
+     "role": "detail",
+     "url": "/clothes/img/SET46_detail.jpg",
+     "r2_key": "clothes/SET46_detail.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-47",
+   "kind": "clothes",
+   "sort": 637,
+   "index": "SET-47",
+   "name_en": "Light Grey Monogram Jacquard Knit Cardigan and Pants Set",
+   "name_zh": "浅灰提花针织开衫+阔腿裤套装",
+   "brand": null,
+   "type": "two-piece set",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Two-piece light-grey knit set in a tonal interlocking-letter monogram jacquard. The crew-neck cardigan fastens with gold-tone crest buttons and has two patch pockets with matching buttons. The wide-leg knit pants have a ribbed elastic waistband and decorative gold button rows at both hips.",
+   "features_zh": "Two-piece light-grey knit set in a tonal interlocking-letter monogram jacquard. The crew-neck cardigan fastens with gold-tone crest buttons and has two patch pockets with matching buttons. The wide-leg knit pants have a ribbed elastic waistband and decorative gold button rows at both hips.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 100cm (39.4in); pants waist 62cm (24.4in), elastic stretches to about 80cm (31.5in) — user-measured",
+   "measurements_zh": "上衣胸围100cm；裤腰围62cm，松紧可拉伸至约80cm；衣长、裤长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Light Grey Monogram Jacquard Knit Cardigan and Pants Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET47_model_grid.webp",
+     "r2_key": "clothes/SET47_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET47_top_front.jpg",
+     "r2_key": "clothes/SET47_top_front.jpg"
+    },
+    {
+     "role": "pants_front",
+     "url": "/clothes/img/SET47_pants_front.jpg",
+     "r2_key": "clothes/SET47_pants_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-48",
+   "kind": "clothes",
+   "sort": 638,
+   "index": "SET-48",
+   "name_en": "Cream Knit Sweater and Pants Set with Black Camellia Appliques",
+   "name_zh": "米白针织套装（黑色山茶花贴布）",
+   "brand": null,
+   "type": "two-piece set",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": null,
+   "features_en": "Two-piece cream knit set with black contrast trim. The crew-neck sweater has a black ribbed collar and cuffs, a ribbed hem and a large black beaded camellia applique at the chest. The matching wide-leg knit pants have a black ribbed drawstring waistband, side pockets, a thin black side stripe and the same camellia applique on one thigh.",
+   "features_zh": "Two-piece cream knit set with black contrast trim. The crew-neck sweater has a black ribbed collar and cuffs, a ribbed hem and a large black beaded camellia applique at the chest. The matching wide-leg knit pants have a black ribbed drawstring waistband, side pockets, a thin black side stripe and the same camellia applique on one thigh.",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 106cm (41.7in), knit stretches to about 140cm (55.1in); pants waist 60cm (23.6in), stretches to about 90cm (35.4in) — user-measured",
+   "measurements_zh": "上衣胸围106cm，针织可拉伸至约140cm；裤腰围60cm，可拉伸至约90cm；衣长、裤长待补",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Cream Knit Sweater and Pants Set with Black Camellia Appliques"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET48_model_grid.webp",
+     "r2_key": "clothes/SET48_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET48_top_front.jpg",
+     "r2_key": "clothes/SET48_top_front.jpg"
+    },
+    {
+     "role": "pants_front",
+     "url": "/clothes/img/SET48_pants_front.jpg",
+     "r2_key": "clothes/SET48_pants_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
   }
  ]
 }
