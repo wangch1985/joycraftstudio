@@ -27790,6 +27790,759 @@
     }
    ],
    "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-43",
+   "kind": "clothes",
+   "sort": 639,
+   "index": "SET-43",
+   "name_en": "ONE MORE Light Grey Tweed Two-Piece Set with Fringe Trim",
+   "name_zh": "文墨 ONE MORE 浅灰小香风两件套（马甲上衣+半身裙）",
+   "brand": "ONE MORE",
+   "type": "two-piece set",
+   "price_usd": 55,
+   "tag_price_rmb": 1099,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Two-piece light-grey tweed set. The top is a sleeveless vest-style tweed bodice with a stand collar and frayed fringe trim down the center front, at the armholes and along the hem, worn with its own plain white long sleeves (the tag lists a separate sleeve fabric). The matching straight midi skirt has two front flap pockets with fringe trim and a fringed hem.",
+   "features_zh": "浅灰小香风两件套：无袖马甲式上衣配白色长袖，小立领、前襟和袖口带流苏边；同面料直筒半身裙，前有两个流苏贴袋，下摆流苏。",
+   "composition_en": "Top main & skirt: 61.4% polyester, 11.4% acrylic, 10.9% cotton, 8.5% wool, 7% viscose, 0.8% other fibers. Top sleeves: 64.7% polyester, 33% viscose, 2.3% spandex (per hang tag)",
+   "composition_zh": "上衣大身及裙身：61.4%聚酯纤维、11.4%腈纶、10.9%棉、8.5%绵羊毛、7%粘纤、0.8%其他纤维；上衣袖子：64.7%聚酯纤维、33%粘纤、2.3%氨纶",
+   "measurements": "two numbers as given - mapping UNCONFIRMED (likely top bust 104cm / skirt length 68cm, to confirm with her)",
+   "measurements_zh": "她给的两个数 104,68，对应关系待确认（可能是上衣胸围104cm／裙长68cm）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "ONE MORE Light Grey Tweed Two-Piece Set with Fringe Trim"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET43_model_grid.webp",
+     "r2_key": "clothes/SET43_model.webp"
+    },
+    {
+     "role": "top",
+     "url": "/clothes/img/SET43_top.jpg",
+     "r2_key": "clothes/SET43_top.jpg"
+    },
+    {
+     "role": "skirt",
+     "url": "/clothes/img/SET43_skirt.jpg",
+     "r2_key": "clothes/SET43_skirt.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/SET43_tag.jpg",
+     "r2_key": "clothes/SET43_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-36",
+   "kind": "clothes",
+   "sort": 640,
+   "index": "TOP-36",
+   "name_en": "OU FU YING Grey Pearl Mesh Camisole Layered Knit Top",
+   "name_zh": "OU FU YING 灰色珍珠网纱吊带叠穿针织上衣",
+   "brand": "OU FU YING",
+   "type": "top",
+   "price_usd": 53,
+   "tag_price_rmb": 1899,
+   "condition": "NWT",
+   "size": "F",
+   "features_en": "Heather grey layered knit top: an open-mesh deep-V camisole scattered with small pearl beads, worn over a plain fine-knit long-sleeve inner top; the camisole has a ribbed band hem, also dotted with pearls.",
+   "features_zh": "灰色叠穿针织上衣：深V网纱吊带缀小珍珠，内搭细针织长袖，吊带罗纹下摆同样缀珍珠。",
+   "composition_en": "41% Tencel wool, 39% polar fleece fiber （北极绒）, 20% anti-pilling acrylic (per hang tag)",
+   "composition_zh": "面料：41%天丝羊毛、39%北极绒、20%抗起球腈纶",
+   "measurements": "bust 84cm (33.1in), knit stretches to about 110cm (43.3in); length 62cm (24.4in) - her note '84拉110,62', 2026-12-30",
+   "measurements_zh": "胸围84cm，可拉伸至约110cm；衣长62cm（她注：84拉110,62）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "OU FU YING Grey Pearl Mesh Camisole Layered Knit Top"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP36_model_grid.webp",
+     "r2_key": "clothes/TOP36_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP36_front.jpg",
+     "r2_key": "clothes/TOP36_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP36_tag.jpg",
+     "r2_key": "clothes/TOP36_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-37",
+   "kind": "clothes",
+   "sort": 641,
+   "index": "TOP-37",
+   "name_en": "Lilac Sequin Cropped Crew-Neck Sweater",
+   "name_zh": "香芋紫亮片短款圆领毛衣",
+   "brand": null,
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "Free size",
+   "features_en": "Light lilac cropped crew-neck sweater in a vertical rib and pointelle knit, scattered all over the front with iridescent sequins; long sleeves with ribbed cuffs and a ribbed hem.",
+   "features_zh": "香芋紫短款圆领毛衣，竖条罗纹加镂空针法，正面满缀幻彩亮片，罗纹袖口和下摆。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 92cm (36.2in), knit stretches to about 120cm (47.2in); length 50cm (19.7in), cropped - her note '92拉120,50,均码', 2026-12-30",
+   "measurements_zh": "胸围92cm，可拉伸至约120cm；衣长50cm（短款）；均码（她注：92拉120,50,均码）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "Lilac Sequin Cropped Crew-Neck Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP37_model_grid.webp",
+     "r2_key": "clothes/TOP37_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP37_front.jpg",
+     "r2_key": "clothes/TOP37_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-60",
+   "kind": "clothes",
+   "sort": 642,
+   "index": "TOP-60",
+   "name_en": "buluxiong Heather Oatmeal Bear Graphic Sweatshirt",
+   "name_zh": "buluxiong 燕麦灰小熊图案卫衣",
+   "brand": "buluxiong",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Heather oatmeal crew-neck sweatshirt with a large embroidered teddy bear graphic at center front - the bear wears a blue beret, denim shirt and plaid shorts - under arched 'B.L.B ROYAL' lettering with '19' and '97' and a ribbon banner; three stars above the arch. Ribbed crew neck, cuffs and hem; branded tape inside the back neck. Korean-design label.",
+   "features_zh": "燕麦灰圆领卫衣，胸前大号刺绣小熊（蓝贝雷帽、牛仔衬衫）配 B.L.B ROYAL 拱形字母、19/97 和三颗星。",
+   "composition_en": "100% cotton",
+   "composition_zh": "100%棉",
+   "measurements": "bust 114cm (44.9in); length 61cm (24.0in) - her note '114,61', 2026-12-30",
+   "measurements_zh": "胸围114cm；衣长61cm（她注：114,61）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "buluxiong Heather Oatmeal Bear Graphic Sweatshirt"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP60_model_grid.webp",
+     "r2_key": "clothes/TOP60_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP60_front.jpg",
+     "r2_key": "clothes/TOP60_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP60_label.jpg",
+     "r2_key": "clothes/TOP60_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-61",
+   "kind": "clothes",
+   "sort": 643,
+   "index": "TOP-61",
+   "name_en": "COCO AMONI Tan Tweed-Look Sailor Collar Sweater with Camellia",
+   "name_zh": "COCO AMONI 棕金粗花呢海军领山茶花毛衣",
+   "brand": "COCO AMONI",
+   "type": "top",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": null,
+   "features_en": "Tan, brown and gold tweed-look fuzzy knit pullover with a large rounded sailor collar edged in black velvet ribbon; a black camellia flower with a crystal center sits at the collar point with two black velvet ribbon streamers hanging below it; black bands at the cuffs. Certificate series 'New Luxury Series', Design 1918.",
+   "features_zh": "卡其棕金花呢感针织上衣，大圆水手领镶黑丝绒边，领口黑色山茶花配水晶心、两条黑丝绒飘带，黑色袖口。",
+   "composition_en": "Cotton, polyester and wool (certificate lists fibers only, no percentages)",
+   "composition_zh": "棉、聚酯纤维、羊毛（合格证只列纤维，未标比例）",
+   "measurements": "bust 94cm (37.0in); length 52cm (20.5in) - her note '94,52', 2026-12-30",
+   "measurements_zh": "胸围94cm；衣长52cm（她注：94,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "COCO AMONI Tan Tweed-Look Sailor Collar Sweater with Camellia"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP61_model_grid.webp",
+     "r2_key": "clothes/TOP61_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP61_front.jpg",
+     "r2_key": "clothes/TOP61_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP61_tag.jpg",
+     "r2_key": "clothes/TOP61_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-62",
+   "kind": "clothes",
+   "sort": 644,
+   "index": "TOP-62",
+   "name_en": "COCO AMONI Navy Floral Hot-Air Balloon Sweatshirt with Knit Collar",
+   "name_zh": "COCO AMONI 藏青花朵热气球针织领卫衣",
+   "brand": "COCO AMONI",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L",
+   "features_en": "Navy sweatshirt with a cream chunky-knit pointed polo collar over a knit mock neck. Center front has a floral hot-air balloon motif - pink and multicolor flowers form the balloon, with a beaded basket and gold glitter lettering across it reading 'Sound Splash' as printed. The lower sleeves have a sheer navy mesh overlay gathered into a puff, with a row of pearl beads at the seam; ribbed cuffs and hem band.",
+   "features_zh": "藏青卫衣，米白粗针织尖领，花朵热气球图案配珠饰篮筐和金色 Sound Splash 字母，下袖网纱泡泡袖、接缝一排珍珠。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 110cm (43.3in); length 57cm (22.4in) - her note '110,57', 2026-12-30",
+   "measurements_zh": "胸围110cm；衣长57cm（她注：110,57）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "COCO AMONI Navy Floral Hot-Air Balloon Sweatshirt with Knit Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP62_model_grid.webp",
+     "r2_key": "clothes/TOP62_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP62_front.jpg",
+     "r2_key": "clothes/TOP62_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-63",
+   "kind": "clothes",
+   "sort": 645,
+   "index": "TOP-63",
+   "name_en": "JCTTALY Heather Grey Black Swan Sweatshirt with Knit Collar",
+   "name_zh": "太古里 JCTTALY 灰色黑天鹅针织领卫衣",
+   "brand": "JCTTALY",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L",
+   "features_en": "Heather grey sweatshirt with a black chunky-knit pointed polo collar over a black knit mock neck. A small black beaded swan applique sits at the left chest. Both sleeves carry a black zigzag ribbon lattice with small black bows at the crossings; ribbed cuffs and hem band. 100% cotton.",
+   "features_zh": "灰色卫衣，黑色粗针织尖领叠高领，左胸黑色串珠天鹅（红眼），两袖黑色锯齿带菱格配小蝴蝶结。",
+   "composition_en": "100% cotton",
+   "composition_zh": "100%棉",
+   "measurements": "bust 102cm (40.2in); length 58cm (22.8in) - her note '102,58', 2026-12-30",
+   "measurements_zh": "胸围102cm；衣长58cm（她注：102,58）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "JCTTALY Heather Grey Black Swan Sweatshirt with Knit Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP63_model_grid.webp",
+     "r2_key": "clothes/TOP63_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP63_front.jpg",
+     "r2_key": "clothes/TOP63_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-64",
+   "kind": "clothes",
+   "sort": 646,
+   "index": "TOP-64",
+   "name_en": "COCO Navy-Black Faux-Layered Floral Sweatshirt with Striped Shirt Collar",
+   "name_zh": "COCO 黑色假两件花朵刺绣条纹衬衫领卫衣",
+   "brand": "COCO AMONI",
+   "type": "top",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L",
+   "features_en": "Black faux-two-piece sweatshirt with a built-in blue-and-white pinstripe shirt collar (short zip at the back neck) and a matching pinstripe shirttail layer showing at the asymmetric front hem. Chest embroidery: a large denim-blue flower applique with a tan crochet center and rope trim, smaller blue flowers, and blue script lettering reading 'NEVER DID RUN SMOOTH' as printed, with a small tan flower below.",
+   "features_zh": "黑色假两件卫衣，内衬蓝白条纹衬衫领和不对称衬衫下摆，胸前牛仔蓝大花贴布配蓝色 NEVER DID RUN SMOOTH 字母。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 110cm (43.3in); length 60cm (23.6in) - her note '110,60', 2026-12-30",
+   "measurements_zh": "胸围110cm；衣长60cm（她注：110,60）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "COCO Navy-Black Faux-Layered Floral Sweatshirt with Striped Shirt Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP64_model_grid.webp",
+     "r2_key": "clothes/TOP64_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP64_front.jpg",
+     "r2_key": "clothes/TOP64_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-65",
+   "kind": "clothes",
+   "sort": 647,
+   "index": "TOP-65",
+   "name_en": "JCTTALY Navy Faux-Layered Top with Striped Shirt Collar and Pearl Buttons",
+   "name_zh": "太古里 JCTTALY 藏青假两件条纹衬衫领珍珠扣上衣",
+   "brand": "JCTTALY",
+   "type": "top",
+   "price_usd": 56,
+   "tag_price_rmb": 1999,
+   "condition": "NWT",
+   "size": "M",
+   "features_en": "Dark navy faux-two-piece top with a built-in blue-and-white pinstripe shirt collar, matching pinstripe cuffs and a curved pinstripe shirttail layer at the hem. A diagonal faux placket with five pearl buttons runs from the left shoulder down across the front, and a silver rhinestone camellia sits at the right chest. Round neck, long sleeves.",
+   "features_zh": "藏青假两件上衣，蓝白条纹衬衫领、袖口和弧形下摆，左肩斜下五颗珍珠扣装饰门襟，右胸银钻山茶花。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 114cm (44.9in); length 60cm (23.6in) - her note '114,60', 2026-12-30",
+   "measurements_zh": "胸围114cm；衣长60cm（她注：114,60）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top",
+    "JCTTALY Navy Faux-Layered Top with Striped Shirt Collar and Pearl Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP65_model_grid.webp",
+     "r2_key": "clothes/TOP65_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP65_front.jpg",
+     "r2_key": "clothes/TOP65_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP65_tag.jpg",
+     "r2_key": "clothes/TOP65_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-49",
+   "kind": "clothes",
+   "sort": 648,
+   "index": "SET-49",
+   "name_en": "Five Plus x Disney Fantasia Coffee Plaid Blazer and Shorts Set",
+   "name_zh": "Five Plus × Disney Fantasia 啡格西装外套短裤套装",
+   "brand": "Five Plus",
+   "type": "two-piece set",
+   "price_usd": 55,
+   "tag_price_rmb": 1598,
+   "condition": "NWT",
+   "size": "XS/S",
+   "features_en": "Two-piece suit set in a coffee glen plaid with fine gold lurex threads woven in. Blazer: notched lapels, two black buttons, two flap pockets, beige lining, and a gold Mickey sorcerer-hat brooch (still in its bag, pinned at the chest - listed as an included accessory on the certificate). Shorts: matching high-waisted pleated shorts with a wide fabric belt and a small detachable belt pouch (both listed as included accessories). Five Plus x Disney Fantasia collaboration labels.",
+   "features_zh": "咖啡格纹西装加短裤套装（Five Plus 与迪士尼幻想曲联名）：西装翻领、两颗黑扣、翻盖口袋、米色里衬，金色米奇魔法帽胸针单独袋装别在胸前；短裤同格纹高腰款，配同布腰带和可拆腰包。",
+   "composition_en": "Face: 100% polyester (excluding lurex); blazer lining: 52% polyester, 48% viscose; shorts pocket cloth: 100% polyester",
+   "composition_zh": "面料：100%聚酯纤维（金银丝除外）；西装里料：52%聚酯纤维、48%粘纤；短裤兜布：100%聚酯纤维",
+   "measurements": "top bust 92cm (36.2in); shorts waist 68cm (26.8in) - her note '92,68' read per the set convention (top bust + bottom waist), 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围92cm；短裤腰围68cm（她注：92,68，按套装惯例读）；衣长/裤长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Five Plus x Disney Fantasia Coffee Plaid Blazer and Shorts Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET49_model_grid.webp",
+     "r2_key": "clothes/SET49_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET49_top_front.jpg",
+     "r2_key": "clothes/SET49_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET49_bottom_front.jpg",
+     "r2_key": "clothes/SET49_bottom_front.jpg"
+    },
+    {
+     "role": "tag_blazer",
+     "url": "/clothes/img/SET49_tag_blazer.jpg",
+     "r2_key": "clothes/SET49_tag_blazer.jpg"
+    },
+    {
+     "role": "tag_shorts",
+     "url": "/clothes/img/SET49_tag_shorts.jpg",
+     "r2_key": "clothes/SET49_tag_shorts.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-50",
+   "kind": "clothes",
+   "sort": 649,
+   "index": "SET-50",
+   "name_en": "MARIA LUISA Cream Tweed Jacket and Skirt Set with Crest Buttons",
+   "name_zh": "MARIA LUISA 米白粗花呢小香风外套半裙套装",
+   "brand": "MARIA LUISA",
+   "type": "two-piece set",
+   "price_usd": 137,
+   "tag_price_rmb": 4899,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Cream tweed two-piece set with fine gold flecks in the weave. Jacket: collarless round neckline with frayed fringe trim, two columns of large silver-white enamel crest buttons down the front, four patch pockets with frayed edges and crest buttons, frayed trim at the cuffs and hem, ivory lining. Skirt: matching A-line mini skirt with a frayed waistband, six crest buttons in two columns at the front and diagonal side pockets.",
+   "features_zh": "奶油色花呢套装（织有细金线）：外套无领圆领、流苏边、两列银白珐琅徽章扣、四个流苏贴袋、象牙白里衬；半裙同面料A字短裙，流苏腰头、六颗徽章扣双列、斜插袋。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 94cm (37.0in); skirt waist 66cm (26.0in) - her note '94,66' read per the set convention (top bust + skirt waist), 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围94cm；裙腰66cm（她注：94,66，按套装惯例读）；衣长/裙长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "MARIA LUISA Cream Tweed Jacket and Skirt Set with Crest Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET50_model_grid.webp",
+     "r2_key": "clothes/SET50_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET50_top_front.jpg",
+     "r2_key": "clothes/SET50_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET50_skirt_front.jpg",
+     "r2_key": "clothes/SET50_skirt_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/SET50_tag.jpg",
+     "r2_key": "clothes/SET50_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-51",
+   "kind": "clothes",
+   "sort": 650,
+   "index": "SET-51",
+   "name_en": "Grey Knit Cat Face Cardigan and Midi Skirt Set",
+   "name_zh": "灰色猫咪提花针织开衫半裙套装",
+   "brand": null,
+   "type": "two-piece set",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Heather grey knit two-piece set with an allover intarsia of cat faces (tuxedo, orange and Siamese-style cats) and black paw prints. Cardigan: layered collar - a white scalloped eyelet-lace collar over a dark grey pointed collar - with thin dark ribbon ties at the neck, five grey buttons, ribbed hem and cuffs. Skirt: matching knit midi skirt with an elastic ribbed waistband, a faux button placket down the front and a ribbed hem.",
+   "features_zh": "灰色针织猫咪套装：开衫满身猫脸提花和黑色爪印，双层领（白色蕾丝领叠深灰尖领）配细带、五颗灰扣；半裙同图案针织中裙，松紧罗纹腰、前排假扣。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 90cm (35.4in), stretches to ~120cm; skirt waist 64cm (25.2in), elastic to ~80cm - her note '90拉120,64拉80', 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围90cm（弹至约120cm）；裙腰64cm（弹至约80cm）（她注：90拉120,64拉80）；衣长/裙长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "Grey Knit Cat Face Cardigan and Midi Skirt Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET51_model_grid.webp",
+     "r2_key": "clothes/SET51_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET51_top_front.jpg",
+     "r2_key": "clothes/SET51_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET51_skirt_front.jpg",
+     "r2_key": "clothes/SET51_skirt_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-52",
+   "kind": "clothes",
+   "sort": 651,
+   "index": "SET-52",
+   "name_en": "ONE MORE Beige Tweed Cropped Jacket and Shorts Set",
+   "name_zh": "文墨 ONE MORE 米咖粗花呢短外套短裤套装",
+   "brand": "ONE MORE",
+   "type": "two-piece set",
+   "price_usd": 55,
+   "tag_price_rmb": 629,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Beige and white tweed two-piece set. Jacket: cropped open-front style with a deep V neckline, long lantern sleeves with buttoned cuffs, ivory lining, ONE MORE neck label. Shorts: matching high-waisted tweed shorts with front pleats, a fabric-covered waist button and side pockets.",
+   "features_zh": "米咖粗花呢套装：短款开襟外套，深V领、灯笼长袖带袖口扣、米色里衬；短裤同面料高腰款，前褶、包布腰扣、斜插袋。",
+   "composition_en": "Shorts: face 94.4% polyester (incl. resin membrane fiber), 5.6% other fibers; lining 100% polyester. Jacket composition not on its tag.",
+   "composition_zh": "短裤：面料94.4%聚酯纤维（含聚酯薄膜纤维）、5.6%其他纤维，里布100%聚酯纤维；外套成分吊牌未载",
+   "measurements": "top bust 126cm (49.6in); shorts waist 68cm (26.8in) - her note '126,68，套装', 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围126cm；短裤腰围68cm（她注：126,68，套装）；衣长/裤长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "ONE MORE Beige Tweed Cropped Jacket and Shorts Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET52_model_grid.webp",
+     "r2_key": "clothes/SET52_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET52_top_front.jpg",
+     "r2_key": "clothes/SET52_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET52_bottom_front.jpg",
+     "r2_key": "clothes/SET52_bottom_front.jpg"
+    },
+    {
+     "role": "tag_shorts",
+     "url": "/clothes/img/SET52_tag_shorts.jpg",
+     "r2_key": "clothes/SET52_tag_shorts.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-53",
+   "kind": "clothes",
+   "sort": 652,
+   "index": "SET-53",
+   "name_en": "E.LAND Brown Plaid Tweed Blazer and Pleated Skirt Set",
+   "name_zh": "E·LAND 衣恋 棕格粗花呢西装百褶裙套装",
+   "brand": "E.LAND",
+   "type": "two-piece set",
+   "price_usd": 59,
+   "tag_price_rmb": 1996,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Cream, beige, black and brown plaid tweed two-piece set. Blazer: notched lapels with ivory piping trim along the lapels, front edges, pocket welts and cuffs, three dark buttons, four welt pockets, ivory satin lining. Skirt: matching plaid pleated mini skirt. E.LAND tags on both pieces.",
+   "features_zh": "棕格粗花呢套装：西装翻领、门襟、口袋沿和袖口镶米白滚边，三颗深色扣、四个嵌线口袋、米色缎面里衬；半裙同格纹百褶短裙。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 100cm (39.4in); skirt waist 66cm (26.0in) - her note '100,66' read per the set convention, 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围100cm；裙腰66cm（她注：100,66，按套装惯例读）；衣长/裙长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "E.LAND Brown Plaid Tweed Blazer and Pleated Skirt Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET53_model_grid.webp",
+     "r2_key": "clothes/SET53_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET53_top_front.jpg",
+     "r2_key": "clothes/SET53_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET53_skirt_front.jpg",
+     "r2_key": "clothes/SET53_skirt_front.jpg"
+    },
+    {
+     "role": "tag_blazer",
+     "url": "/clothes/img/SET53_tag_blazer.jpg",
+     "r2_key": "clothes/SET53_tag_blazer.jpg"
+    },
+    {
+     "role": "tag_skirt",
+     "url": "/clothes/img/SET53_tag_skirt.jpg",
+     "r2_key": "clothes/SET53_tag_skirt.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-54",
+   "kind": "clothes",
+   "sort": 653,
+   "index": "SET-54",
+   "name_en": "E.LAND Brown Glen Plaid Blazer and Trousers Set",
+   "name_zh": "E·LAND 衣恋 棕色细格纹西装长裤套装",
+   "brand": "E.LAND",
+   "type": "two-piece set",
+   "price_usd": 59,
+   "tag_price_rmb": 1996,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Beige, brown and black fine glen plaid two-piece suit set. Blazer: notched lapels, two horn-tone buttons, flap pockets, light blue satin lining. Trousers: matching straight-leg plaid trousers with a button waistband and side pockets. E.LAND tags on both pieces. Distinct from SET-53 (different style family 12H4M, smooth plaid, trousers).",
+   "features_zh": "棕色细格纹套装：西装翻领、两颗牛角扣、翻盖口袋、浅蓝缎面里衬；长裤同格纹直筒款，纽扣腰头、斜插袋。",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 90cm (35.4in); trousers waist 68cm (26.8in) - her note '90,68' read per the set convention, 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围90cm；裤腰68cm（她注：90,68，按套装惯例读）；衣长/裤长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "E.LAND Brown Glen Plaid Blazer and Trousers Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET54_model_grid.webp",
+     "r2_key": "clothes/SET54_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET54_top_front.jpg",
+     "r2_key": "clothes/SET54_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET54_bottom_front.jpg",
+     "r2_key": "clothes/SET54_bottom_front.jpg"
+    },
+    {
+     "role": "tag_blazer",
+     "url": "/clothes/img/SET54_tag_blazer.jpg",
+     "r2_key": "clothes/SET54_tag_blazer.jpg"
+    },
+    {
+     "role": "tag_pants",
+     "url": "/clothes/img/SET54_tag_pants.jpg",
+     "r2_key": "clothes/SET54_tag_pants.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
   }
  ]
 }
