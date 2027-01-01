@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "counts": {
-  "clothes": 547,
+  "clothes": 612,
   "jewelry": 22,
-  "total": 569
+  "total": 634
  },
  "items": [
   {
@@ -15,7 +15,7 @@
    "name_zh": "羊毛长款大衣",
    "brand": "PRICH",
    "type": "coat",
-   "price_usd": 59,
+   "price_usd": 67,
    "tag_price_rmb": 2380,
    "condition": "NWT",
    "size": "S (160/84A)",
@@ -179,7 +179,7 @@
    "name_zh": "粉色西装外套",
    "brand": "E.LAND",
    "type": "coat",
-   "price_usd": 39,
+   "price_usd": 42,
    "tag_price_rmb": 1498,
    "condition": "NWT",
    "size": "M (165/88A)",
@@ -231,7 +231,7 @@
    "name_zh": "粉色羊毛大衣",
    "brand": "E.LAND",
    "type": "coat",
-   "price_usd": 49,
+   "price_usd": 69,
    "tag_price_rmb": 1998,
    "condition": "NWT",
    "size": "S (160/84A)",
@@ -343,7 +343,7 @@
    "name_zh": "黑色羊毛大衣",
    "brand": "Maria Luisa",
    "type": "coat",
-   "price_usd": 79,
+   "price_usd": 167,
    "tag_price_rmb": 5999,
    "condition": "NWT",
    "size": "S (160/84A)",
@@ -505,7 +505,7 @@
    "name_zh": "酒红粗花呢棉服",
    "brand": "LOVES VTIMEN",
    "type": "coat",
-   "price_usd": 79,
+   "price_usd": 112,
    "tag_price_rmb": 3999,
    "condition": "NWT",
    "size": "S",
@@ -564,7 +564,7 @@
    "name_zh": "条纹针织毛衣",
    "brand": "ZHI SHU",
    "type": "sweater",
-   "price_usd": 28,
+   "price_usd": 48,
    "tag_price_rmb": 1699,
    "condition": "NWT",
    "size": "F (free size)",
@@ -708,7 +708,7 @@
    "name_zh": "珠片套头衫",
    "brand": "ONE MORE",
    "type": "sweater",
-   "price_usd": 28,
+   "price_usd": 31,
    "tag_price_rmb": 1099,
    "condition": "NWT",
    "size": "XS (155/80A)",
@@ -1354,7 +1354,7 @@
    "name_zh": "米色长款特厚羽绒服",
    "brand": "La Chapelle",
    "type": "down coat",
-   "price_usd": 79,
+   "price_usd": 87,
    "tag_price_rmb": 3099,
    "condition": "NWT",
    "size": "S",
@@ -28540,6 +28540,3076 @@
      "role": "tag_pants",
      "url": "/clothes/img/SET54_tag_pants.jpg",
      "r2_key": "clothes/SET54_tag_pants.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-85",
+   "kind": "clothes",
+   "sort": 654,
+   "index": "TOP-85",
+   "name_en": "JCTTALY JCTTALY Black Sweatshirt Top with Tweed Shawl Collar and Frog Closures",
+   "name_zh": "JCTTALY 太古里JCTTALY黑色卫衣上衣（粗花呢大翻领+盘扣）",
+   "brand": "JCTTALY",
+   "type": "sweatshirt top with tweed collar and frog closures",
+   "price_usd": 56,
+   "tag_price_rmb": 1999,
+   "condition": "NWT",
+   "size": "L (no size legible on the photographed tag - size L per her sweatshirt rule)",
+   "features_en": "JCTTALY Black Sweatshirt Top with Tweed Shawl Collar and Frog Closures",
+   "features_zh": "太古里JCTTALY黑色卫衣上衣（粗花呢大翻领+盘扣）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 92cm (36.2in); length 56cm (22.0in) - her note '92,56', 2026-12-31",
+   "measurements_zh": "胸围92cm；衣长56cm（她注：92,56）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "sweatshirt top with tweed collar and frog closures",
+    "JCTTALY JCTTALY Black Sweatshirt Top with Tweed Shawl Collar and Frog Closures"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP85_model_grid.webp",
+     "r2_key": "clothes/TOP85_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP85_front.jpg",
+     "r2_key": "clothes/TOP85_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP85_tag.jpg",
+     "r2_key": "clothes/TOP85_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-86",
+   "kind": "clothes",
+   "sort": 655,
+   "index": "TOP-86",
+   "name_en": "COCO AMONI COCO AMONI Black Faux-Layered Butterfly Sweatshirt with Tweed Panel and Fuzzy Collar",
+   "name_zh": "COCO AMONI COCO AMONI黑色假两件蝴蝶卫衣（粗花呢拼接+毛领，加绒）",
+   "brand": "COCO AMONI",
+   "type": "faux-layered fleece-lined sweatshirt",
+   "price_usd": 72,
+   "tag_price_rmb": 2580,
+   "condition": "NWT",
+   "size": "L (per certificate)",
+   "features_en": "COCO AMONI Black Faux-Layered Butterfly Sweatshirt with Tweed Panel and Fuzzy Collar",
+   "features_zh": "COCO AMONI黑色假两件蝴蝶卫衣（粗花呢拼接+毛领，加绒）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 110cm (43.3in); length 57cm (22.4in) - her note '110,57', 2026-12-31",
+   "measurements_zh": "胸围110cm；衣长57cm（她注：110,57）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-layered fleece-lined sweatshirt",
+    "COCO AMONI COCO AMONI Black Faux-Layered Butterfly Sweatshirt with Tweed Panel and Fuzzy Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP86_model_grid.webp",
+     "r2_key": "clothes/TOP86_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP86_front.jpg",
+     "r2_key": "clothes/TOP86_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP86_tag.jpg",
+     "r2_key": "clothes/TOP86_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-87",
+   "kind": "clothes",
+   "sort": 656,
+   "index": "TOP-87",
+   "name_en": "COCO COCO Black Faux-Layered Fireworks Sweatshirt with Burgundy Collar and Organza Lantern Sleeves",
+   "name_zh": "COCO COCO黑色假两件烟花刺绣卫衣（酒红领+纱灯笼袖）",
+   "brand": "COCO",
+   "type": "faux-layered sweatshirt with fireworks embroidery",
+   "price_usd": 72,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (no size photographed - size L per her sweatshirt rule)",
+   "features_en": "COCO Black Faux-Layered Fireworks Sweatshirt with Burgundy Collar and Organza Lantern Sleeves",
+   "features_zh": "COCO黑色假两件烟花刺绣卫衣（酒红领+纱灯笼袖）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 114cm (44.9in); length 63cm (24.8in) - her note 'coco, 114,63', 2026-12-31",
+   "measurements_zh": "胸围114cm；衣长63cm（她注：coco，114,63）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-layered sweatshirt with fireworks embroidery",
+    "COCO COCO Black Faux-Layered Fireworks Sweatshirt with Burgundy Collar and Organza Lantern Sleeves"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP87_model_grid.webp",
+     "r2_key": "clothes/TOP87_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP87_front.jpg",
+     "r2_key": "clothes/TOP87_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-88",
+   "kind": "clothes",
+   "sort": 657,
+   "index": "TOP-88",
+   "name_en": "buluxiong Buluxiong Heather Grey Bear Crest Hoodie",
+   "name_zh": "buluxiong buluxiong花灰小熊徽章刺绣连帽卫衣",
+   "brand": "buluxiong",
+   "type": "hoodie with bear crest embroidery",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (no size photographed - size L per her hoodie rule)",
+   "features_en": "buluxiong Heather Grey Bear Crest Hoodie",
+   "features_zh": "buluxiong花灰小熊徽章刺绣连帽卫衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 120cm (47.2in); length 57cm (22.4in) - her note '纯棉, 120,57', 2026-12-31",
+   "measurements_zh": "胸围120cm；衣长57cm（她注：纯棉，120,57）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "hoodie with bear crest embroidery",
+    "buluxiong Buluxiong Heather Grey Bear Crest Hoodie"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP88_model_grid.webp",
+     "r2_key": "clothes/TOP88_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP88_front.jpg",
+     "r2_key": "clothes/TOP88_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP88_label.jpg",
+     "r2_key": "clothes/TOP88_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-89",
+   "kind": "clothes",
+   "sort": 658,
+   "index": "TOP-89",
+   "name_en": "MEIYIGUI MEIYIGUI Olive Green Bunny Applique Faux-Layered Sweatshirt",
+   "name_zh": "MEIYIGUI 美依瑰橄榄绿兔子贴布假两件卫衣",
+   "brand": "MEIYIGUI",
+   "type": "faux-layered sweatshirt with bunny applique",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "L (per neck size label 'Ladys L')",
+   "features_en": "MEIYIGUI Olive Green Bunny Applique Faux-Layered Sweatshirt",
+   "features_zh": "美依瑰橄榄绿兔子贴布假两件卫衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 114cm (44.9in); length 67cm (26.4in) - her note '114,67', 2026-12-31",
+   "measurements_zh": "胸围114cm；衣长67cm（她注：114,67）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-layered sweatshirt with bunny applique",
+    "MEIYIGUI MEIYIGUI Olive Green Bunny Applique Faux-Layered Sweatshirt"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP89_model_grid.webp",
+     "r2_key": "clothes/TOP89_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP89_front.jpg",
+     "r2_key": "clothes/TOP89_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP89_tag.jpg",
+     "r2_key": "clothes/TOP89_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-90",
+   "kind": "clothes",
+   "sort": 659,
+   "index": "TOP-90",
+   "name_en": "Butter Yellow Sequin M Hoodie with Kangaroo Pocket",
+   "name_zh": "奶黄亮片M字母长款连帽卫衣",
+   "brand": null,
+   "type": "longline hoodie with sequin letter applique",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (no size photographed - size L per her hoodie rule)",
+   "features_en": "Butter Yellow Sequin M Hoodie with Kangaroo Pocket",
+   "features_zh": "奶黄亮片M字母长款连帽卫衣",
+   "composition_en": null,
+   "composition_zh": "成分：65%棉、35%聚酯纤维——水洗标",
+   "measurements": "bust 116cm (45.7in); length 62cm (24.4in) - her note '116,62', 2026-12-31",
+   "measurements_zh": "胸围116cm；衣长62cm（她注：116,62）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "longline hoodie with sequin letter applique",
+    "Butter Yellow Sequin M Hoodie with Kangaroo Pocket"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP90_model_grid.webp",
+     "r2_key": "clothes/TOP90_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP90_front.jpg",
+     "r2_key": "clothes/TOP90_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP90_label.jpg",
+     "r2_key": "clothes/TOP90_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-91",
+   "kind": "clothes",
+   "sort": 660,
+   "index": "TOP-91",
+   "name_en": "Heather Grey Identity-V Hoodie with Kangaroo Pocket",
+   "name_zh": "花灰Identity-V字母连帽卫衣",
+   "brand": null,
+   "type": "hoodie with chest lettering",
+   "price_usd": 22,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (no size photographed - size L per her hoodie rule)",
+   "features_en": "Heather Grey Identity-V Hoodie with Kangaroo Pocket",
+   "features_zh": "花灰Identity-V字母连帽卫衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 104cm (40.9in); length 62cm (24.4in) - her note '104,62', 2026-12-31",
+   "measurements_zh": "胸围104cm；衣长62cm（她注：104,62）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "hoodie with chest lettering",
+    "Heather Grey Identity-V Hoodie with Kangaroo Pocket"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP91_model_grid.webp",
+     "r2_key": "clothes/TOP91_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP91_front.jpg",
+     "r2_key": "clothes/TOP91_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-92",
+   "kind": "clothes",
+   "sort": 661,
+   "index": "TOP-92",
+   "name_en": "Lagogo Lagogo x MashiMaro Orange-Red Bunny Hoodie",
+   "name_zh": "Lagogo Lagogo×MashiMaro桔红流氓兔连帽卫衣",
+   "brand": "Lagogo",
+   "type": "hoodie with character embroidery",
+   "price_usd": 25,
+   "tag_price_rmb": 499,
+   "condition": "NWT",
+   "size": "S (155/80A, per certificate)",
+   "features_en": "Lagogo x MashiMaro Orange-Red Bunny Hoodie",
+   "features_zh": "Lagogo×MashiMaro桔红流氓兔连帽卫衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 112cm (44.1in); length 61cm (24.0in) - her note '112,61', 2026-12-31",
+   "measurements_zh": "胸围112cm；衣长61cm（她注：112,61）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "hoodie with character embroidery",
+    "Lagogo Lagogo x MashiMaro Orange-Red Bunny Hoodie"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP92_model_grid.webp",
+     "r2_key": "clothes/TOP92_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP92_front.jpg",
+     "r2_key": "clothes/TOP92_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP92_tag.jpg",
+     "r2_key": "clothes/TOP92_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-56",
+   "kind": "clothes",
+   "sort": 662,
+   "index": "SET-56",
+   "name_en": "ONE MORE ONE MORE x Disney Lion King Simba Plaid Shirt Jacket and Skirt Set",
+   "name_zh": "ONE MORE ONE MORE文墨×迪士尼狮子王辛巴格纹衬衫外套+半裙套装",
+   "brand": "ONE MORE",
+   "type": "two-piece set (plaid shirt jacket + mini skirt), Disney collaboration",
+   "price_usd": 55,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (per woven size label)",
+   "features_en": "ONE MORE x Disney Lion King Simba Plaid Shirt Jacket and Skirt Set",
+   "features_zh": "ONE MORE文墨×迪士尼狮子王辛巴格纹衬衫外套+半裙套装",
+   "composition_en": null,
+   "composition_zh": "复合面料面布：57.3%聚酯纤维、22.5%棉、9.8%再生纤维素纤维、6.3%腈纶、2.9%其他纤维、1.2%绵羊毛（涂层除外）；基布100%聚酯纤维；里布100%聚酯纤维（标下缘略裁切，按可读记录）",
+   "measurements": "top bust 104cm (40.9in); skirt waist 68cm (26.8in) - her corrected note '104,68', 2026-12-31 (her first note '52,68' was a typo, corrected by her)",
+   "measurements_zh": "上衣胸围104cm；裙腰围68cm（她更正：104,68；先前的52,68是她写错了，2026-12-31）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "two-piece set (plaid shirt jacket + mini skirt), Disney collaboration",
+    "ONE MORE ONE MORE x Disney Lion King Simba Plaid Shirt Jacket and Skirt Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET56_model_grid.webp",
+     "r2_key": "clothes/SET56_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET56_top_front.jpg",
+     "r2_key": "clothes/SET56_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET56_bottom_front.jpg",
+     "r2_key": "clothes/SET56_bottom_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/SET56_label.jpg",
+     "r2_key": "clothes/SET56_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-37",
+   "kind": "clothes",
+   "sort": 663,
+   "index": "JK-37",
+   "name_en": "Ivory fuzzy cashmere cardigan: round collarless neckline, hidden front placket, two horizontal sheer bands with tiny black stars across the chest, waist and sleeves, two vertical slit pockets, and an ornate navy-and-gold brocade lining showing at the neck",
+   "name_zh": "象牙白羊绒开衫：圆领无领口，暗门襟，胸前、腰间和袖子有两道透织小黑星横带，两个竖插袋，领口露藏蓝金纹锦缎里衬",
+   "brand": null,
+   "type": "cashmere cardigan",
+   "price_usd": 45,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Ivory fuzzy cashmere cardigan: round collarless neckline, hidden front placket, two horizontal sheer bands with tiny black stars across the chest, waist and sleeves, two vertical slit pockets, and an ornate navy-and-gold brocade lining showing at the neck",
+   "features_zh": "象牙白羊绒开衫：圆领无领口，暗门襟，胸前、腰间和袖子有两道透织小黑星横带，两个竖插袋，领口露藏蓝金纹锦缎里衬",
+   "composition_en": "Cashmere (per her note)",
+   "composition_zh": "羊绒（她注）",
+   "measurements": "her note '羊绒,90,52': bust 90cm (35.4in); length 52cm (20.5in)",
+   "measurements_zh": "她注：羊绒，90,52——胸围90cm；衣长52cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cashmere cardigan",
+    "Ivory fuzzy cashmere cardigan: round collarless neckline, hidden front placket, two horizontal sheer bands with tiny black stars across the chest, waist and sleeves, two vertical slit pockets, and an ornate navy-and-gold brocade lining showing at the neck"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK37_model_grid.webp",
+     "r2_key": "clothes/JK37_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK37_front.jpg",
+     "r2_key": "clothes/JK37_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-38",
+   "kind": "clothes",
+   "sort": 664,
+   "index": "JK-38",
+   "name_en": "Raimi Cream ivory cropped tweed-style jacket: round collarless neckline with silver braid trim along the edges, placket, hem and cuffs, three gold-tone buttons and two patch pockets with braided trim",
+   "name_zh": "Raimi 奶油白短款粗花呢风外套：圆领无领口，银色编织滚边（领口、门襟、下摆、袖口），三颗金扣，两个编织边贴袋",
+   "brand": "Raimi",
+   "type": "cropped tweed jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Cream ivory cropped tweed-style jacket: round collarless neckline with silver braid trim along the edges, placket, hem and cuffs, three gold-tone buttons and two patch pockets with braided trim",
+   "features_zh": "奶油白短款粗花呢风外套：圆领无领口，银色编织滚边（领口、门襟、下摆、袖口），三颗金扣，两个编织边贴袋",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '92,40,s': bust 92cm (36.2in); length 40cm (15.7in); size S",
+   "measurements_zh": "她注：92,40,s——胸围92cm；衣长40cm；S码",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped tweed jacket",
+    "Raimi Cream ivory cropped tweed-style jacket: round collarless neckline with silver braid trim along the edges, placket, hem and cuffs, three gold-tone buttons and two patch pockets with braided trim"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK38_model_grid.webp",
+     "r2_key": "clothes/JK38_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK38_front.jpg",
+     "r2_key": "clothes/JK38_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-39",
+   "kind": "clothes",
+   "sort": 665,
+   "index": "JK-39",
+   "name_en": "Black and white tweed jacket with dark denim trim: denim point collar, button placket, hem band and cuffs, two denim flap pockets with cream rope-braid edging, and gold-tone buttons throughout",
+   "name_zh": "黑白粗花呢外套配深色牛仔拼接：牛仔尖领、门襟、下摆和袖口，两个牛仔翻盖袋带米白绳编滚边，全身金色扣",
+   "brand": null,
+   "type": "tweed jacket with denim trim",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Black and white tweed jacket with dark denim trim: denim point collar, button placket, hem band and cuffs, two denim flap pockets with cream rope-braid edging, and gold-tone buttons throughout",
+   "features_zh": "黑白粗花呢外套配深色牛仔拼接：牛仔尖领、门襟、下摆和袖口，两个牛仔翻盖袋带米白绳编滚边，全身金色扣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '100,55': bust 100cm (39.4in); length 55cm (21.7in)",
+   "measurements_zh": "她注：100,55——胸围100cm；衣长55cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "tweed jacket with denim trim",
+    "Black and white tweed jacket with dark denim trim: denim point collar, button placket, hem band and cuffs, two denim flap pockets with cream rope-braid edging, and gold-tone buttons throughout"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK39_model_grid.webp",
+     "r2_key": "clothes/JK39_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK39_front.jpg",
+     "r2_key": "clothes/JK39_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-40",
+   "kind": "clothes",
+   "sort": 666,
+   "index": "JK-40",
+   "name_en": "Black leather-look jacket: point collar, white contrast topstitching throughout, antique brass-tone buttons, two flap chest pockets and buttoned cuffs (leather-look finish; composition is polyester per her note - never market as genuine leather)",
+   "name_zh": "黑色皮感外套：尖领，全身白色撞色明线，古铜色扣子，两个翻盖胸袋，袖口带扣（皮感面料，成分聚酯纤维，不冒充真皮）",
+   "brand": null,
+   "type": "leather-look jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Black leather-look jacket: point collar, white contrast topstitching throughout, antique brass-tone buttons, two flap chest pockets and buttoned cuffs (leather-look finish; composition is polyester per her note - never market as genuine leather)",
+   "features_zh": "黑色皮感外套：尖领，全身白色撞色明线，古铜色扣子，两个翻盖胸袋，袖口带扣（皮感面料，成分聚酯纤维，不冒充真皮）",
+   "composition_en": "Polyester (per her note)",
+   "composition_zh": "聚酯纤维（她注）",
+   "measurements": "her note '100,52': bust 100cm (39.4in); length 52cm (20.5in)",
+   "measurements_zh": "她注：100,52——胸围100cm；衣长52cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "leather-look jacket",
+    "Black leather-look jacket: point collar, white contrast topstitching throughout, antique brass-tone buttons, two flap chest pockets and buttoned cuffs (leather-look finish; composition is polyester per her note - never market as genuine leather)"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK40_model_grid.webp",
+     "r2_key": "clothes/JK40_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK40_front.jpg",
+     "r2_key": "clothes/JK40_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-41",
+   "kind": "clothes",
+   "sort": 667,
+   "index": "JK-41",
+   "name_en": "Dark chocolate brown wool jacket: V-neck collarless opening, wide cream satin band trim along the placket, hem and cuffs, silver crest buttons in a double-breasted arrangement, and two flap pockets",
+   "name_zh": "深咖色羊毛外套：V领无领口，门襟、下摆和袖口宽米白缎面镶边，银色徽章扣双排排列，两个翻盖袋",
+   "brand": null,
+   "type": "wool jacket",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Dark chocolate brown wool jacket: V-neck collarless opening, wide cream satin band trim along the placket, hem and cuffs, silver crest buttons in a double-breasted arrangement, and two flap pockets",
+   "features_zh": "深咖色羊毛外套：V领无领口，门襟、下摆和袖口宽米白缎面镶边，银色徽章扣双排排列，两个翻盖袋",
+   "composition_en": "Superfine sheep wool 92.8%, cashmere 7.2% (care tag; the tag misprints cashmere as CHSHMERE)",
+   "composition_zh": "超细绵羊毛92.8%、山羊绒7.2%（洗标；标上cashmere印作CHSHMERE）",
+   "measurements": "her note '98,49': bust 98cm (38.6in); length 49cm (19.3in)",
+   "measurements_zh": "她注：98,49——胸围98cm；衣长49cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "wool jacket",
+    "Dark chocolate brown wool jacket: V-neck collarless opening, wide cream satin band trim along the placket, hem and cuffs, silver crest buttons in a double-breasted arrangement, and two flap pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK41_model_grid.webp",
+     "r2_key": "clothes/JK41_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK41_front.jpg",
+     "r2_key": "clothes/JK41_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/JK41_tag.jpg",
+     "r2_key": "clothes/JK41_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-42",
+   "kind": "clothes",
+   "sort": 668,
+   "index": "JK-42",
+   "name_en": "zks Cream ivory cropped Chinese-style jacket: point collar, four pearl-beaded frog-knot closures down the front, a crinkled vertical-stripe jacquard texture and gentle puff shoulders",
+   "name_zh": "zks 奶油白短款新中式外套：尖领，前襟四对珍珠盘扣，竖纹肌理提花，微泡泡肩",
+   "brand": "zks",
+   "type": "cropped Chinese-style jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (per her note)",
+   "features_en": "Cream ivory cropped Chinese-style jacket: point collar, four pearl-beaded frog-knot closures down the front, a crinkled vertical-stripe jacquard texture and gentle puff shoulders",
+   "features_zh": "奶油白短款新中式外套：尖领，前襟四对珍珠盘扣，竖纹肌理提花，微泡泡肩",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note 'zks, s, 86,39': bust 86cm (33.9in); length 39cm (15.4in); size S",
+   "measurements_zh": "她注：zks，s码，86,39——胸围86cm；衣长39cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped Chinese-style jacket",
+    "zks Cream ivory cropped Chinese-style jacket: point collar, four pearl-beaded frog-knot closures down the front, a crinkled vertical-stripe jacquard texture and gentle puff shoulders"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK42_model_grid.webp",
+     "r2_key": "clothes/JK42_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK42_front.jpg",
+     "r2_key": "clothes/JK42_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-131",
+   "kind": "clothes",
+   "sort": 669,
+   "index": 131,
+   "name_en": "Z·LR Grey glen-plaid long blazer coat with multicolor flecks: notched lapels, a single button, large curved flap pockets at the hips and a fully lined body",
+   "name_zh": "Z·LR 灰色威尔士格纹长款西装外套（带彩色点纱）：驳领、单扣、胯部大弧形翻盖袋、全里衬",
+   "brand": "Z·LR",
+   "type": "long blazer coat",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Grey glen-plaid long blazer coat with multicolor flecks: notched lapels, a single button, large curved flap pockets at the hips and a fully lined body",
+   "features_zh": "灰色威尔士格纹长款西装外套（带彩色点纱）：驳领、单扣、胯部大弧形翻盖袋、全里衬",
+   "composition_en": "Shell 65% polyester, 33% viscose, 2% spandex; trim 100% polyester (care label; shell percentage partly legible, read as 65%)",
+   "composition_zh": "面料：65%聚酯纤维、33%粘胶、2%氨纶；配料：100%聚酯纤维（洗标；面料百分比部分模糊，按65%记）",
+   "measurements": "her note '84,80': bust 84cm (33.1in); length 80cm (31.5in)",
+   "measurements_zh": "她注：84,80——胸围84cm；衣长80cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "long blazer coat",
+    "Z·LR Grey glen-plaid long blazer coat with multicolor flecks: notched lapels, a single button, large curved flap pockets at the hips and a fully lined body"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C131_model_grid.webp",
+     "r2_key": "clothes/C131_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C131_front.jpg",
+     "r2_key": "clothes/C131_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/C131_label.jpg",
+     "r2_key": "clothes/C131_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-132",
+   "kind": "clothes",
+   "sort": 670,
+   "index": 132,
+   "name_en": "LAGOGO COLLECTION Beige grey-camel long blazer: notched lapels, double-breasted tortoiseshell buttons, three-quarter sleeves with plaid turn-up cuffs, flap pockets and a small LAGOGO STYLE label on the left pocket",
+   "name_zh": "LAGOGO COLLECTION 灰驼色长款西装外套：驳领，双排玳瑁扣，七分袖带格纹翻边袖口，翻盖袋，左袋有 LAGOGO STYLE 小标",
+   "brand": "LAGOGO COLLECTION",
+   "type": "long blazer",
+   "price_usd": 39,
+   "tag_price_rmb": 699,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Beige grey-camel long blazer: notched lapels, double-breasted tortoiseshell buttons, three-quarter sleeves with plaid turn-up cuffs, flap pockets and a small LAGOGO STYLE label on the left pocket",
+   "features_zh": "灰驼色长款西装外套：驳领，双排玳瑁扣，七分袖带格纹翻边袖口，翻盖袋，左袋有 LAGOGO STYLE 小标",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '84,68': bust 84cm (33.1in); length 68cm (26.8in)",
+   "measurements_zh": "她注：84,68——胸围84cm；衣长68cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "long blazer",
+    "LAGOGO COLLECTION Beige grey-camel long blazer: notched lapels, double-breasted tortoiseshell buttons, three-quarter sleeves with plaid turn-up cuffs, flap pockets and a small LAGOGO STYLE label on the left pocket"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C132_model_grid.webp",
+     "r2_key": "clothes/C132_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C132_front.jpg",
+     "r2_key": "clothes/C132_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C132_tag.jpg",
+     "r2_key": "clothes/C132_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-133",
+   "kind": "clothes",
+   "sort": 671,
+   "index": 133,
+   "name_en": "ONE MORE Charcoal grey long blazer: notched lapels, two large cream buttons, a small horizontal chest strap detail, pleats falling from the chest and a blush-pink lining",
+   "name_zh": "ONE MORE 炭灰色长款西装外套：驳领，两颗大米白扣，胸前小横袢，胸下压褶，藕粉色里衬",
+   "brand": "ONE MORE",
+   "type": "long blazer",
+   "price_usd": 59,
+   "tag_price_rmb": 1499,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Charcoal grey long blazer: notched lapels, two large cream buttons, a small horizontal chest strap detail, pleats falling from the chest and a blush-pink lining",
+   "features_zh": "炭灰色长款西装外套：驳领，两颗大米白扣，胸前小横袢，胸下压褶，藕粉色里衬",
+   "composition_en": "Shell 69.2% polyester, 28.5% viscose, 2.3% spandex; lining 100% polyester (certificate)",
+   "composition_zh": "面料：69.2%聚酯纤维、28.5%粘纤、2.3%氨纶；里布：100%聚酯纤维（合格证）",
+   "measurements": "her note '102,73': bust 102cm (40.2in); length 73cm (28.7in)",
+   "measurements_zh": "她注：102,73——胸围102cm；衣长73cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "long blazer",
+    "ONE MORE Charcoal grey long blazer: notched lapels, two large cream buttons, a small horizontal chest strap detail, pleats falling from the chest and a blush-pink lining"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C133_model_grid.webp",
+     "r2_key": "clothes/C133_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C133_front.jpg",
+     "r2_key": "clothes/C133_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C133_tag.jpg",
+     "r2_key": "clothes/C133_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-134",
+   "kind": "clothes",
+   "sort": 672,
+   "index": 134,
+   "name_en": "La Chapelle Indigo blue long blazer: notched lapels, a single button, a welt chest pocket, flap hip pockets and buttoned cuffs",
+   "name_zh": "La Chapelle 靛蓝色长款西装外套：驳领、单扣、胸前嵌线袋、翻盖袋、袖口带扣",
+   "brand": "La Chapelle",
+   "type": "long blazer",
+   "price_usd": 35,
+   "tag_price_rmb": 599,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Indigo blue long blazer: notched lapels, a single button, a welt chest pocket, flap hip pockets and buttoned cuffs",
+   "features_zh": "靛蓝色长款西装外套：驳领、单扣、胸前嵌线袋、翻盖袋、袖口带扣",
+   "composition_en": "Face layer 62.7% polyester, 32.4% viscose, 4.9% spandex; base layer 100% polyester; lining 100% polyester (certificate)",
+   "composition_zh": "面料：面层62.7%聚酯纤维、32.4%粘纤、4.9%氨纶；底层100%聚酯纤维；里布100%聚酯纤维（合格证）",
+   "measurements": "her note '90,72': bust 90cm (35.4in); length 72cm (28.3in)",
+   "measurements_zh": "她注：90,72——胸围90cm；衣长72cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "long blazer",
+    "La Chapelle Indigo blue long blazer: notched lapels, a single button, a welt chest pocket, flap hip pockets and buttoned cuffs"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C134_model_grid.webp",
+     "r2_key": "clothes/C134_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C134_front.jpg",
+     "r2_key": "clothes/C134_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C134_tag.jpg",
+     "r2_key": "clothes/C134_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "T-30",
+   "kind": "clothes",
+   "sort": 673,
+   "index": "T-30",
+   "name_en": "Olive khaki short trench coat: wide notched lapels, double-breasted matte buttons, a drawstring waist, shoulder epaulettes, buckled cuff straps and slanted welt pockets",
+   "name_zh": "橄榄卡其短款风衣：大驳领、双排哑光扣、抽绳收腰、肩袢、袖口扣袢、斜插袋",
+   "brand": null,
+   "type": "short trench coat",
+   "price_usd": 45,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "XL",
+   "features_en": "Olive khaki short trench coat: wide notched lapels, double-breasted matte buttons, a drawstring waist, shoulder epaulettes, buckled cuff straps and slanted welt pockets",
+   "features_zh": "橄榄卡其短款风衣：大驳领、双排哑光扣、抽绳收腰、肩袢、袖口扣袢、斜插袋",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note 'xl,100,58': bust 100cm (39.4in); length 58cm (22.8in); size XL",
+   "measurements_zh": "她注：xl，100,58——胸围100cm；衣长58cm；XL码",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "short trench coat",
+    "Olive khaki short trench coat: wide notched lapels, double-breasted matte buttons, a drawstring waist, shoulder epaulettes, buckled cuff straps and slanted welt pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/T30_model_grid.webp",
+     "r2_key": "clothes/T30_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/T30_front.jpg",
+     "r2_key": "clothes/T30_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-135",
+   "kind": "clothes",
+   "sort": 674,
+   "index": 135,
+   "name_en": "糖宝 Grey glen-plaid double-breasted blazer: notched lapels, two patch pockets, a buttoned welt chest pocket and three-button cuffs",
+   "name_zh": "糖宝 灰色威尔士格纹双排扣西装：驳领、两个贴袋、带扣的嵌线胸袋、袖口三颗扣",
+   "brand": "糖宝",
+   "type": "double-breasted blazer",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Grey glen-plaid double-breasted blazer: notched lapels, two patch pockets, a buttoned welt chest pocket and three-button cuffs",
+   "features_zh": "灰色威尔士格纹双排扣西装：驳领、两个贴袋、带扣的嵌线胸袋、袖口三颗扣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note 'tangbao, m, 92,70': bust 92cm (36.2in); length 70cm (27.6in); size M",
+   "measurements_zh": "她注：糖宝，m，92,70——胸围92cm；衣长70cm；M码",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "double-breasted blazer",
+    "糖宝 Grey glen-plaid double-breasted blazer: notched lapels, two patch pockets, a buttoned welt chest pocket and three-button cuffs"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C135_model_grid.webp",
+     "r2_key": "clothes/C135_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C135_front.jpg",
+     "r2_key": "clothes/C135_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "D-201",
+   "kind": "clothes",
+   "sort": 675,
+   "index": "D-201",
+   "name_en": "ROEM Mint green sleeveless wool dress: round neckline, scattered beaded flower appliques, two small bows at the drop waist, a flared skirt and a back zip",
+   "name_zh": "ROEM 薄荷绿无袖羊毛连衣裙：圆领，全身散布钉珠小花，低腰处两个小蝴蝶结，伞摆，后拉链",
+   "brand": "ROEM",
+   "type": "sleeveless wool dress",
+   "price_usd": 49,
+   "tag_price_rmb": 1380,
+   "condition": "NWT",
+   "size": "M (160/84A)",
+   "features_en": "Mint green sleeveless wool dress: round neckline, scattered beaded flower appliques, two small bows at the drop waist, a flared skirt and a back zip",
+   "features_zh": "薄荷绿无袖羊毛连衣裙：圆领，全身散布钉珠小花，低腰处两个小蝴蝶结，伞摆，后拉链",
+   "composition_en": "Shell 80.1% wool, 19.9% nylon; lining 100% polyester (tag)",
+   "composition_zh": "面料：80.1%羊毛、19.9%锦纶；里料：100%聚酯纤维（吊牌）",
+   "measurements": "same style and size as D-60 per her note ('和之前一件同款同码'); measurements carried from D-60: bust 84cm (33.1in); length 75cm (29.5in)",
+   "measurements_zh": "她注：和之前一件同款同码——即 D-60（粉色同款）的薄荷绿配色；尺寸沿用 D-60：胸围84cm、裙长75cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "sleeveless wool dress",
+    "ROEM Mint green sleeveless wool dress: round neckline, scattered beaded flower appliques, two small bows at the drop waist, a flared skirt and a back zip"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/D201_model_grid.webp",
+     "r2_key": "clothes/D201_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/D201_front.jpg",
+     "r2_key": "clothes/D201_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/D201_tag.jpg",
+     "r2_key": "clothes/D201_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-43",
+   "kind": "clothes",
+   "sort": 676,
+   "index": "JK-43",
+   "name_en": "Sage green faux-leather moto jacket: shirt collar, an asymmetric front zip, lace-up panels at the waist and cuffs with silver eyelets, and zip pockets (faux leather - never market as genuine leather)",
+   "name_zh": "鼠尾草绿仿皮机车夹克：衬衫领、斜拉链、腰侧和袖口绑带交叉设计配银色气眼、拉链口袋（仿皮，不按真皮宣传）",
+   "brand": null,
+   "type": "faux-leather moto jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Sage green faux-leather moto jacket: shirt collar, an asymmetric front zip, lace-up panels at the waist and cuffs with silver eyelets, and zip pockets (faux leather - never market as genuine leather)",
+   "features_zh": "鼠尾草绿仿皮机车夹克：衬衫领、斜拉链、腰侧和袖口绑带交叉设计配银色气眼、拉链口袋（仿皮，不按真皮宣传）",
+   "composition_en": "Fabric 65% PU, 35% polyester; lining 100% polyester (care label)",
+   "composition_zh": "面料：65% PU、35%聚酯纤维；里料：100%聚酯纤维（洗标）",
+   "measurements": "her note '96,54': bust 96cm (37.8in); length 54cm (21.3in)",
+   "measurements_zh": "她注：96,54——胸围96cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-leather moto jacket",
+    "Sage green faux-leather moto jacket: shirt collar, an asymmetric front zip, lace-up panels at the waist and cuffs with silver eyelets, and zip pockets (faux leather - never market as genuine leather)"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK43_model_grid.webp",
+     "r2_key": "clothes/JK43_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK43_front.jpg",
+     "r2_key": "clothes/JK43_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/JK43_label.jpg",
+     "r2_key": "clothes/JK43_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-136",
+   "kind": "clothes",
+   "sort": 677,
+   "index": 136,
+   "name_en": "LAGOGO COLLECTION Beige, black and rust-orange plaid long shirt jacket: shirt collar, button front, two flap chest pockets, side pockets, a small brand patch at the hip and a curved hem",
+   "name_zh": "LAGOGO COLLECTION 米黑橙格纹长款衬衫式外套：衬衫领、单排扣、两个翻盖胸袋、侧袋、腰侧小标牌、弧形下摆",
+   "brand": "LAGOGO COLLECTION",
+   "type": "long plaid shirt jacket",
+   "price_usd": 45,
+   "tag_price_rmb": 899,
+   "condition": "NWT",
+   "size": "S",
+   "features_en": "Beige, black and rust-orange plaid long shirt jacket: shirt collar, button front, two flap chest pockets, side pockets, a small brand patch at the hip and a curved hem",
+   "features_zh": "米黑橙格纹长款衬衫式外套：衬衫领、单排扣、两个翻盖胸袋、侧袋、腰侧小标牌、弧形下摆",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '112,78': bust 112cm (44.1in); length 78cm (30.7in)",
+   "measurements_zh": "她注：112,78——胸围112cm；衣长78cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "long plaid shirt jacket",
+    "LAGOGO COLLECTION Beige, black and rust-orange plaid long shirt jacket: shirt collar, button front, two flap chest pockets, side pockets, a small brand patch at the hip and a curved hem"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C136_model_grid.webp",
+     "r2_key": "clothes/C136_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C136_front.jpg",
+     "r2_key": "clothes/C136_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C136_tag.jpg",
+     "r2_key": "clothes/C136_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-55",
+   "kind": "clothes",
+   "sort": 678,
+   "index": "SET-55",
+   "name_en": "QIKEXIAHUA QIKEXIAHUA Sage Wool-Blend Cropped Jacket and Midi Skirt Set",
+   "name_zh": "QIKEXIAHUA QIKEXIAHUA 灰绿羊毛混纺短外套中长裙套装（花呢拼接）",
+   "brand": "QIKEXIAHUA",
+   "type": "wool-blend cropped jacket and midi skirt set with tweed trim",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "XS (jacket neck label; skirt size not separately photographed)",
+   "features_en": "QIKEXIAHUA Sage Wool-Blend Cropped Jacket and Midi Skirt Set",
+   "features_zh": "QIKEXIAHUA 灰绿羊毛混纺短外套中长裙套装（花呢拼接）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "top bust 86cm (33.9in); skirt waist 60cm (23.6in) - her note '86,60' read per the set convention, 2026-12-30; lengths not given",
+   "measurements_zh": "上衣胸围86cm；裙腰60cm（她注：86,60，按套装惯例读）；衣长/裙长未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "wool-blend cropped jacket and midi skirt set with tweed trim",
+    "QIKEXIAHUA QIKEXIAHUA Sage Wool-Blend Cropped Jacket and Midi Skirt Set"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET55_model_grid.webp",
+     "r2_key": "clothes/SET55_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET55_top_front.jpg",
+     "r2_key": "clothes/SET55_top_front.jpg"
+    },
+    {
+     "role": "skirt_front",
+     "url": "/clothes/img/SET55_skirt_front.jpg",
+     "r2_key": "clothes/SET55_skirt_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/SET55_label.jpg",
+     "r2_key": "clothes/SET55_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-66",
+   "kind": "clothes",
+   "sort": 679,
+   "index": "TOP-66",
+   "name_en": "Beige Pure Wool Wrap Cardigan Top with Lace Mock-Neck Layer",
+   "name_zh": "米色纯羊毛斜襟蕾丝假两件针织上衣",
+   "brand": null,
+   "type": "faux-two-piece wrap cardigan knit top",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Beige Pure Wool Wrap Cardigan Top with Lace Mock-Neck Layer",
+   "features_zh": "米色纯羊毛斜襟蕾丝假两件针织上衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 86cm (33.9in), knit stretches to about 120cm (47.2in); length 52cm (20.5in) - her note '纯羊毛86拉120,52', 2026-12-30",
+   "measurements_zh": "胸围86cm，可拉伸至约120cm；衣长52cm（她注：纯羊毛86拉120,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-two-piece wrap cardigan knit top",
+    "Beige Pure Wool Wrap Cardigan Top with Lace Mock-Neck Layer"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP66_model_grid.webp",
+     "r2_key": "clothes/TOP66_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP66_front.jpg",
+     "r2_key": "clothes/TOP66_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-67",
+   "kind": "clothes",
+   "sort": 680,
+   "index": "TOP-67",
+   "name_en": "Oatmeal Mock-Neck Knit Top with Diagonal Seam and Hem Slit",
+   "name_zh": "燕麦米半高领斜线开衩针织上衣",
+   "brand": null,
+   "type": "mock-neck knit top",
+   "price_usd": 20,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Oatmeal Mock-Neck Knit Top with Diagonal Seam and Hem Slit Note: the model photo shows the camel colorway of this same style; this piece is the lighter oatmeal color shown in the real photos.",
+   "features_zh": "燕麦米半高领斜线开衩针织上衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 90cm (35.4in), knit stretches to about 110cm (43.3in); length 50cm (19.7in) - same as TOP-58, per her word '尺寸也一样' 2026-12-30",
+   "measurements_zh": "胸围90cm，可拉伸至约110cm；衣长50cm（她说与 TOP-58 尺寸一样，2026-12-30）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "mock-neck knit top",
+    "Oatmeal Mock-Neck Knit Top with Diagonal Seam and Hem Slit"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP67_model_grid.webp",
+     "r2_key": "clothes/TOP67_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP67_front.jpg",
+     "r2_key": "clothes/TOP67_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-68",
+   "kind": "clothes",
+   "sort": 681,
+   "index": "TOP-68",
+   "name_en": "Charcoal Grey Cable-Knit Mock-Neck Sweater",
+   "name_zh": "深灰绞花半高领毛衣",
+   "brand": null,
+   "type": "cable-knit mock-neck sweater",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "F (free size, per care label 号型 F)",
+   "features_en": "Charcoal Grey Cable-Knit Mock-Neck Sweater",
+   "features_zh": "深灰绞花半高领毛衣",
+   "composition_en": null,
+   "composition_zh": "面料：35%羊毛、20%腈纶、45%聚酯纤维（水洗标）",
+   "measurements": "bust 84cm (33.1in), knit stretches to about 110cm (43.3in); length 54cm (21.3in) - her note '84拉110,54', 2026-12-30",
+   "measurements_zh": "胸围84cm，可拉伸至约110cm；衣长54cm（她注：84拉110,54）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cable-knit mock-neck sweater",
+    "Charcoal Grey Cable-Knit Mock-Neck Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP68_model_grid.webp",
+     "r2_key": "clothes/TOP68_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP68_front.jpg",
+     "r2_key": "clothes/TOP68_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP68_label.jpg",
+     "r2_key": "clothes/TOP68_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-69",
+   "kind": "clothes",
+   "sort": 682,
+   "index": "TOP-69",
+   "name_en": "Cream Off-Shoulder Knit Top with Silver Ring Bow Collar",
+   "name_zh": "米白一字肩银环蝴蝶结针织上衣",
+   "brand": null,
+   "type": "off-shoulder knit top with ring detail",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Cream Off-Shoulder Knit Top with Silver Ring Bow Collar",
+   "features_zh": "米白一字肩银环蝴蝶结针织上衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 86cm (33.9in), knit stretches to about 110cm (43.3in); length 54cm (21.3in) - her note '86拉110,54', 2026-12-30",
+   "measurements_zh": "胸围86cm，可拉伸至约110cm；衣长54cm（她注：86拉110,54）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "off-shoulder knit top with ring detail",
+    "Cream Off-Shoulder Knit Top with Silver Ring Bow Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP69_model_grid.webp",
+     "r2_key": "clothes/TOP69_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP69_front.jpg",
+     "r2_key": "clothes/TOP69_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-70",
+   "kind": "clothes",
+   "sort": 683,
+   "index": "TOP-70",
+   "name_en": "Dusty Pink V-Neck Lace-Trim Lurex Knit Sweater",
+   "name_zh": "豆沙粉V领蕾丝边金丝针织衫",
+   "brand": null,
+   "type": "V-neck lace-trim lurex knit sweater",
+   "price_usd": 25,
+   "tag_price_rmb": 699,
+   "condition": "NWT",
+   "size": "S (155/80A, per certificate)",
+   "features_en": "Dusty Pink V-Neck Lace-Trim Lurex Knit Sweater",
+   "features_zh": "豆沙粉V领蕾丝边金丝针织衫",
+   "composition_en": null,
+   "composition_zh": "面料：55%粘纤、27.8%聚酯纤维（含聚酯薄膜纤维）、17.2%锦纶（花边、罗纹除外）",
+   "measurements": "bust 84cm (33.1in), knit stretches to about 110cm (43.3in); length 52cm (20.5in) - her note '84拉110,52', 2026-12-30",
+   "measurements_zh": "胸围84cm，可拉伸至约110cm；衣长52cm（她注：84拉110,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "V-neck lace-trim lurex knit sweater",
+    "Dusty Pink V-Neck Lace-Trim Lurex Knit Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP70_model_grid.webp",
+     "r2_key": "clothes/TOP70_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP70_front.jpg",
+     "r2_key": "clothes/TOP70_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP70_tag.jpg",
+     "r2_key": "clothes/TOP70_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-71",
+   "kind": "clothes",
+   "sort": 684,
+   "index": "TOP-71",
+   "name_en": "Black Knit Zip-Up Hoodie Cardigan with Cream Drawstrings",
+   "name_zh": "黑色针织拉链连帽开衫（米白抽绳）",
+   "brand": null,
+   "type": "knit zip-up hoodie cardigan",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "L (no size photographed - size L per her hoodie rule)",
+   "features_en": "Black Knit Zip-Up Hoodie Cardigan with Cream Drawstrings",
+   "features_zh": "黑色针织拉链连帽开衫（米白抽绳）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 98cm (38.6in), knit stretches to about 120cm (47.2in); length 52cm (20.5in) - her note '98拉120,52', 2026-12-30",
+   "measurements_zh": "胸围98cm，可拉伸至约120cm；衣长52cm（她注：98拉120,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "knit zip-up hoodie cardigan",
+    "Black Knit Zip-Up Hoodie Cardigan with Cream Drawstrings"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP71_model_grid.webp",
+     "r2_key": "clothes/TOP71_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP71_front.jpg",
+     "r2_key": "clothes/TOP71_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-72",
+   "kind": "clothes",
+   "sort": 685,
+   "index": "TOP-72",
+   "name_en": "Black Ribbed Knit Top with Notched Stand Collar",
+   "name_zh": "黑色罗纹针织上衣（小立领V口）",
+   "brand": null,
+   "type": "ribbed knit top with notched stand collar",
+   "price_usd": 20,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Black Ribbed Knit Top with Notched Stand Collar",
+   "features_zh": "黑色罗纹针织上衣（小立领V口）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 104cm (40.9in), knit stretches to about 140cm (55.1in); length 58cm (22.8in) - her note '104拉140,58', 2026-12-30",
+   "measurements_zh": "胸围104cm，可拉伸至约140cm；衣长58cm（她注：104拉140,58）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "ribbed knit top with notched stand collar",
+    "Black Ribbed Knit Top with Notched Stand Collar"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP72_model_grid.webp",
+     "r2_key": "clothes/TOP72_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP72_front.jpg",
+     "r2_key": "clothes/TOP72_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-73",
+   "kind": "clothes",
+   "sort": 686,
+   "index": "TOP-73",
+   "name_en": "潮依 Chaoyi Blush Pink Fuzzy Sequin-Speck Turtleneck Sweater",
+   "name_zh": "潮依 潮依浅粉毛绒亮片高领毛衣",
+   "brand": "潮依",
+   "type": "fuzzy turtleneck sweater with sequin specks",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Chaoyi Blush Pink Fuzzy Sequin-Speck Turtleneck Sweater",
+   "features_zh": "潮依浅粉毛绒亮片高领毛衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 80cm (31.5in), knit stretches to about 130cm (51.2in); length 58cm (22.8in) - her note '潮依80拉130,58', 2026-12-30",
+   "measurements_zh": "胸围80cm，可拉伸至约130cm；衣长58cm（她注：潮依，80拉130,58）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy turtleneck sweater with sequin specks",
+    "潮依 Chaoyi Blush Pink Fuzzy Sequin-Speck Turtleneck Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP73_model_grid.webp",
+     "r2_key": "clothes/TOP73_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP73_front.jpg",
+     "r2_key": "clothes/TOP73_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-74",
+   "kind": "clothes",
+   "sort": 687,
+   "index": "TOP-74",
+   "name_en": "Lilac Fuzzy V-Neck Sweater with Pearl Trim, Camellia Brooch and Scarf Panel",
+   "name_zh": "浅紫毛绒V领珍珠边毛衣（山茶花胸针+飘带）",
+   "brand": null,
+   "type": "fuzzy V-neck sweater with pearl trim and scarf panel",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Lilac Fuzzy V-Neck Sweater with Pearl Trim, Camellia Brooch and Scarf Panel",
+   "features_zh": "浅紫毛绒V领珍珠边毛衣（山茶花胸针+飘带）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 104cm (40.9in), knit stretches to about 130cm (51.2in); length 54cm (21.3in) - her note '104拉130,54', 2026-12-30",
+   "measurements_zh": "胸围104cm，可拉伸至约130cm；衣长54cm（她注：104拉130,54）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy V-neck sweater with pearl trim and scarf panel",
+    "Lilac Fuzzy V-Neck Sweater with Pearl Trim, Camellia Brooch and Scarf Panel"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP74_model_grid.webp",
+     "r2_key": "clothes/TOP74_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP74_front.jpg",
+     "r2_key": "clothes/TOP74_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-75",
+   "kind": "clothes",
+   "sort": 688,
+   "index": "TOP-75",
+   "name_en": "Slate Blue Fuzzy Eyelash-Knit Crew-Neck Sweater",
+   "name_zh": "蓝灰色毛绒圆领毛衣",
+   "brand": null,
+   "type": "fuzzy eyelash-knit crew sweater",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Slate Blue Fuzzy Eyelash-Knit Crew-Neck Sweater",
+   "features_zh": "蓝灰色毛绒圆领毛衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), knit stretches to about 120cm (47.2in); length 60cm (23.6in) - her note '100拉120,60', 2026-12-30",
+   "measurements_zh": "胸围100cm，可拉伸至约120cm；衣长60cm（她注：100拉120,60）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy eyelash-knit crew sweater",
+    "Slate Blue Fuzzy Eyelash-Knit Crew-Neck Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP75_model_grid.webp",
+     "r2_key": "clothes/TOP75_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP75_front.jpg",
+     "r2_key": "clothes/TOP75_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-76",
+   "kind": "clothes",
+   "sort": 689,
+   "index": "TOP-76",
+   "name_en": "Rust Brown Fuzzy Keyhole Sweater with Twist-Front Drape",
+   "name_zh": "锈棕色毛绒镂空扭结毛衣",
+   "brand": null,
+   "type": "fuzzy keyhole sweater with twist drape",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Rust Brown Fuzzy Keyhole Sweater with Twist-Front Drape",
+   "features_zh": "锈棕色毛绒镂空扭结毛衣",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 106cm (41.7in), knit stretches to about 130cm (51.2in); length 55cm (21.7in) - her note '106拉130,55', 2026-12-30",
+   "measurements_zh": "胸围106cm，可拉伸至约130cm；衣长55cm（她注：106拉130,55）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy keyhole sweater with twist drape",
+    "Rust Brown Fuzzy Keyhole Sweater with Twist-Front Drape"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP76_model_grid.webp",
+     "r2_key": "clothes/TOP76_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP76_front.jpg",
+     "r2_key": "clothes/TOP76_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-77",
+   "kind": "clothes",
+   "sort": 690,
+   "index": "TOP-77",
+   "name_en": "Damudi Damudi Black Braided-Trim Knit Cardigan with Crest Buttons",
+   "name_zh": "Damudi Damudi黑色编织滚边针织开衫（徽章扣）",
+   "brand": "Damudi",
+   "type": "tweed-style knit cardigan with braided trim",
+   "price_usd": 69,
+   "tag_price_rmb": 2399,
+   "condition": "NWT",
+   "size": "S (no size on the tag - size S per her rule)",
+   "features_en": "Damudi Black Braided-Trim Knit Cardigan with Crest Buttons",
+   "features_zh": "Damudi黑色编织滚边针织开衫（徽章扣）",
+   "composition_en": null,
+   "composition_zh": "面料：47.5%羊毛、26.8%腈纶、25.7%锦纶（吊牌）",
+   "measurements": "bust 104cm (40.9in), knit stretches to about 130cm (51.2in); length 52cm (20.5in) - her note '104拉130,52', 2026-12-30",
+   "measurements_zh": "胸围104cm，可拉伸至约130cm；衣长52cm（她注：104拉130,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "tweed-style knit cardigan with braided trim",
+    "Damudi Damudi Black Braided-Trim Knit Cardigan with Crest Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP77_model_grid.webp",
+     "r2_key": "clothes/TOP77_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP77_front.jpg",
+     "r2_key": "clothes/TOP77_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP77_tag.jpg",
+     "r2_key": "clothes/TOP77_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-78",
+   "kind": "clothes",
+   "sort": 691,
+   "index": "TOP-78",
+   "name_en": "Pale Aqua Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons",
+   "name_zh": "浅水蓝毛绒开衫（黑缎带蝴蝶结+珍珠扣）",
+   "brand": null,
+   "type": "fuzzy cardigan with ribbon bow and pearl buttons",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Pale Aqua Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons",
+   "features_zh": "浅水蓝毛绒开衫（黑缎带蝴蝶结+珍珠扣）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 90cm (35.4in), knit stretches to about 110cm (43.3in); length 50cm (19.7in) - her note '90拉110,50', 2026-12-30",
+   "measurements_zh": "胸围90cm，可拉伸至约110cm；衣长50cm（她注：90拉110,50）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy cardigan with ribbon bow and pearl buttons",
+    "Pale Aqua Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP78_model_grid.webp",
+     "r2_key": "clothes/TOP78_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP78_front.jpg",
+     "r2_key": "clothes/TOP78_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-79",
+   "kind": "clothes",
+   "sort": 692,
+   "index": "TOP-79",
+   "name_en": "Cream Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons",
+   "name_zh": "奶白色毛绒开衫（黑缎带蝴蝶结+珍珠扣）",
+   "brand": null,
+   "type": "fuzzy cardigan with ribbon bow and pearl buttons",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S - same style and size as TOP-78 per her note '同款同码' 2026-12-30",
+   "features_en": "Cream Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons",
+   "features_zh": "奶白色毛绒开衫（黑缎带蝴蝶结+珍珠扣）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "same as TOP-78 per her note: bust 90cm (35.4in), knit stretches to about 110cm (43.3in); length 50cm (19.7in)",
+   "measurements_zh": "与 TOP-78 同款同码：胸围90cm，可拉伸至约110cm；衣长50cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy cardigan with ribbon bow and pearl buttons",
+    "Cream Fuzzy Cardigan with Black Ribbon Bow and Pearl Buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP79_model_grid.webp",
+     "r2_key": "clothes/TOP79_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP79_front.jpg",
+     "r2_key": "clothes/TOP79_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-80",
+   "kind": "clothes",
+   "sort": 693,
+   "index": "TOP-80",
+   "name_en": "Cream Fuzzy Sailor-Collar Cardigan with Pearl Trim and Neck Tie",
+   "name_zh": "奶白毛绒海军领开衫（珍珠边+领带飘带）",
+   "brand": null,
+   "type": "fuzzy sailor-collar cardigan with pearl trim and neck tie",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Cream Fuzzy Sailor-Collar Cardigan with Pearl Trim and Neck Tie",
+   "features_zh": "奶白毛绒海军领开衫（珍珠边+领带飘带）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in), knit stretches to about 120cm (47.2in); length 52cm (20.5in) - her note '100拉120,52', 2026-12-30",
+   "measurements_zh": "胸围100cm，可拉伸至约120cm；衣长52cm（她注：100拉120,52）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy sailor-collar cardigan with pearl trim and neck tie",
+    "Cream Fuzzy Sailor-Collar Cardigan with Pearl Trim and Neck Tie"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP80_model_grid.webp",
+     "r2_key": "clothes/TOP80_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP80_front.jpg",
+     "r2_key": "clothes/TOP80_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-81",
+   "kind": "clothes",
+   "sort": 694,
+   "index": "TOP-81",
+   "name_en": "Chocolate Brown Poncho Sweater with Buttoned Wrap Collar and Fringe Hem",
+   "name_zh": "巧克力棕斗篷式毛衣（斜襟扣大翻领+流苏下摆）",
+   "brand": null,
+   "type": "poncho sweater with wrap collar and fringe hem",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule; relaxed poncho fit)",
+   "features_en": "Chocolate Brown Poncho Sweater with Buttoned Wrap Collar and Fringe Hem",
+   "features_zh": "巧克力棕斗篷式毛衣（斜襟扣大翻领+流苏下摆）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in); length 56cm (22.0in, body above the fringe) - her note '100,56', 2026-12-30",
+   "measurements_zh": "胸围100cm；衣长56cm（不含流苏；她注：100,56）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "poncho sweater with wrap collar and fringe hem",
+    "Chocolate Brown Poncho Sweater with Buttoned Wrap Collar and Fringe Hem"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP81_model_grid.webp",
+     "r2_key": "clothes/TOP81_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP81_front.jpg",
+     "r2_key": "clothes/TOP81_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-82",
+   "kind": "clothes",
+   "sort": 695,
+   "index": "TOP-82",
+   "name_en": "Ivory Ribbed Mock-Neck Knit Top",
+   "name_zh": "象牙白罗纹半高领针织打底衫",
+   "brand": null,
+   "type": "ribbed mock-neck knit top",
+   "price_usd": 20,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule)",
+   "features_en": "Ivory Ribbed Mock-Neck Knit Top",
+   "features_zh": "象牙白罗纹半高领针织打底衫",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 74cm (29.1in), fine rib knit stretches to about 120cm (47.2in); length 65cm (25.6in) - her note '74拉120,65', 2026-12-30",
+   "measurements_zh": "胸围74cm，可拉伸至约120cm；衣长65cm（她注：74拉120,65）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "ribbed mock-neck knit top",
+    "Ivory Ribbed Mock-Neck Knit Top"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP82_model_grid.webp",
+     "r2_key": "clothes/TOP82_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP82_front.jpg",
+     "r2_key": "clothes/TOP82_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-83",
+   "kind": "clothes",
+   "sort": 696,
+   "index": "TOP-83",
+   "name_en": "Dusty Rose Fuzzy Diamond-Lattice Sweater",
+   "name_zh": "豆沙玫瑰粉毛绒菱格毛衣",
+   "brand": null,
+   "type": "fuzzy argyle lattice sweater",
+   "price_usd": 25,
+   "tag_price_rmb": 419,
+   "condition": "NWT",
+   "size": "M (160/84A, per care label)",
+   "features_en": "Dusty Rose Fuzzy Diamond-Lattice Sweater",
+   "features_zh": "豆沙玫瑰粉毛绒菱格毛衣",
+   "composition_en": null,
+   "composition_zh": "成分：锦纶53.4%、聚酯纤维45.6%、聚酯薄膜纤维1%（罗纹除外）——水洗标",
+   "measurements": "bust 116cm (45.7in); length 65cm (25.6in) - her note '116,65', 2026-12-30",
+   "measurements_zh": "胸围116cm；衣长65cm（她注：116,65）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy argyle lattice sweater",
+    "Dusty Rose Fuzzy Diamond-Lattice Sweater"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP83_model_grid.webp",
+     "r2_key": "clothes/TOP83_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP83_front.jpg",
+     "r2_key": "clothes/TOP83_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP83_label.jpg",
+     "r2_key": "clothes/TOP83_label.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/TOP83_tag.jpg",
+     "r2_key": "clothes/TOP83_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-84",
+   "kind": "clothes",
+   "sort": 697,
+   "index": "TOP-84",
+   "name_en": "Beige Poncho Sweater with Buttoned Wrap Collar and Fringe Hem",
+   "name_zh": "米色斗篷式毛衣（斜襟扣大翻领+流苏下摆）",
+   "brand": null,
+   "type": "poncho sweater with wrap collar and fringe hem",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S (no size photographed - size S per her rule; relaxed poncho fit)",
+   "features_en": "Beige Poncho Sweater with Buttoned Wrap Collar and Fringe Hem",
+   "features_zh": "米色斗篷式毛衣（斜襟扣大翻领+流苏下摆）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "bust 100cm (39.4in); length 60cm (23.6in) - her note '100,60，跟81同款', 2026-12-30 (TOP-81 was recorded 100/56; this one is 60 as she gave it)",
+   "measurements_zh": "胸围100cm；衣长60cm（她注：100,60，跟81同款）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "poncho sweater with wrap collar and fringe hem",
+    "Beige Poncho Sweater with Buttoned Wrap Collar and Fringe Hem"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP84_model_grid.webp",
+     "r2_key": "clothes/TOP84_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP84_front.jpg",
+     "r2_key": "clothes/TOP84_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-57",
+   "kind": "clothes",
+   "sort": 698,
+   "index": "SET-57",
+   "name_en": "yiaimei Black washed-denim two-piece set: sleeveless vest top with round neckline, white contrast stitching, four pearl-style gold buttons, two chest patch pockets and cream lace trim bands at the hem; matching high-waisted wide-leg denim trousers with front pleats, slant pockets, matching pearl-style button and cream lace trim at the wide cuffs",
+   "name_zh": "yiaimei 黑色水洗牛仔两件套：无袖马甲上衣，圆领、白色撞色明线、四颗珍珠感金扣、两个胸前贴袋、下摆米色蕾丝花边；配套高腰阔腿牛仔长裤，前褶、斜插袋、同款珍珠感纽扣、宽裤脚米色蕾丝花边",
+   "brand": "yiaimei",
+   "type": "two-piece set (denim vest top + wide-leg trousers)",
+   "price_usd": 55,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Black washed-denim two-piece set: sleeveless vest top with round neckline, white contrast stitching, four pearl-style gold buttons, two chest patch pockets and cream lace trim bands at the hem; matching high-waisted wide-leg denim trousers with front pleats, slant pockets, matching pearl-style button and cream lace trim at the wide cuffs",
+   "features_zh": "黑色水洗牛仔两件套：无袖马甲上衣，圆领、白色撞色明线、四颗珍珠感金扣、两个胸前贴袋、下摆米色蕾丝花边；配套高腰阔腿牛仔长裤，前褶、斜插袋、同款珍珠感纽扣、宽裤脚米色蕾丝花边",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '100,32拉74': top bust 100cm (39.4in); pants waist recorded verbatim - tentatively read as flat half-width 32cm (about 64cm / 25.2in around) stretching to about 74cm (29.1in); lengths not given - waist reading TO CONFIRM",
+   "measurements_zh": "她注：100,32拉74——上衣胸围100cm；裤腰围按原话记，暂读作平铺32cm（围约64cm）可拉到约74cm；长度未给；腰围读法待确认",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "two-piece set (denim vest top + wide-leg trousers)",
+    "yiaimei Black washed-denim two-piece set: sleeveless vest top with round neckline, white contrast stitching, four pearl-style gold buttons, two chest patch pockets and cream lace trim bands at the hem; matching high-waisted wide-leg denim trousers with front pleats, slant pockets, matching pearl-style button and cream lace trim at the wide cuffs"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET57_model_grid.webp",
+     "r2_key": "clothes/SET57_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET57_top_front.jpg",
+     "r2_key": "clothes/SET57_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET57_bottom_front.jpg",
+     "r2_key": "clothes/SET57_bottom_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-58",
+   "kind": "clothes",
+   "sort": 699,
+   "index": "SET-58",
+   "name_en": "POLOUSASP Light lilac two-piece sweatsuit set: snap-button cardigan-style top with raglan sleeves, round collarless neckline, curved inset pockets, small embroidered polo-player logo at left chest and a small brown faux-leather side tab; matching wide-leg sweatpants with elastic drawstring waist, pintuck front seams, side pockets and the same small logo embroidered at the left hip",
+   "name_zh": "POLOUSASP 浅紫色卫衣两件套：按扣开衫式上衣，插肩袖、圆领无领口、弧形插袋、左胸小马球手刺绣标、侧边小块棕色仿皮标；配套阔腿卫裤，松紧抽绳腰、前中缝压线、斜插袋、左胯同款小标刺绣",
+   "brand": "POLOUSASP",
+   "type": "two-piece sweatsuit set (snap-button top + wide-leg sweatpants)",
+   "price_usd": 45,
+   "tag_price_rmb": 999,
+   "condition": "NWT",
+   "size": "M",
+   "features_en": "Light lilac two-piece sweatsuit set: snap-button cardigan-style top with raglan sleeves, round collarless neckline, curved inset pockets, small embroidered polo-player logo at left chest and a small brown faux-leather side tab; matching wide-leg sweatpants with elastic drawstring waist, pintuck front seams, side pockets and the same small logo embroidered at the left hip",
+   "features_zh": "浅紫色卫衣两件套：按扣开衫式上衣，插肩袖、圆领无领口、弧形插袋、左胸小马球手刺绣标、侧边小块棕色仿皮标；配套阔腿卫裤，松紧抽绳腰、前中缝压线、斜插袋、左胯同款小标刺绣",
+   "composition_en": "Outer 55% cotton, 45% polyester; base 100% polyester (certificate)",
+   "composition_zh": "表：55%棉、45%涤；底：100%涤（合格证）",
+   "measurements": "her note '110,64拉80': top bust 110cm (43.3in); pants waist 64cm (25.2in), elastic to about 80cm (31.5in); lengths not given",
+   "measurements_zh": "她注：110,64拉80——上衣胸围110cm；裤腰围64cm，可拉到约80cm；长度未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "two-piece sweatsuit set (snap-button top + wide-leg sweatpants)",
+    "POLOUSASP Light lilac two-piece sweatsuit set: snap-button cardigan-style top with raglan sleeves, round collarless neckline, curved inset pockets, small embroidered polo-player logo at left chest and a small brown faux-leather side tab; matching wide-leg sweatpants with elastic drawstring waist, pintuck front seams, side pockets and the same small logo embroidered at the left hip"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET58_model_grid.webp",
+     "r2_key": "clothes/SET58_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET58_top_front.jpg",
+     "r2_key": "clothes/SET58_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET58_bottom_front.jpg",
+     "r2_key": "clothes/SET58_bottom_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/SET58_tag.jpg",
+     "r2_key": "clothes/SET58_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-59",
+   "kind": "clothes",
+   "sort": 700,
+   "index": "SET-59",
+   "name_en": "E·LAND Red, grey and black plaid two-piece suit set. Blazer: notched lapels, single tortoiseshell button, two flap pockets, small metal logo bar on the left pocket, black lining. Skirt: matching plaid A-line mini skirt with a faux tortoiseshell-button placket down one side",
+   "name_zh": "E·LAND 红灰黑格纹西装两件套。上衣：平驳领、单颗玳瑁扣、两个翻盖口袋、左袋小金属标、黑色里衬。裙子：同格纹 A 版短裙，一侧装饰性玳瑁排扣",
+   "brand": "E·LAND",
+   "type": "two-piece set (blazer + skirt)",
+   "price_usd": 59,
+   "tag_price_rmb": 1896,
+   "condition": "NWT",
+   "size": "S (blazer 160/84A; skirt 160/66A)",
+   "features_en": "Red, grey and black plaid two-piece suit set. Blazer: notched lapels, single tortoiseshell button, two flap pockets, small metal logo bar on the left pocket, black lining. Skirt: matching plaid A-line mini skirt with a faux tortoiseshell-button placket down one side",
+   "features_zh": "红灰黑格纹西装两件套。上衣：平驳领、单颗玳瑁扣、两个翻盖口袋、左袋小金属标、黑色里衬。裙子：同格纹 A 版短裙，一侧装饰性玳瑁排扣",
+   "composition_en": "Main fabric 65% polyester, 33% viscose, 2% spandex; lining 100% polyester (blazer care label)",
+   "composition_zh": "主面料：65%聚酯纤维、33%粘纤、2%氨纶；里料：100%聚酯纤维（上衣洗标）",
+   "measurements": "her note '94,70': top bust 94cm (37in); skirt waist 70cm (27.6in); lengths not given",
+   "measurements_zh": "她注：94,70——上衣胸围94cm；裙腰围70cm；长度未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "two-piece set (blazer + skirt)",
+    "E·LAND Red, grey and black plaid two-piece suit set. Blazer: notched lapels, single tortoiseshell button, two flap pockets, small metal logo bar on the left pocket, black lining. Skirt: matching plaid A-line mini skirt with a faux tortoiseshell-button placket down one side"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET59_model_grid.webp",
+     "r2_key": "clothes/SET59_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET59_top_front.jpg",
+     "r2_key": "clothes/SET59_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET59_bottom_front.jpg",
+     "r2_key": "clothes/SET59_bottom_front.jpg"
+    },
+    {
+     "role": "tag_blazer",
+     "url": "/clothes/img/SET59_tag_blazer.jpg",
+     "r2_key": "clothes/SET59_tag_blazer.jpg"
+    },
+    {
+     "role": "tag_skirt",
+     "url": "/clothes/img/SET59_tag_skirt.jpg",
+     "r2_key": "clothes/SET59_tag_skirt.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "SET-60",
+   "kind": "clothes",
+   "sort": 701,
+   "index": "SET-60",
+   "name_en": "ORHYME Cream ivory tweed two-piece set with gold lurex grid check. Top: mid-length double-breasted coat with a small point collar, six pearl-white buttons with gold rims, two slanted welt pockets and buttoned cuff straps. Skirt: matching high-waisted A-line mini skirt",
+   "name_zh": "ORHYME 米白金丝格纹粗花呢两件套。上衣：中长款双排扣大衣，小尖领、六颗金边珍珠白扣、两个斜插袋、袖口扣袢。裙子：同面料高腰 A 版短裙",
+   "brand": "ORHYME",
+   "type": "two-piece set (tweed coat + skirt)",
+   "price_usd": 55,
+   "tag_price_rmb": 799,
+   "condition": "NWT",
+   "size": "M",
+   "features_en": "Cream ivory tweed two-piece set with gold lurex grid check. Top: mid-length double-breasted coat with a small point collar, six pearl-white buttons with gold rims, two slanted welt pockets and buttoned cuff straps. Skirt: matching high-waisted A-line mini skirt",
+   "features_zh": "米白金丝格纹粗花呢两件套。上衣：中长款双排扣大衣，小尖领、六颗金边珍珠白扣、两个斜插袋、袖口扣袢。裙子：同面料高腰 A 版短裙",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '110,69': top bust 110cm (43.3in); skirt waist 69cm (27.2in); lengths not given",
+   "measurements_zh": "她注：110,69——上衣胸围110cm；裙腰围69cm；长度未给",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "two-piece set (tweed coat + skirt)",
+    "ORHYME Cream ivory tweed two-piece set with gold lurex grid check. Top: mid-length double-breasted coat with a small point collar, six pearl-white buttons with gold rims, two slanted welt pockets and buttoned cuff straps. Skirt: matching high-waisted A-line mini skirt"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/SET60_model_grid.webp",
+     "r2_key": "clothes/SET60_model.webp"
+    },
+    {
+     "role": "top_front",
+     "url": "/clothes/img/SET60_top_front.jpg",
+     "r2_key": "clothes/SET60_top_front.jpg"
+    },
+    {
+     "role": "bottom_front",
+     "url": "/clothes/img/SET60_bottom_front.jpg",
+     "r2_key": "clothes/SET60_bottom_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/SET60_tag.jpg",
+     "r2_key": "clothes/SET60_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-27",
+   "kind": "clothes",
+   "sort": 702,
+   "index": "JK-27",
+   "name_en": "Beige cropped jacket with a black contrast point collar and black turn-back cuffs, two gold-tone crest buttons, diagonal front darts and a clean hidden placket line below the buttons",
+   "name_zh": "米色短款外套，黑色撞色尖领、黑色翻折袖口，两颗金色徽章扣，前身斜向省道",
+   "brand": null,
+   "type": "cropped jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "XL",
+   "features_en": "Beige cropped jacket with a black contrast point collar and black turn-back cuffs, two gold-tone crest buttons, diagonal front darts and a clean hidden placket line below the buttons",
+   "features_zh": "米色短款外套，黑色撞色尖领、黑色翻折袖口，两颗金色徽章扣，前身斜向省道",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '100,44,xl': bust 100cm (39.4in); length 44cm (17.3in); size XL",
+   "measurements_zh": "她注：100,44,xl——胸围100cm；衣长44cm；XL码",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped jacket",
+    "Beige cropped jacket with a black contrast point collar and black turn-back cuffs, two gold-tone crest buttons, diagonal front darts and a clean hidden placket line below the buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK27_model_grid.webp",
+     "r2_key": "clothes/JK27_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK27_front.jpg",
+     "r2_key": "clothes/JK27_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-28",
+   "kind": "clothes",
+   "sort": 703,
+   "index": "JK-28",
+   "name_en": "muxi soushang Caramel tan leather-look cropped trench jacket: wide notched lapels, storm flap, shoulder epaulettes, double-breasted black buttons, two slanted welt pockets, buttoned cuff straps, brown lining",
+   "name_zh": "muxi soushang 焦糖棕皮感短款风衣外套：大翻领、挡风片、肩袢、双排黑扣、两个斜插袋、袖口扣袢、棕色里衬",
+   "brand": "muxi soushang",
+   "type": "cropped trench-style jacket (leather-look)",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Caramel tan leather-look cropped trench jacket: wide notched lapels, storm flap, shoulder epaulettes, double-breasted black buttons, two slanted welt pockets, buttoned cuff straps, brown lining",
+   "features_zh": "焦糖棕皮感短款风衣外套：大翻领、挡风片、肩袢、双排黑扣、两个斜插袋、袖口扣袢、棕色里衬",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '100,48': bust 100cm (39.4in); length 48cm (18.9in)",
+   "measurements_zh": "她注：100,48——胸围100cm；衣长48cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped trench-style jacket (leather-look)",
+    "muxi soushang Caramel tan leather-look cropped trench jacket: wide notched lapels, storm flap, shoulder epaulettes, double-breasted black buttons, two slanted welt pockets, buttoned cuff straps, brown lining"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK28_model_grid.webp",
+     "r2_key": "clothes/JK28_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK28_front.jpg",
+     "r2_key": "clothes/JK28_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-29",
+   "kind": "clothes",
+   "sort": 704,
+   "index": "JK-29",
+   "name_en": "butterfly Cream ivory floral jacquard jacket in a Chinese-inspired style: round collarless neckline, frog-knot and tie-bow closure at the chest, a horizontal frog bar detail on the left chest, two flap pockets, tonal floral jacquard all over",
+   "name_zh": "butterfly 米白提花新中式外套：圆领无领口，胸前盘扣+系带蝴蝶结，左胸横向盘扣装饰，两个翻盖口袋，全身同色花卉提花",
+   "brand": "butterfly",
+   "type": "jacquard jacket (Chinese-style frog closure)",
+   "price_usd": 39,
+   "tag_price_rmb": 880,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Cream ivory floral jacquard jacket in a Chinese-inspired style: round collarless neckline, frog-knot and tie-bow closure at the chest, a horizontal frog bar detail on the left chest, two flap pockets, tonal floral jacquard all over",
+   "features_zh": "米白提花新中式外套：圆领无领口，胸前盘扣+系带蝴蝶结，左胸横向盘扣装饰，两个翻盖口袋，全身同色花卉提花",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '880,94,55' read as: tag price ¥880; bust 94cm (37in); length 55cm (21.7in)",
+   "measurements_zh": "她注：880,94,55——吊牌价¥880；胸围94cm；衣长55cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "jacquard jacket (Chinese-style frog closure)",
+    "butterfly Cream ivory floral jacquard jacket in a Chinese-inspired style: round collarless neckline, frog-knot and tie-bow closure at the chest, a horizontal frog bar detail on the left chest, two flap pockets, tonal floral jacquard all over"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK29_model_grid.webp",
+     "r2_key": "clothes/JK29_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK29_front.jpg",
+     "r2_key": "clothes/JK29_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/JK29_label.jpg",
+     "r2_key": "clothes/JK29_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-30",
+   "kind": "clothes",
+   "sort": 705,
+   "index": "JK-30",
+   "name_en": "尼尔斯嘉 Khaki tan plaid blazer with beige contrast piping along the lapels, placket and hem, an embroidered crest patch on the right chest, two gold-tone buttons, rounded flap pockets with bias-cut plaid flaps and gold buttons, and gold cuff buttons",
+   "name_zh": "尼尔斯嘉 卡其格纹西装外套，米色滚边（驳领、门襟、下摆），右胸刺绣徽章布贴，两颗金扣，圆角翻盖口袋（斜裁格纹袋盖+金扣），袖口金扣",
+   "brand": "尼尔斯嘉",
+   "type": "plaid blazer",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Khaki tan plaid blazer with beige contrast piping along the lapels, placket and hem, an embroidered crest patch on the right chest, two gold-tone buttons, rounded flap pockets with bias-cut plaid flaps and gold buttons, and gold cuff buttons",
+   "features_zh": "卡其格纹西装外套，米色滚边（驳领、门襟、下摆），右胸刺绣徽章布贴，两颗金扣，圆角翻盖口袋（斜裁格纹袋盖+金扣），袖口金扣",
+   "composition_en": "Polyester (per her note)",
+   "composition_zh": "聚酯纤维（她注）",
+   "measurements": "her note '90,54': bust 90cm (35.4in); length 54cm (21.3in)",
+   "measurements_zh": "她注：90,54——胸围90cm；衣长54cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "plaid blazer",
+    "尼尔斯嘉 Khaki tan plaid blazer with beige contrast piping along the lapels, placket and hem, an embroidered crest patch on the right chest, two gold-tone buttons, rounded flap pockets with bias-cut plaid flaps and gold buttons, and gold cuff buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK30_model_grid.webp",
+     "r2_key": "clothes/JK30_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK30_front.jpg",
+     "r2_key": "clothes/JK30_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-128",
+   "kind": "clothes",
+   "sort": 706,
+   "index": 128,
+   "name_en": "MashiMaro x LAGOGO Cream ivory fuzzy hooded coat: soft faux-fur-look pile, large white buttons, brown scalloped whipstitch trim along the shoulders and patch-pocket edges, small embroidered MashiMaro bunny playing guitar at the left chest with 'LAGOGO MASHIMARO' lettering",
+   "name_zh": "MashiMaro x LAGOGO 米白色毛绒连帽外套：仿毛绒面（不写真毛），大白扣，肩部和贴袋边棕色贝壳形锁边线，左胸小号流氓兔弹吉他刺绣（LAGOGO MASHIMARO字样）",
+   "brand": "MashiMaro x LAGOGO",
+   "type": "fuzzy hooded coat",
+   "price_usd": 45,
+   "tag_price_rmb": 999,
+   "condition": "NWT",
+   "size": "S (155/80A)",
+   "features_en": "Cream ivory fuzzy hooded coat: soft faux-fur-look pile, large white buttons, brown scalloped whipstitch trim along the shoulders and patch-pocket edges, small embroidered MashiMaro bunny playing guitar at the left chest with 'LAGOGO MASHIMARO' lettering",
+   "features_zh": "米白色毛绒连帽外套：仿毛绒面（不写真毛），大白扣，肩部和贴袋边棕色贝壳形锁边线，左胸小号流氓兔弹吉他刺绣（LAGOGO MASHIMARO字样）",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '104,64': bust 104cm (40.9in); length 64cm (25.2in)",
+   "measurements_zh": "她注：104,64——胸围104cm；衣长64cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "fuzzy hooded coat",
+    "MashiMaro x LAGOGO Cream ivory fuzzy hooded coat: soft faux-fur-look pile, large white buttons, brown scalloped whipstitch trim along the shoulders and patch-pocket edges, small embroidered MashiMaro bunny playing guitar at the left chest with 'LAGOGO MASHIMARO' lettering"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C128_model_grid.webp",
+     "r2_key": "clothes/C128_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C128_front.jpg",
+     "r2_key": "clothes/C128_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C128_tag.jpg",
+     "r2_key": "clothes/C128_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-129",
+   "kind": "clothes",
+   "sort": 707,
+   "index": 129,
+   "name_en": "ROEM Camel beige wool fitted coat: wide shawl collar edged with tonal lace fringe trim, gentle puff shoulders, double-breasted rows of fabric-covered buttons, two flap pockets, princess seams",
+   "name_zh": "ROEM 驼米色羊毛修身大衣：大翻领边同色蕾丝流苏边，微泡泡肩，双排包布扣，两个翻盖口袋，公主线分割",
+   "brand": "ROEM",
+   "type": "wool coat (fitted, blazer style)",
+   "price_usd": 49,
+   "tag_price_rmb": 1380,
+   "condition": "NWT",
+   "size": "M (160/84A)",
+   "features_en": "Camel beige wool fitted coat: wide shawl collar edged with tonal lace fringe trim, gentle puff shoulders, double-breasted rows of fabric-covered buttons, two flap pockets, princess seams",
+   "features_zh": "驼米色羊毛修身大衣：大翻领边同色蕾丝流苏边，微泡泡肩，双排包布扣，两个翻盖口袋，公主线分割",
+   "composition_en": "Main fabric 79% wool, 21% nylon (with trace other fibers); collar/pocket trim 100% polyester; lining 100% polyester",
+   "composition_zh": "面料：79%羊毛、21%锦纶（含微量其他纤维）；领/兜配料：100%聚酯纤维；里料：100%聚酯纤维",
+   "measurements": "her note '82,62': bust 82cm (32.3in); length 62cm (24.4in)",
+   "measurements_zh": "她注：82,62——胸围82cm；衣长62cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "wool coat (fitted, blazer style)",
+    "ROEM Camel beige wool fitted coat: wide shawl collar edged with tonal lace fringe trim, gentle puff shoulders, double-breasted rows of fabric-covered buttons, two flap pockets, princess seams"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C129_model_grid.webp",
+     "r2_key": "clothes/C129_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C129_front.jpg",
+     "r2_key": "clothes/C129_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/C129_tag.jpg",
+     "r2_key": "clothes/C129_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-31",
+   "kind": "clothes",
+   "sort": 708,
+   "index": "JK-31",
+   "name_en": "Cream ivory faux-fur jacket with an allover diamond-quilted pattern, tiny gold studs at the quilt intersections, a round collarless neckline, hidden front closure and two flap pockets",
+   "name_zh": "米白色仿毛绒短外套：全身菱格绗缝，格点缀小金钉，圆领无领口，暗门襟，两个翻盖口袋",
+   "brand": null,
+   "type": "faux-fur quilted jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Cream ivory faux-fur jacket with an allover diamond-quilted pattern, tiny gold studs at the quilt intersections, a round collarless neckline, hidden front closure and two flap pockets",
+   "features_zh": "米白色仿毛绒短外套：全身菱格绗缝，格点缀小金钉，圆领无领口，暗门襟，两个翻盖口袋",
+   "composition_en": "Face: gold mink fleece (jin diao rong, a faux-fur fleece, as printed on the label); lining: polyester",
+   "composition_zh": "面料：金貂绒（仿毛绒，洗标原文）；里料：聚酯纤维",
+   "measurements": "her note '96,58': bust 96cm (37.8in); length 58cm (22.8in)",
+   "measurements_zh": "她注：96,58——胸围96cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "faux-fur quilted jacket",
+    "Cream ivory faux-fur jacket with an allover diamond-quilted pattern, tiny gold studs at the quilt intersections, a round collarless neckline, hidden front closure and two flap pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK31_model_grid.webp",
+     "r2_key": "clothes/JK31_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK31_front.jpg",
+     "r2_key": "clothes/JK31_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/JK31_label.jpg",
+     "r2_key": "clothes/JK31_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "C-130",
+   "kind": "clothes",
+   "sort": 709,
+   "index": 130,
+   "name_en": "e+ Beige and cream gingham check jacket with a large soft ruffled sailor-style collar, three-quarter balloon sleeves, a hidden front closure and two slanted welt pockets",
+   "name_zh": "e+ 米驼格纹短外套：大荷叶边水手领，七分灯笼袖，暗门襟，两个斜插袋",
+   "brand": "e+",
+   "type": "gingham jacket",
+   "price_usd": 49,
+   "tag_price_rmb": null,
+   "condition": "NWT",
+   "size": "40 (size tab on the neck label, as printed)",
+   "features_en": "Beige and cream gingham check jacket with a large soft ruffled sailor-style collar, three-quarter balloon sleeves, a hidden front closure and two slanted welt pockets",
+   "features_zh": "米驼格纹短外套：大荷叶边水手领，七分灯笼袖，暗门襟，两个斜插袋",
+   "composition_en": "Main fabric 51.7% wool, 48.3% flax (linen); lining 100% cotton",
+   "composition_zh": "面料：51.7%羊毛、48.3%亚麻；里料：100%棉",
+   "measurements": "her note '104,62': bust 104cm (40.9in); length 62cm (24.4in)",
+   "measurements_zh": "她注：104,62——胸围104cm；衣长62cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "gingham jacket",
+    "e+ Beige and cream gingham check jacket with a large soft ruffled sailor-style collar, three-quarter balloon sleeves, a hidden front closure and two slanted welt pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/C130_model_grid.webp",
+     "r2_key": "clothes/C130_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/C130_front.jpg",
+     "r2_key": "clothes/C130_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/C130_label.jpg",
+     "r2_key": "clothes/C130_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-32",
+   "kind": "clothes",
+   "sort": 710,
+   "index": "JK-32",
+   "name_en": "ROEM Beige cropped blazer with wide black contrast lapels, a single black button closure and two flap pockets",
+   "name_zh": "ROEM 米色短款西装外套：黑色大驳领撞色，一颗黑扣，两个翻盖口袋",
+   "brand": "ROEM",
+   "type": "cropped blazer",
+   "price_usd": 39,
+   "tag_price_rmb": 980,
+   "condition": "NWT",
+   "size": "M (165/88A)",
+   "features_en": "Beige cropped blazer with wide black contrast lapels, a single black button closure and two flap pockets",
+   "features_zh": "米色短款西装外套：黑色大驳领撞色，一颗黑扣，两个翻盖口袋",
+   "composition_en": "Main fabric 65% polyester, 33% viscose, 2% spandex; trim 100% polyester; lining 100% polyester",
+   "composition_zh": "面料：65%聚酯纤维、33%粘纤、2%氨纶；配料：100%聚酯纤维；里料：100%聚酯纤维",
+   "measurements": "her note '90,44': bust 90cm (35.4in); length 44cm (17.3in)",
+   "measurements_zh": "她注：90,44——胸围90cm；衣长44cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped blazer",
+    "ROEM Beige cropped blazer with wide black contrast lapels, a single black button closure and two flap pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK32_model_grid.webp",
+     "r2_key": "clothes/JK32_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK32_front.jpg",
+     "r2_key": "clothes/JK32_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/JK32_tag.jpg",
+     "r2_key": "clothes/JK32_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-93",
+   "kind": "clothes",
+   "sort": 711,
+   "index": "TOP-93",
+   "name_en": "77-seven Black Chinese-style top: mandarin stand collar, five frog-knot closures down the front, tonal floral jacquard with tiny scattered sequins, and a satin peplum ruffle hem",
+   "name_zh": "77-seven 黑色新中式上衣：立领，五对盘扣，全身同色花卉提花缀细小亮片，缎面荷叶摆",
+   "brand": "77-seven",
+   "type": "top (Chinese-style frog closure)",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Black Chinese-style top: mandarin stand collar, five frog-knot closures down the front, tonal floral jacquard with tiny scattered sequins, and a satin peplum ruffle hem",
+   "features_zh": "黑色新中式上衣：立领，五对盘扣，全身同色花卉提花缀细小亮片，缎面荷叶摆",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '92,56': bust 92cm (36.2in); length 56cm (22in)",
+   "measurements_zh": "她注：92,56——胸围92cm；衣长56cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top (Chinese-style frog closure)",
+    "77-seven Black Chinese-style top: mandarin stand collar, five frog-knot closures down the front, tonal floral jacquard with tiny scattered sequins, and a satin peplum ruffle hem"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP93_model_grid.webp",
+     "r2_key": "clothes/TOP93_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP93_front.jpg",
+     "r2_key": "clothes/TOP93_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-33",
+   "kind": "clothes",
+   "sort": 712,
+   "index": "JK-33",
+   "name_en": "ONI Black cropped jacket with a large cream pointed contrast collar and matching cream placket panel and turn-back cuffs, ornate dark swirl buttons and two flap pockets",
+   "name_zh": "ONI 黑色短款外套：米白大尖领撞色、米白门襟片和翻边袖口，深色雕花扣，两个翻盖口袋",
+   "brand": "ONI",
+   "type": "cropped jacket",
+   "price_usd": 39,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M",
+   "features_en": "Black cropped jacket with a large cream pointed contrast collar and matching cream placket panel and turn-back cuffs, ornate dark swirl buttons and two flap pockets",
+   "features_zh": "黑色短款外套：米白大尖领撞色、米白门襟片和翻边袖口，深色雕花扣，两个翻盖口袋",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '90,40': bust 90cm (35.4in); length 40cm (15.7in)",
+   "measurements_zh": "她注：90,40——胸围90cm；衣长40cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped jacket",
+    "ONI Black cropped jacket with a large cream pointed contrast collar and matching cream placket panel and turn-back cuffs, ornate dark swirl buttons and two flap pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK33_model_grid.webp",
+     "r2_key": "clothes/JK33_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK33_front.jpg",
+     "r2_key": "clothes/JK33_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-34",
+   "kind": "clothes",
+   "sort": 713,
+   "index": "JK-34",
+   "name_en": "ROEM Cream ivory quilted-texture zip-up jacket: round collarless neckline, silver zippers at the front and both pockets, thin silver piping at the shoulder seams, knit back panel",
+   "name_zh": "ROEM 奶油白绗缝肌理拉链外套：圆领无领口，前襟和双袋银色拉链，肩缝细银滚边，后片针织拼接",
+   "brand": "ROEM",
+   "type": "quilted zip jacket",
+   "price_usd": 29,
+   "tag_price_rmb": 698,
+   "condition": "NWT",
+   "size": "M (165/70A, as printed on the tag)",
+   "features_en": "Cream ivory quilted-texture zip-up jacket: round collarless neckline, silver zippers at the front and both pockets, thin silver piping at the shoulder seams, knit back panel",
+   "features_zh": "奶油白绗缝肌理拉链外套：圆领无领口，前襟和双袋银色拉链，肩缝细银滚边，后片针织拼接",
+   "composition_en": "Main fabric 77.9% acrylic, 13.1% nylon, 9% polyester; back knit panel 65.9% cotton, 30.3% polyester, 3.8% spandex",
+   "composition_zh": "面料：77.9%腈纶、13.1%锦纶、9%聚酯纤维；后片针织料：65.9%棉、30.3%聚酯纤维、3.8%氨纶",
+   "measurements": "her note '80,51': bust 80cm (31.5in); length 51cm (20.1in)",
+   "measurements_zh": "她注：80,51——胸围80cm；衣长51cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "quilted zip jacket",
+    "ROEM Cream ivory quilted-texture zip-up jacket: round collarless neckline, silver zippers at the front and both pockets, thin silver piping at the shoulder seams, knit back panel"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK34_model_grid.webp",
+     "r2_key": "clothes/JK34_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK34_front.jpg",
+     "r2_key": "clothes/JK34_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/JK34_tag.jpg",
+     "r2_key": "clothes/JK34_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-94",
+   "kind": "clothes",
+   "sort": 714,
+   "index": "TOP-94",
+   "name_en": "Cream ivory Chinese-style top: mandarin stand collar, frog-knot closures down the front, a large embroidered floral medallion in gold and pale blue at the chest, gentle puff shoulders and a smooth satin-look finish",
+   "name_zh": "米白新中式上衣：立领，前襟盘扣，胸前大幅金线浅蓝花卉刺绣团花，微泡泡肩，缎面光泽",
+   "brand": null,
+   "type": "top (Chinese-style frog closure)",
+   "price_usd": 28,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "S",
+   "features_en": "Cream ivory Chinese-style top: mandarin stand collar, frog-knot closures down the front, a large embroidered floral medallion in gold and pale blue at the chest, gentle puff shoulders and a smooth satin-look finish",
+   "features_zh": "米白新中式上衣：立领，前襟盘扣，胸前大幅金线浅蓝花卉刺绣团花，微泡泡肩，缎面光泽",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '96,58': bust 96cm (37.8in); length 58cm (22.8in)",
+   "measurements_zh": "她注：96,58——胸围96cm；衣长58cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "top (Chinese-style frog closure)",
+    "Cream ivory Chinese-style top: mandarin stand collar, frog-knot closures down the front, a large embroidered floral medallion in gold and pale blue at the chest, gentle puff shoulders and a smooth satin-look finish"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP94_model_grid.webp",
+     "r2_key": "clothes/TOP94_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP94_front.jpg",
+     "r2_key": "clothes/TOP94_front.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-35",
+   "kind": "clothes",
+   "sort": 715,
+   "index": "JK-35",
+   "name_en": "ONE MORE Tan and brown plaid cropped double-breasted blazer with light-blue pinstripes in the check, notched lapels and four marbled buttons",
+   "name_zh": "ONE MORE 卡其棕格纹短款双排扣西装：格纹带浅蓝细线，翻驳领，四颗花纹扣",
+   "brand": "ONE MORE",
+   "type": "cropped plaid blazer",
+   "price_usd": 39,
+   "tag_price_rmb": 869,
+   "condition": "NWT",
+   "size": "XS (size tab; the certificate prints 155/80A - both recorded as photographed)",
+   "features_en": "Tan and brown plaid cropped double-breasted blazer with light-blue pinstripes in the check, notched lapels and four marbled buttons",
+   "features_zh": "卡其棕格纹短款双排扣西装：格纹带浅蓝细线，翻驳领，四颗花纹扣",
+   "composition_en": "Main fabric surface layer 93.2% polyester, 6.8% spandex (coated); base layer 100% polyester; lining 100% polyester",
+   "composition_zh": "主体面料表层：93.2%聚酯纤维、6.8%氨纶（含胶）；底层：100%聚酯纤维；里布：100%聚酯纤维",
+   "measurements": "her note '94,45': bust 94cm (37in); length 45cm (17.7in)",
+   "measurements_zh": "她注：94,45——胸围94cm；衣长45cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "cropped plaid blazer",
+    "ONE MORE Tan and brown plaid cropped double-breasted blazer with light-blue pinstripes in the check, notched lapels and four marbled buttons"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK35_model_grid.webp",
+     "r2_key": "clothes/JK35_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK35_front.jpg",
+     "r2_key": "clothes/JK35_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/JK35_tag.jpg",
+     "r2_key": "clothes/JK35_tag.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "T-29",
+   "kind": "clothes",
+   "sort": 716,
+   "index": "T-29",
+   "name_en": "Aqounsenton CLASSIC Beige short trench coat with a black and grey plaid check: double-breasted black buttons, storm flap, shoulder epaulettes, buckled cuff straps and buttoned flap pockets",
+   "name_zh": "Aqounsenton CLASSIC 卡其色短款风衣：黑灰格纹，双排黑扣，防风片，肩章，袖口袢带，翻盖口袋",
+   "brand": "Aqounsenton CLASSIC",
+   "type": "short trench coat",
+   "price_usd": 45,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "M (size tab)",
+   "features_en": "Beige short trench coat with a black and grey plaid check: double-breasted black buttons, storm flap, shoulder epaulettes, buckled cuff straps and buttoned flap pockets",
+   "features_zh": "卡其色短款风衣：黑灰格纹，双排黑扣，防风片，肩章，袖口袢带，翻盖口袋",
+   "composition_en": null,
+   "composition_zh": null,
+   "measurements": "her note '90,60': bust 90cm (35.4in); length 60cm (23.6in)",
+   "measurements_zh": "她注：90,60——胸围90cm；衣长60cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "short trench coat",
+    "Aqounsenton CLASSIC Beige short trench coat with a black and grey plaid check: double-breasted black buttons, storm flap, shoulder epaulettes, buckled cuff straps and buttoned flap pockets"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/T29_model_grid.webp",
+     "r2_key": "clothes/T29_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/T29_front.jpg",
+     "r2_key": "clothes/T29_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/T29_label.jpg",
+     "r2_key": "clothes/T29_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "TOP-95",
+   "kind": "clothes",
+   "sort": 717,
+   "index": "TOP-95",
+   "name_en": "Lily Ivory pullover hoodie with a large embroidered crane in black, grey and silver across the chest and shoulder, gold embroidered cloud motifs, and beige-gold lurex ribbing at the hem and cuffs",
+   "name_zh": "Lily 象牙白连帽卫衣：胸前大幅黑灰银仙鹤刺绣，金色祥云纹，下摆和袖口米金亮丝罗纹",
+   "brand": "Lily",
+   "type": "hoodie",
+   "price_usd": 25,
+   "tag_price_rmb": null,
+   "condition": "NWOT",
+   "size": "XS (label: GB 155/80A / EU XS / US XXS)",
+   "features_en": "Ivory pullover hoodie with a large embroidered crane in black, grey and silver across the chest and shoulder, gold embroidered cloud motifs, and beige-gold lurex ribbing at the hem and cuffs",
+   "features_zh": "象牙白连帽卫衣：胸前大幅黑灰银仙鹤刺绣，金色祥云纹，下摆和袖口米金亮丝罗纹",
+   "composition_en": "Outer part 92.9% cotton, 7.1% spandex; inner part 92.1% polyester, 7.9% spandex (rib and embroidery thread excluded)",
+   "composition_zh": "外层：92.9%棉、7.1%氨纶；里层：92.1%聚酯纤维、7.9%氨纶（罗纹、绣花线除外）",
+   "measurements": "her note '112,63': bust 112cm (44.1in); length 63cm (24.8in)",
+   "measurements_zh": "她注：112,63——胸围112cm；衣长63cm",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "hoodie",
+    "Lily Ivory pullover hoodie with a large embroidered crane in black, grey and silver across the chest and shoulder, gold embroidered cloud motifs, and beige-gold lurex ribbing at the hem and cuffs"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/TOP95_model_grid.webp",
+     "r2_key": "clothes/TOP95_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/TOP95_front.jpg",
+     "r2_key": "clothes/TOP95_front.jpg"
+    },
+    {
+     "role": "label",
+     "url": "/clothes/img/TOP95_label.jpg",
+     "r2_key": "clothes/TOP95_label.jpg"
+    }
+   ],
+   "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
+  },
+  {
+   "id": "JK-36",
+   "kind": "clothes",
+   "sort": 718,
+   "index": "JK-36",
+   "name_en": "YAQINA Blush beige sparkle knit cardigan: round collarless neckline, four small gold dome buttons, long sleeves with elastic shirred cuffs, allover fine silver lurex sparkle in a loose bouclé-style knit",
+   "name_zh": "YAQINA 杏粉色亮丝针织开衫：圆领无领口，四颗小金扣，长袖松紧收口，全身细银亮丝粗纺针织",
+   "brand": "YAQINA",
+   "type": "knit cardigan",
+   "price_usd": 29,
+   "tag_price_rmb": 499,
+   "condition": "NWT",
+   "size": "M (tag)",
+   "features_en": "Blush beige sparkle knit cardigan: round collarless neckline, four small gold dome buttons, long sleeves with elastic shirred cuffs, allover fine silver lurex sparkle in a loose bouclé-style knit",
+   "features_zh": "杏粉色亮丝针织开衫：圆领无领口，四颗小金扣，长袖松紧收口，全身细银亮丝粗纺针织",
+   "composition_en": "100% polyester",
+   "composition_zh": "面料：100%聚酯纤维",
+   "measurements": "her note '60,50' recorded verbatim - the first number is ambiguous (flat half-width vs full bust); tentatively read as flat half-bust 60cm (about 120cm around), length 50cm - TO CONFIRM with her",
+   "measurements_zh": "她注：60,50（原样记录；第一个数是半围还是全胸围待确认，暂按半围60≈全围120、衣长50记）",
+   "keywords": [
+    "Redmond",
+    "Seattle",
+    "Bellevue",
+    "local pickup",
+    "petite",
+    "Asian size",
+    "knit cardigan",
+    "YAQINA Blush beige sparkle knit cardigan: round collarless neckline, four small gold dome buttons, long sleeves with elastic shirred cuffs, allover fine silver lurex sparkle in a loose bouclé-style knit"
+   ],
+   "status": "available",
+   "photos": [
+    {
+     "role": "model",
+     "url": "/clothes/img/JK36_model_grid.webp",
+     "r2_key": "clothes/JK36_model.webp"
+    },
+    {
+     "role": "front",
+     "url": "/clothes/img/JK36_front.jpg",
+     "r2_key": "clothes/JK36_front.jpg"
+    },
+    {
+     "role": "tag",
+     "url": "/clothes/img/JK36_tag.jpg",
+     "r2_key": "clothes/JK36_tag.jpg"
     }
    ],
    "ai_model_note": "First photo is an AI model try-on image; real photos follow. Measurements are authoritative."
